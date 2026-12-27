@@ -1,0 +1,27 @@
+@use 'sass:map';
+@use 'variables' as *;
+
+body {
+  background: $ink;
+  color: $ink;
+  font-family: $font-text;
+  min-height: 100dvh;
+}
+
+// Sets the league palette for a whole subtree
+@each $id, $palette in $leagues {
+  .league--#{$id} {
+    @each $key, $value in $palette {
+      --league-#{$key}: #{$value};
+    }
+  }
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

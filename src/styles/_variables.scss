@@ -1,0 +1,65 @@
+// Typography
+$font-text: 'Manrope', sans-serif;
+$font-title: 'Unbounded', sans-serif;
+
+$text-xs: 13px;
+$text-sm: 15px;
+$text-md: 16px;
+$text-lg: 17px;
+
+$title-xs: 12px;
+$title-sm: 16px;
+$title-md: 20px;
+$title-lg: 22px;
+$title-xl: 24px;
+$title-xxl: 34px;
+
+$display-sm: 36px;
+$display-md: 48px;
+$display-lg: 52px;
+$display-xl: 72px;
+
+// Neutrals
+$ink: #1C1C1F;
+$white: #FFFFFF;
+$grey: #F1F1F4;
+$grey-dark: #E4E4EA;
+$grey-border: #C9C9D1;
+$muted: #5C5C66;
+$lime: #E2F163; // app mark
+
+// Missed clubs
+$miss-bg: #FFDCD6;
+$miss: #A32414;
+
+// League palettes, from each championship's official colours
+$leagues: (
+  'eng': (bg: #37003C, fg: #FFFFFF, pill: #00FF87, pill-fg: #37003C, accent: #00FF87, accent-fg: #37003C, ring: rgba($white, 0.18)),
+  'esp': (bg: #FF4B44, fg: #00001B, pill: #00001B, pill-fg: #FFFFFF, accent: #FF4B44, accent-fg: #00001B, ring: rgba($white, 0.25)),
+  'fra': (bg: #085FFF, fg: #FFFFFF, pill: #FF7FDE, pill-fg: #262626, accent: #FF7FDE, accent-fg: #262626, ring: rgba(#96DAFF, 0.35)),
+  'ita': (bg: #1D416F, fg: #FFFFFF, pill: #00E8DA, pill-fg: #02235C, accent: #00E8DA, accent-fg: #02235C, ring: rgba($white, 0.18)),
+  'ger': (bg: #E30613, fg: #FFFFFF, pill: #FFFFFF, pill-fg: #191E24, accent: #E30613, accent-fg: #FFFFFF, ring: rgba($white, 0.22)),
+);
+
+// Spacing (padding and gap)
+$space-xxs: 2px;
+$space-xs: 4px;
+$space-sm: 8px;
+$space-md: 12px;
+$space-lg: 16px;
+$space-xl: 20px;
+$space-xxl: 28px;
+
+// Radius
+$radius-md: 24px;
+$radius-lg: 30px;
+$radius-xl: 36px;
+$radius-pill: 99px;
+
+// Sizes
+$control: 56px;
+$row-height: 60px;
+$row-height-hidden: 44px;
+
+// Breakpoints
+$bp-laptop: 1025px;

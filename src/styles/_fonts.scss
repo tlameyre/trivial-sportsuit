@@ -1,0 +1,14 @@
+@use 'variables' as *;
+
+@mixin text($size, $weight: 500) {
+  font-family: $font-text;
+  font-size: $size;
+  font-weight: $weight;
+}
+
+@mixin title($size) {
+  font-family: $font-title;
+  font-size: $size;
+  font-weight: 600;
+  line-height: 1.15;
+}
