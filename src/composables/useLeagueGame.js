@@ -1,8 +1,8 @@
 import { computed, onMounted, onUnmounted } from 'vue'
 import { useGameStore } from '../store/gameStore.js'
 import { LEAGUES } from '../data/leagues.js'
-import { getLeagueClubs } from '../utils/leagueClubs.js'
-import { matchClubs } from '../utils/matchClub.js'
+import { getLeagueEntries } from '../utils/leagueEntries.js'
+import { matchEntries, matchTypos } from '../utils/matchEntry.js'
 
 const TICK_MS = 250
 
@@ -10,20 +10,22 @@ const TICK_MS = 250
 export function useLeagueGame(leagueId, mock) {
   const store = useGameStore()
   const league = LEAGUES.find((item) => item.id === leagueId)
-  const clubs = getLeagueClubs(leagueId)
+  const entries = getLeagueEntries(leagueId)
 
   if (!mock && !store.games[leagueId]) store.startGame(leagueId)
   const game = computed(() => mock ?? store.games[leagueId])
   const found = computed(() => new Set(game.value.found))
 
-  // Returns true when the text names a club, found before or not, so the input can be cleared.
-  function submit(text) {
+  // Returns true when the text names an entry, found before or not, so the input can be cleared.
+  // Typos are only forgiven on a validated text: while typing, "marin" is on its way to "marini".
+  function submit(text, validated) {
     if (game.value.over) return false
-    const matches = matchClubs(text, clubs)
+    let matches = matchEntries(text, entries)
+    if (!matches.length && validated && league.acceptsTypos) matches = matchTypos(text, entries)
     for (const id of matches) {
       if (!found.value.has(id)) game.value.found.push(id)
     }
-    if (game.value.found.length === clubs.length) game.value.over = true
+    if (game.value.found.length === entries.length) game.value.over = true
     return matches.length > 0
   }
 
@@ -48,5 +50,5 @@ export function useLeagueGame(leagueId, mock) {
   })
   onUnmounted(() => clearInterval(timer))
 
-  return { league, clubs, game, found, submit, abandon, restart }
+  return { league, entries, game, found, submit, abandon, restart }
 }

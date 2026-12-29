@@ -1,18 +1,21 @@
 <script setup>
 import { ref } from 'vue'
 import { LEAGUES } from '../data/leagues.js'
-import { getLeagueClubs } from '../utils/leagueClubs.js'
+import { SPORTS } from '../data/sports.js'
+import { getLeagueEntries } from '../utils/leagueEntries.js'
 import LeagueGameView from './LeagueGameView.vue'
 
 const views = [
   { label: 'Accueil', to: '/' },
+  { label: 'Trouve-les tous', to: '/trouve-les-tous' },
+  ...SPORTS.map((sport) => ({ label: sport.name, to: `/trouve-les-tous/${sport.id}` })),
   ...LEAGUES.map((league) => ({ label: `Partie ${league.name}`, to: `/league/${league.id}` })),
 ]
 
 const preview = ref(null)
 
 function openEnd(leagueId) {
-  const found = getLeagueClubs(leagueId).slice(0, 13).map((club) => club.id)
+  const found = getLeagueEntries(leagueId).slice(0, 13).map((entry) => entry.id)
   preview.value = { id: leagueId, mock: { found, elapsed: 252_000, over: true } }
 }
 </script>

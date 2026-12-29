@@ -1,12 +1,15 @@
 # Trivial Sportsuit — Instructions Claude
 
-PWA quiz foot : retrouver les clubs des 5 grands championnats en tapant leur nom.
+PWA quiz sport. Mode « Trouve-les tous » : retrouver chaque nom d'un classement (clubs de foot, de Champions League et de Top 14, équipes NBA/NFL/NHL/MLB, pilotes F1 et MotoGP) en le tapant. Navigation : modes → sports → championnats → partie.
 
 ## Commandes
 
 - `npm run dev` / `npm run build` / `npm run preview`
+- `npm run fetch-riders` — régénère `src/data/riders.js` et les numéros (API MotoGP, saison 2026)
 - `npm test` — règles de saisie et intégrité des données
 - `npm run fetch-clubs` — régénère `src/data/clubs.js` et les logos (API ESPN, macOS `sips`)
+- `npm run fetch-franchises` — idem pour NBA/NFL/NHL/MLB (`src/data/franchises.js`)
+- `npm run fetch-rugby` / `npm run fetch-f1` — logos Top 14 (lnr.fr) et numéros F1 (formula1.com) ; données saisies à la main
 
 ## Stack
 
@@ -24,7 +27,7 @@ src/
   views/         # une page par route
   store/         # état global (parties, persistées en localStorage)
   composables/   # logique réutilisable
-  data/          # championnats, clubs (généré), alias
+  data/          # sports, championnats, clubs, équipes et pilotes, alias, écuries
   utils/         # fonctions pures et tests
   styles/        # _variables, _fonts, _base, _reset, main.scss
   router/index.js
@@ -42,15 +45,21 @@ src/
 
 Pas de valeurs brutes pour les couleurs : utiliser `_variables.scss`. Typographie via les mixins `text($size, $weight)` et `title($size)`.
 
-Couleurs par championnat : map `$leagues`, exposée en `--league-*` par la classe `league--{id}`.
+Couleurs par championnat : map `$leagues`, exposée en `--league-*` par la classe `league--{id}`. Cartes de mode et de sport : map `$cards` (`card--{id}`). Couleurs d'écurie : map `$teams`, `--team-*` par `team--{id}`.
 
 Responsive mobile-first, `@media (min-width: $bp-laptop)` regroupé à la fin du bloc `<style>`.
 
+## Entrées à trouver
+
+Un championnat liste des « entrées » (clubs, équipes ou pilotes) via `getLeagueEntries`. Numéro de pilote sans dessin officiel : déposer `public/logos/riders/{numéro}.png` puis `npm run fetch-riders`.
+
 ## Règles de saisie
 
-- Un club est révélé dès que la saisie contient un de ses alias en mots entiers
+- Une entrée (club ou pilote) est révélée dès que la saisie contient un de ses alias en mots entiers
 - Mots ambigus jamais alias (paris, manchester, real, united, city, milan, borussia…)
 - Aucun alias ne doit être le début de l'alias d'un autre club du même championnat (les tests le vérifient)
+
+MotoGP et F1 : nom de famille seulement (les deux Márquez se révèlent ensemble). Sports US : surnom ou nom complet, jamais la ville seule. Fautes de frappe tolérées à la validation (Entrée / bouton) uniquement, jamais pendant la frappe.
 
 ## Vue /dev
 

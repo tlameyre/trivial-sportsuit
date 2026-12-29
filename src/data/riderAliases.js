@@ -1,0 +1,26 @@
+// Hand-written, keyed by race number. `name` overrides the API name (accents).
+// Riders are found by family name only: the two Márquez are revealed together.
+export const RIDER_ALIASES = {
+  93: { name: 'Marc Márquez', aliases: ['marquez'] },
+  72: { aliases: ['bezzecchi'] },
+  89: { name: 'Jorge Martín', aliases: ['martin'] },
+  37: { aliases: ['acosta'] },
+  79: { aliases: ['ogura'] },
+  49: { aliases: ['di giannantonio', 'digiannantonio', 'giannantonio'] },
+  25: { name: 'Raúl Fernández', aliases: ['fernandez'] },
+  73: { name: 'Álex Márquez', aliases: ['marquez'] },
+  63: { aliases: ['bagnaia'] },
+  23: { aliases: ['bastianini'] },
+  54: { name: 'Fermín Aldeguer', aliases: ['aldeguer'] },
+  33: { aliases: ['binder'] },
+  10: { aliases: ['marini'] },
+  20: { aliases: ['quartararo'] },
+  11: { aliases: ['moreira'] },
+  21: { aliases: ['morbidelli'] },
+  5: { aliases: ['zarco'] },
+  36: { aliases: ['mir'] },
+  43: { aliases: ['miller'] },
+  42: { name: 'Álex Rins', aliases: ['rins'] },
+  7: { name: 'Toprak Razgatlıoğlu', aliases: ['razgatlioglu'] },
+  12: { aliases: ['vinales'] },
+}

@@ -2,6 +2,8 @@
 import { formatTime } from '../utils/formatTime.js'
 
 defineProps({
+  noun: { type: String, required: true },
+  feminine: { type: Boolean, default: false },
   found: { type: Number, required: true },
   total: { type: Number, required: true },
   elapsed: { type: Number, required: true },
@@ -11,7 +13,7 @@ defineProps({
 <template>
   <div class="score-board">
     <div class="score-board__column">
-      <span class="score-board__label">Clubs trouvés</span>
+      <span class="score-board__label score-board__label--found">{{ noun }}s trouvé{{ feminine ? 'es' : 's' }}</span>
       <span class="score-board__score">{{ found }}<span class="score-board__total">/{{ total }}</span></span>
     </div>
     <span class="score-board__divider" />
@@ -43,6 +45,10 @@ defineProps({
 
   &__label {
     @include text($text-xs, 700);
+  }
+
+  &__label--found::first-letter {
+    text-transform: uppercase;
   }
 
   &__score {

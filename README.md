@@ -1,10 +1,10 @@
 # Trivial Sportsuit
 
-Quiz foot en PWA : retrouve tous les clubs de la Premier League, de la Liga, de la Ligue 1, de la Serie A et de la Bundesliga.
+Quiz sport en PWA. Mode « Trouve-les tous » : retrouve chaque club, équipe ou pilote d'un classement — Premier League, Liga, Ligue 1, Serie A, Bundesliga, Champions League, Top 14, F1, MotoGP, NBA, NFL, NHL et MLB.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Les noms et logos des championnats et des clubs appartiennent à leurs détenteurs. Projet privé.
+Les noms et logos des championnats, des clubs, des équipes et des écuries appartiennent à leurs détenteurs. Projet privé.

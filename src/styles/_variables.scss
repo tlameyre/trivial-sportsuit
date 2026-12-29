@@ -1,7 +1,9 @@
 // Typography
 $font-text: 'Manrope', sans-serif;
 $font-title: 'Unbounded', sans-serif;
+$font-moto: 'Saira', sans-serif; // stands in for MotoGP's own typeface
 
+$text-xxs: 12px;
 $text-xs: 13px;
 $text-sm: 15px;
 $text-md: 16px;
@@ -27,6 +29,7 @@ $grey-dark: #E4E4EA;
 $grey-border: #C9C9D1;
 $muted: #5C5C66;
 $lime: #E2F163; // app mark
+$plate: #161616; // behind rider numbers
 
 // Missed clubs
 $miss-bg: #FFDCD6;
@@ -39,6 +42,49 @@ $leagues: (
   'fra': (bg: #085FFF, fg: #FFFFFF, pill: #FF7FDE, pill-fg: #262626, accent: #FF7FDE, accent-fg: #262626, ring: rgba(#96DAFF, 0.35)),
   'ita': (bg: #1D416F, fg: #FFFFFF, pill: #00E8DA, pill-fg: #02235C, accent: #00E8DA, accent-fg: #02235C, ring: rgba($white, 0.18)),
   'ger': (bg: #E30613, fg: #FFFFFF, pill: #FFFFFF, pill-fg: #191E24, accent: #E30613, accent-fg: #FFFFFF, ring: rgba($white, 0.22)),
+  'ucl': (bg: #0A1045, fg: #FFFFFF, pill: #FFFFFF, pill-fg: #0A1045, accent: #3B5BFF, accent-fg: #FFFFFF, ring: rgba($white, 0.18)),
+  'motogp': (bg: #C80502, fg: #FFFFFF, pill: #FAEC25, pill-fg: #161616, accent: #FAEC25, accent-fg: #161616, ring: rgba($white, 0.2)),
+  'f1': (bg: #E10600, fg: #FFFFFF, pill: #15151E, pill-fg: #FFFFFF, accent: #15151E, accent-fg: #FFFFFF, ring: rgba($white, 0.2)),
+  'top14': (bg: #0F1B3D, fg: #FFFFFF, pill: #D22D3F, pill-fg: #FFFFFF, accent: #D22D3F, accent-fg: #FFFFFF, ring: rgba($white, 0.18)),
+  'nba': (bg: #1D428A, fg: #FFFFFF, pill: #C8102E, pill-fg: #FFFFFF, accent: #C8102E, accent-fg: #FFFFFF, ring: rgba($white, 0.18)),
+  'nfl': (bg: #0B5D3B, fg: #FFFFFF, pill: #FFFFFF, pill-fg: #0B3D2A, accent: #0B5D3B, accent-fg: #FFFFFF, ring: rgba($white, 0.18)),
+  'nhl': (bg: #2B3036, fg: #FFFFFF, pill: #B9C0C7, pill-fg: #111111, accent: #B9C0C7, accent-fg: #111111, ring: rgba($white, 0.18)),
+  'mlb': (bg: #BF0D3E, fg: #FFFFFF, pill: #041E42, pill-fg: #FFFFFF, accent: #041E42, accent-fg: #FFFFFF, ring: rgba($white, 0.18)),
+);
+
+// Game mode and sport cards
+$cards: (
+  'find-all': (bg: $lime, fg: $ink, pill: $ink, pill-fg: $white, ring: rgba($ink, 0.16)),
+  'foot': (bg: #0E7A46, fg: $white, pill: $white, pill-fg: $ink, ring: rgba($white, 0.18)),
+  'rugby': (bg: #6B2FB3, fg: $white, pill: $white, pill-fg: $ink, ring: rgba($white, 0.18)),
+  'auto': (bg: #C80502, fg: $white, pill: $white, pill-fg: $ink, ring: rgba($white, 0.18)),
+  'us': (bg: #1D428A, fg: $white, pill: $white, pill-fg: $ink, ring: rgba($white, 0.18)),
+);
+
+// MotoGP and F1 team colors, picked from the 2026 liveries
+$teams: (
+  'ducati': (bg: #C80502, fg: #FFFFFF),
+  'aprilia': (bg: #5F259F, fg: #FFFFFF),
+  'ktm': (bg: #FF7E27, fg: #161616),
+  'tech3': (bg: #0B1E4B, fg: #FFFFFF),
+  'trackhouse': (bg: #262626, fg: #FFFFFF),
+  'vr46': (bg: #E4F000, fg: #161616),
+  'gresini': (bg: #9BAEE4, fg: #161616),
+  'yamaha': (bg: #0A2D82, fg: #FFFFFF),
+  'pramac': (bg: #1F5FD6, fg: #FFFFFF),
+  'hrc': (bg: #E5332A, fg: #FFFFFF),
+  'lcr': (bg: #00793A, fg: #FFFFFF),
+  'mercedes': (bg: #00D2BE, fg: #15151E),
+  'redbull': (bg: #1E2A5A, fg: #FFFFFF),
+  'ferrari': (bg: #DC0000, fg: #FFFFFF),
+  'mclaren': (bg: #FF8000, fg: #15151E),
+  'racingbulls': (bg: #3350C8, fg: #FFFFFF),
+  'alpine': (bg: #0A6FA8, fg: #FFFFFF),
+  'haas': (bg: #B6BABD, fg: #15151E),
+  'audi': (bg: #52565A, fg: #FFFFFF),
+  'williams': (bg: #005AFF, fg: #FFFFFF),
+  'astonmartin': (bg: #006F62, fg: #FFFFFF),
+  'cadillac': (bg: #1F1F1F, fg: #FFFFFF),
 );
 
 // Spacing (padding and gap)
@@ -51,6 +97,7 @@ $space-xl: 20px;
 $space-xxl: 28px;
 
 // Radius
+$radius-sm: 16px;
 $radius-md: 24px;
 $radius-lg: 30px;
 $radius-xl: 36px;

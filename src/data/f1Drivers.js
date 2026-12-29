@@ -1,0 +1,26 @@
+// 2026 season, final standings order. `id` is the race number, `art` the formula1.com driver code.
+// As for MotoGP, drivers are found by family name only.
+export const F1_DRIVERS = [
+  { id: 12, name: 'Kimi Antonelli', team: 'mercedes', art: 'andant01' },
+  { id: 3, name: 'Max Verstappen', team: 'redbull', art: 'maxver01' },
+  { id: 63, name: 'George Russell', team: 'mercedes', art: 'georus01' },
+  { id: 1, name: 'Lando Norris', team: 'mclaren', art: 'lannor01' },
+  { id: 44, name: 'Lewis Hamilton', team: 'ferrari', art: 'lewham01' },
+  { id: 16, name: 'Charles Leclerc', team: 'ferrari', art: 'chalec01' },
+  { id: 81, name: 'Oscar Piastri', team: 'mclaren', art: 'oscpia01' },
+  { id: 6, name: 'Isack Hadjar', team: 'redbull', art: 'isahad01' },
+  { id: 30, name: 'Liam Lawson', team: 'racingbulls', art: 'lialaw01' },
+  { id: 10, name: 'Pierre Gasly', team: 'alpine', art: 'piegas01' },
+  { id: 41, name: 'Arvid Lindblad', team: 'racingbulls', art: 'arvlin01' },
+  { id: 43, name: 'Franco Colapinto', team: 'alpine', art: 'fracol01' },
+  { id: 87, name: 'Oliver Bearman', team: 'haas', art: 'olibea01' },
+  { id: 5, name: 'Gabriel Bortoleto', team: 'audi', art: 'gabbor01' },
+  { id: 27, name: 'Nico Hülkenberg', team: 'audi', art: 'nichul01' },
+  { id: 55, name: 'Carlos Sainz', team: 'williams', art: 'carsai01' },
+  { id: 31, name: 'Esteban Ocon', team: 'haas', art: 'estoco01' },
+  { id: 14, name: 'Fernando Alonso', team: 'astonmartin', art: 'feralo01' },
+  { id: 23, name: 'Alexander Albon', team: 'williams', art: 'alealb01' },
+  { id: 18, name: 'Lance Stroll', team: 'astonmartin', art: 'lanstr01' },
+  { id: 77, name: 'Valtteri Bottas', team: 'cadillac', art: 'valbot01' },
+  { id: 11, name: 'Sergio Pérez', team: 'cadillac', art: 'serper01' },
+]

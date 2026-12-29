@@ -11,7 +11,7 @@ export default defineConfig({
       manifest: {
         name: 'Trivial Sportsuit',
         short_name: 'Sportsuit',
-        description: 'Retrouve tous les clubs des 5 grands championnats',
+        description: 'Retrouve tous les clubs, équipes et pilotes des grandes compétitions',
         lang: 'fr',
         display: 'standalone',
         background_color: '#1C1C1F',
@@ -22,7 +22,7 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,png}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,webp}'],
         runtimeCaching: [
           {
             urlPattern: /^https:\/\/fonts\.(googleapis|gstatic)\.com\//,

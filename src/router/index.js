@@ -1,10 +1,21 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import HomeView from '../views/HomeView.vue'
 import LeagueGameView from '../views/LeagueGameView.vue'
+import SportView from '../views/SportView.vue'
+import SportsView from '../views/SportsView.vue'
 import { LEAGUES } from '../data/leagues.js'
+import { SPORTS } from '../data/sports.js'
 
 const routes = [
   { path: '/', name: 'home', component: HomeView },
+  { path: '/trouve-les-tous', name: 'sports', component: SportsView },
+  {
+    path: '/trouve-les-tous/:id',
+    name: 'sport',
+    component: SportView,
+    props: true,
+    beforeEnter: (to) => SPORTS.some((sport) => sport.id === to.params.id) || { name: 'sports' },
+  },
   {
     path: '/league/:id',
     name: 'league',

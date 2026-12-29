@@ -393,5 +393,151 @@ export const CLUBS = {
       "id": 268,
       "name": "Borussia Mönchengladbach"
     }
+  ],
+  "ucl": [
+    {
+      "id": 86,
+      "name": "Real Madrid"
+    },
+    {
+      "id": 83,
+      "name": "Barcelona"
+    },
+    {
+      "id": 160,
+      "name": "Paris Saint-Germain"
+    },
+    {
+      "id": 2572,
+      "name": "Como"
+    },
+    {
+      "id": 244,
+      "name": "Real Betis"
+    },
+    {
+      "id": 124,
+      "name": "Borussia Dortmund"
+    },
+    {
+      "id": 364,
+      "name": "Liverpool"
+    },
+    {
+      "id": 2250,
+      "name": "Sporting CP"
+    },
+    {
+      "id": 359,
+      "name": "Arsenal"
+    },
+    {
+      "id": 362,
+      "name": "Aston Villa"
+    },
+    {
+      "id": 382,
+      "name": "Manchester City"
+    },
+    {
+      "id": 432,
+      "name": "Galatasaray"
+    },
+    {
+      "id": 110,
+      "name": "Internazionale"
+    },
+    {
+      "id": 437,
+      "name": "FC Porto"
+    },
+    {
+      "id": 570,
+      "name": "Club Brugge"
+    },
+    {
+      "id": 102,
+      "name": "Villarreal"
+    },
+    {
+      "id": 436,
+      "name": "Fenerbahce"
+    },
+    {
+      "id": 132,
+      "name": "Bayern Munich"
+    },
+    {
+      "id": 1068,
+      "name": "Atlético Madrid"
+    },
+    {
+      "id": 360,
+      "name": "Manchester United"
+    },
+    {
+      "id": 493,
+      "name": "Shakhtar Donetsk"
+    },
+    {
+      "id": 4411,
+      "name": "LASK Linz"
+    },
+    {
+      "id": 134,
+      "name": "VfB Stuttgart"
+    },
+    {
+      "id": 510,
+      "name": "Viking FK"
+    },
+    {
+      "id": 114,
+      "name": "Napoli"
+    },
+    {
+      "id": 11420,
+      "name": "RB Leipzig"
+    },
+    {
+      "id": 166,
+      "name": "Lille"
+    },
+    {
+      "id": 2980,
+      "name": "Bodo/Glimt"
+    },
+    {
+      "id": 104,
+      "name": "AS Roma"
+    },
+    {
+      "id": 175,
+      "name": "Lens"
+    },
+    {
+      "id": 148,
+      "name": "PSV Eindhoven"
+    },
+    {
+      "id": 494,
+      "name": "Slavia Prague"
+    },
+    {
+      "id": 887,
+      "name": "AEK Athens"
+    },
+    {
+      "id": 142,
+      "name": "Feyenoord Rotterdam"
+    },
+    {
+      "id": 21922,
+      "name": "Sabah FK"
+    },
+    {
+      "id": 521,
+      "name": "Slovan Bratislava"
+    }
   ]
 }

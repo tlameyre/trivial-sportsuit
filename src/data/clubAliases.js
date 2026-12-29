@@ -2,6 +2,11 @@
 // The display name is always accepted; aliases are written already normalized.
 // Ambiguous words (paris, manchester, real, united, city, milan, borussia…) are never aliases,
 // and no alias may be the start of another club's alias in the same league.
+// Aliases dropped in one competition, because another of its clubs starts the same way
+export const EXCLUDED_ALIASES = {
+  ucl: ['villa'], // Villarreal
+}
+
 export const CLUB_ALIASES = {
   // Premier League
   359: { aliases: [] },
@@ -108,4 +113,21 @@ export const CLUB_ALIASES = {
   133: { name: 'Schalke 04', aliases: ['schalke'] },
   598: { name: 'Union Berlin', aliases: [] },
   268: { name: 'Mönchengladbach', aliases: ['gladbach', 'borussia monchengladbach', 'moenchengladbach'] },
+
+  // Champions League clubs from other countries
+  2250: { aliases: ['sporting', 'sporting portugal', 'sporting lisbonne'] },
+  432: { aliases: [] },
+  437: { name: 'FC Porto', aliases: ['porto'] },
+  570: { name: 'Club Bruges', aliases: ['bruges', 'brugge', 'club brugge'] },
+  436: { name: 'Fenerbahçe', aliases: [] },
+  493: { name: 'Shakhtar Donetsk', aliases: ['shakhtar', 'chakhtior', 'donetsk'] },
+  4411: { name: 'LASK', aliases: ['lask linz', 'linz'] },
+  510: { name: 'Viking', aliases: ['viking fk'] },
+  2980: { name: 'Bodø/Glimt', aliases: ['bodo', 'glimt'] },
+  148: { name: 'PSV Eindhoven', aliases: ['psv', 'eindhoven'] },
+  494: { name: 'Slavia Prague', aliases: ['slavia'] },
+  887: { name: 'AEK Athènes', aliases: ['aek', 'aek athens'] },
+  142: { name: 'Feyenoord', aliases: ['feyenoord rotterdam'] },
+  21922: { name: 'Sabah', aliases: ['sabah fk'] },
+  521: { name: 'Slovan Bratislava', aliases: ['slovan'] },
 }

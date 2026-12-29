@@ -12,3 +12,19 @@
   font-weight: 600;
   line-height: 1.15;
 }
+
+// Follows the league's typeface when it has one
+@mixin league-title($size) {
+  @include title($size);
+  font-family: var(--league-title-font, #{$font-title});
+  font-stretch: var(--league-title-stretch, normal);
+  font-weight: var(--league-title-weight, 600);
+}
+
+@mixin moto-title($size) {
+  font-family: $font-moto;
+  font-size: $size;
+  font-stretch: 125%;
+  font-weight: 800;
+  line-height: 1.15;
+}

@@ -3,35 +3,45 @@ import { onMounted, ref } from 'vue'
 import AppIcon from './AppIcon.vue'
 
 const props = defineProps({
-  // Returns true when the value named a club
+  // Returns true when the value named an entry
   submit: { type: Function, required: true },
+  noun: { type: String, required: true },
+  feminine: { type: Boolean, default: false },
 })
 
 const value = ref('')
 const input = ref(null)
 
-function check() {
-  if (props.submit(value.value)) value.value = ''
+// `validated` when the player presses Enter or the button, not on each keystroke
+function check(validated) {
+  if (props.submit(value.value, validated)) value.value = ''
 }
 
 onMounted(() => input.value.focus({ preventScroll: true }))
 </script>
 
 <template>
-  <form class="guess-input" @submit.prevent="check">
+  <form class="guess-input" @submit.prevent="check(true)">
+    <!-- A search field, never labelled "nom", so that password managers do not take it for an identity field. Each data- attribute opts out of one of them. -->
     <input
       ref="input"
       v-model="value"
       class="guess-input__field"
-      type="text"
-      aria-label="Nom d’un club"
-      placeholder="Tape un club…"
+      type="search"
+      name="guess-search"
+      :aria-label="`Recherche d’un ${noun}`"
+      :placeholder="`Tape ${feminine ? 'une' : 'un'} ${noun}…`"
       autocomplete="off"
       autocorrect="off"
       autocapitalize="off"
       spellcheck="false"
       enterkeyhint="go"
-      @input="check"
+      data-np-ignore="true"
+      data-1p-ignore
+      data-lpignore="true"
+      data-bwignore="true"
+      data-form-type="other"
+      @input="check(false)"
     />
     <button type="submit" class="guess-input__submit" aria-label="Valider">
       <AppIcon name="arrow-right" :size="20" />
@@ -58,6 +68,11 @@ onMounted(() => input.value.focus({ preventScroll: true }))
     background: transparent;
     color: $ink;
     @include text($text-lg, 700);
+    appearance: none;
+
+    &::-webkit-search-cancel-button {
+      display: none;
+    }
   }
 
   &__submit {

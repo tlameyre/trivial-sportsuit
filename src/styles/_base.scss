@@ -17,6 +17,32 @@ body {
   }
 }
 
+// Same for mode and sport cards, which share the league card design
+@each $id, $palette in $cards {
+  .card--#{$id} {
+    @each $key, $value in $palette {
+      --league-#{$key}: #{$value};
+    }
+  }
+}
+
+// Same for team colors, on rider rows
+@each $id, $palette in $teams {
+  .team--#{$id} {
+    @each $key, $value in $palette {
+      --team-#{$key}: #{$value};
+    }
+  }
+}
+
+// Motor sport titles use their own typeface
+.league--f1,
+.league--motogp {
+  --league-title-font: #{$font-moto};
+  --league-title-stretch: 125%;
+  --league-title-weight: 800;
+}
+
 .visually-hidden {
   position: absolute;
   width: 1px;
