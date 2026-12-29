@@ -53,8 +53,8 @@ const goBack = () => router.push(props.back)
     align-items: center;
     justify-content: center;
     border-radius: 50%;
-    background: $lime;
-    color: $ink;
+    background: $red;
+    color: $white;
     @include title($text-lg);
   }
 

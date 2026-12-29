@@ -1,4 +1,4 @@
-// Draws the PWA icons (lime "TS" disc on ink). macOS only:
+// Draws the PWA icons (red "TS" disc on ink). macOS only:
 // osascript -l JavaScript scripts/make-icons.js
 ObjC.import('AppKit')
 
@@ -13,13 +13,13 @@ function draw(size) {
   $.NSGraphicsContext.setCurrentContext($.NSGraphicsContext.graphicsContextWithBitmapImageRep(rep))
   color('1C1C1F').setFill
   $.NSBezierPath.fillRect($.NSMakeRect(0, 0, size, size))
-  color('E2F163').setFill
+  color('D93A32').setFill
   // Kept inside the maskable safe zone
   $.NSBezierPath.bezierPathWithOvalInRect($.NSMakeRect(size * 0.17, size * 0.17, size * 0.66, size * 0.66)).fill
   const text = $('TS')
   const attributes = $.NSMutableDictionary.alloc.init
   attributes.setObjectForKey($.NSFont.systemFontOfSizeWeight(size * 0.26, 0.6), $.NSFontAttributeName)
-  attributes.setObjectForKey(color('1C1C1F'), $.NSForegroundColorAttributeName)
+  attributes.setObjectForKey(color('FFFFFF'), $.NSForegroundColorAttributeName)
   const box = text.sizeWithAttributes(attributes)
   text.drawAtPointWithAttributes($.NSMakePoint((size - box.width) / 2, (size - box.height) / 2), attributes)
   rep.representationUsingTypeProperties($.NSBitmapImageFileTypePNG, $()).writeToFileAtomically(`public/icons/icon-${size}.png`, true)

@@ -2,10 +2,13 @@
 
 PWA quiz sport. Mode « Trouve-les tous » : retrouver chaque nom d'un classement (clubs de foot, de Champions League et de Top 14, équipes NBA/NFL/NHL/MLB, pilotes F1 et MotoGP) en le tapant. Navigation : modes → sports → championnats → partie.
 
+Mode « Parcours mystère » (`/parcours`) : série de 10 footballeurs à deviner d'après leurs clubs. Indices à la demande, « Passer » possible, fautes tolérées à la validation.
+
 ## Commandes
 
 - `npm run dev` / `npm run build` / `npm run preview`
 - `npm run fetch-riders` — régénère `src/data/riders.js` et les numéros (API MotoGP, saison 2026)
+- `npm run fetch-careers` — régénère `src/data/players.js` (infobox Wikipédia) et les logos manquants. Liste des joueurs : `scripts/careerPlayers.mjs` ; noms et logos de clubs : `scripts/careerClubs.mjs`
 - `npm test` — règles de saisie et intégrité des données
 - `npm run fetch-clubs` — régénère `src/data/clubs.js` et les logos (API ESPN, macOS `sips`)
 - `npm run fetch-franchises` — idem pour NBA/NFL/NHL/MLB (`src/data/franchises.js`)
@@ -45,7 +48,7 @@ src/
 
 Pas de valeurs brutes pour les couleurs : utiliser `_variables.scss`. Typographie via les mixins `text($size, $weight)` et `title($size)`.
 
-Couleurs par championnat : map `$leagues`, exposée en `--league-*` par la classe `league--{id}`. Cartes de mode et de sport : map `$cards` (`card--{id}`). Couleurs d'écurie : map `$teams`, `--team-*` par `team--{id}`.
+Couleurs par championnat : map `$leagues`, exposée en `--league-*` par la classe `league--{id}`. Cartes de mode et de sport : map `$cards` (`card--{id}`). Couleurs de l'app : `$red` (Trouve-les tous), `$navy` (Parcours mystère), pas de rose ni de jaune. Couleurs d'écurie : map `$teams`, `--team-*` par `team--{id}`.
 
 Responsive mobile-first, `@media (min-width: $bp-laptop)` regroupé à la fin du bloc `<style>`.
 

@@ -12,7 +12,8 @@
     "fetch-riders": "node scripts/fetch-riders.mjs",
     "fetch-f1": "node scripts/fetch-f1.mjs",
     "fetch-rugby": "node scripts/fetch-rugby.mjs",
-    "fetch-franchises": "node scripts/fetch-franchises.mjs"
+    "fetch-franchises": "node scripts/fetch-franchises.mjs",
+    "fetch-careers": "node scripts/fetch-careers.mjs"
   },
   "dependencies": {
     "pinia": "^3.0.4",

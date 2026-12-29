@@ -1,4 +1,5 @@
 import { createRouter, createWebHistory } from 'vue-router'
+import CareerGameView from '../views/CareerGameView.vue'
 import HomeView from '../views/HomeView.vue'
 import LeagueGameView from '../views/LeagueGameView.vue'
 import SportView from '../views/SportView.vue'
@@ -8,6 +9,7 @@ import { SPORTS } from '../data/sports.js'
 
 const routes = [
   { path: '/', name: 'home', component: HomeView },
+  { path: '/parcours', name: 'career', component: CareerGameView },
   { path: '/trouve-les-tous', name: 'sports', component: SportsView },
   {
     path: '/trouve-les-tous/:id',
