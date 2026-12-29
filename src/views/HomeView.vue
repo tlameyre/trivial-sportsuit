@@ -1,5 +1,6 @@
 <script setup>
 import { SPORTS } from '../data/sports.js'
+import AppIcon from '../components/AppIcon.vue'
 import CardBadge from '../components/CardBadge.vue'
 import NavCard from '../components/NavCard.vue'
 import NavPage from '../components/NavPage.vue'
@@ -10,7 +11,7 @@ import NavPage from '../components/NavPage.vue'
     <li>
       <NavCard class="home__mode card--find-all" :to="{ name: 'sports' }" title="Trouve-les tous" :pills="[`${SPORTS.length} sports`]">
         <template #badge>
-          <CardBadge class="home__badge">1→n</CardBadge>
+          <CardBadge><AppIcon name="list-ul" :size="24" /></CardBadge>
         </template>
         <p class="home__description">Remplis le classement : retrouve chaque nom.</p>
       </NavCard>
