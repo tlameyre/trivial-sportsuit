@@ -1,4 +1,5 @@
 <script setup>
+import { assetUrl } from '../utils/assetUrl.js'
 import RiderNumber from './RiderNumber.vue'
 import { TEAM_NAMES } from '../data/teams.js'
 
@@ -20,7 +21,7 @@ defineProps({
     <template v-else>
       <RiderNumber v-if="entry.team" :rider="entry" />
       <span v-else class="entry-row__logo">
-        <img :src="entry.logo" alt="" />
+        <img :src="assetUrl(entry.logo)" alt="" />
       </span>
       <span class="entry-row__identity">
         <span class="entry-row__name">{{ entry.name }}</span>

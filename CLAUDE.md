@@ -17,7 +17,7 @@ Mode « Parcours mystère » : réglages sur `/parcours` (époque : tous, en act
 ## Stack
 
 - **Vue 3** avec `<script setup>` + Composition API (pas d'Options API)
-- **Vue Router** — historique `createWebHistory`, base `/`
+- **Vue Router** — historique `createWebHistory`, base `/trivial-sportsuit/` (GitHub Pages, déployé à chaque push sur `main`). Chemins de `public/` : passer par `assetUrl` au rendu
 - **Pinia** — setup syntax (`defineStore` avec une fonction)
 - **SCSS** — variables dans `src/styles/_variables.scss`, mixins disponibles partout
 - **Vite** + `vite-plugin-pwa` — pas de TypeScript, tout en `.js` / `.vue`

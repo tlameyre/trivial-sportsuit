@@ -1,4 +1,6 @@
 <script setup>
+import { assetUrl } from '../utils/assetUrl.js'
+
 defineProps({
   league: { type: Object, required: true },
 })
@@ -6,7 +8,7 @@ defineProps({
 
 <template>
   <span class="league-badge" :class="{ 'league-badge--wide': league.wideLogo }">
-    <img class="league-badge__logo" :src="`/logos/leagues/${league.logo}`" :alt="league.name" />
+    <img class="league-badge__logo" :src="assetUrl(`/logos/leagues/${league.logo}`)" :alt="league.name" />
   </span>
 </template>
 

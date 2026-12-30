@@ -1,4 +1,6 @@
 <script setup>
+import { assetUrl } from '../utils/assetUrl.js'
+
 defineProps({
   // Stints in the order played: { name, from, to, loan, apps, goals, logo }
   // Goals are shown once the player is revealed
@@ -14,7 +16,7 @@ const short = (name) => name.replace(/[^\p{L}]/gu, '').slice(0, 3).toUpperCase()
   <ol class="career-timeline">
     <li v-for="(club, index) in clubs" :key="index" class="career-timeline__club">
       <span class="career-timeline__logo" aria-hidden="true">
-        <img v-if="club.logo" :src="club.logo" alt="" />
+        <img v-if="club.logo" :src="assetUrl(club.logo)" alt="" />
         <span v-else class="career-timeline__initials">{{ short(club.name) }}</span>
       </span>
       <span class="career-timeline__identity">

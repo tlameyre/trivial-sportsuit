@@ -1,4 +1,6 @@
 <script setup>
+import { assetUrl } from '../utils/assetUrl.js'
+
 defineProps({
   rider: { type: Object, required: true },
 })
@@ -6,7 +8,7 @@ defineProps({
 
 <template>
   <span class="rider-number">
-    <img v-if="rider.art" class="rider-number__art" :src="rider.art" :alt="`Numéro ${rider.id}`" />
+    <img v-if="rider.art" class="rider-number__art" :src="assetUrl(rider.art)" :alt="`Numéro ${rider.id}`" />
     <span v-else class="rider-number__text">{{ rider.id }}</span>
   </span>
 </template>
