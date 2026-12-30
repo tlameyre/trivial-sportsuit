@@ -1,14 +1,15 @@
-// Generates src/data/players.js from the infoboxes of English Wikipedia, and fetches from ESPN
+// Generates src/data/players.js from the English Wikipedia articles, and fetches from ESPN
 // the club logos that are missing. Resizing relies on macOS `sips`.
 import { existsSync, writeFileSync } from 'node:fs'
 import { CAREER_PLAYERS } from './careerPlayers.mjs'
 import { CLUB_LOGO_IDS, CLUB_NAMES } from './careerClubs.mjs'
-import { fetchOk, saveImage } from './download.mjs'
+import { parseHonours } from './careerHonours.mjs'
+import { saveImage } from './download.mjs'
 import { normalize } from '../src/utils/matchEntry.js'
 
 const LOGO_DIR = 'public/logos/clubs'
 const LOGO_SIZE = 128
-const BATCH = 40
+const BATCH = 10
 const ESPN_LEAGUES = [
   'eng.1', 'eng.2', 'esp.1', 'esp.2', 'ita.1', 'ita.2', 'ger.1', 'ger.2', 'fra.1', 'fra.2',
   'ned.1', 'por.1', 'bel.1', 'sco.1', 'tur.1', 'gre.1', 'sui.1', 'aut.1', 'swe.1', 'nor.1', 'den.1',
@@ -18,21 +19,45 @@ const ESPN_LEAGUES = [
 // Reserve sides are not part of a career worth guessing
 const RESERVES = /( B| C| II| 2)$|-2 |Castilla|^Jong |Amateure|Atlètic|Atlético B|Sevilla Atlético|Primavera/
 
-async function fetchInfoboxes(titles) {
+const pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
+
+// Wikipedia answers 429 to requests sent too quickly
+async function fetchWikipedia(params) {
+  for (let attempt = 1; ; attempt++) {
+    const response = await fetch(`https://en.wikipedia.org/w/api.php?${new URLSearchParams(params)}`, {
+      headers: { 'User-Agent': 'quiz-data-script' },
+    })
+    if (response.ok) return response.json()
+    if (response.status !== 429 || attempt === 5) throw new Error(`${response.status} Wikipedia`)
+    await pause(Number(response.headers.get('retry-after') ?? 10 * attempt) * 1000)
+  }
+}
+
+async function fetchArticles(titles) {
   const pages = new Map()
   for (let start = 0; start < titles.length; start += BATCH) {
     const batch = titles.slice(start, start + BATCH)
-    const params = new URLSearchParams({
-      action: 'query', prop: 'revisions', rvprop: 'content', rvslots: 'main', rvsection: '0',
+    const params = {
+      action: 'query', prop: 'revisions', rvprop: 'content', rvslots: 'main',
       redirects: '1', format: 'json', formatversion: '2', titles: batch.join('|'),
-    })
-    const { query } = await (await fetchOk(`https://en.wikipedia.org/w/api.php?${params}`)).json()
-    const renamed = new Map([...(query.normalized ?? []), ...(query.redirects ?? [])].map((item) => [item.from, item.to]))
+    }
+    const contents = new Map()
+    const renamed = new Map()
+    // Long articles do not all fit in one answer: the rest comes with `continue`
+    let next = {}
+    do {
+      await pause(1000)
+      const data = await fetchWikipedia({ ...params, ...next })
+      for (const item of [...(data.query.normalized ?? []), ...(data.query.redirects ?? [])]) renamed.set(item.from, item.to)
+      for (const page of data.query.pages) {
+        if (page.revisions) contents.set(page.title, page.revisions[0].slots.main.content)
+      }
+      next = data.continue
+    } while (next)
     for (const title of batch) {
       let target = title
       while (renamed.has(target)) target = renamed.get(target)
-      const page = query.pages.find((item) => item.title === target)
-      pages.set(title, page?.revisions?.[0].slots.main.content)
+      pages.set(title, contents.get(target))
     }
   }
   return pages
@@ -42,7 +67,7 @@ const clean = (value) => value.replace(/<ref[^>]*\/>|<ref[\s\S]*?<\/ref>|<!--[\s
 
 function parseCareer(wikitext) {
   const fields = Object.fromEntries(
-    [...wikitext.matchAll(/^\s*\|\s*((?:years|clubs|caps)\d+)\s*=(.*)$/gm)].map((match) => [match[1], clean(match[2])]),
+    [...wikitext.matchAll(/^\s*\|\s*((?:years|clubs|caps|goals)\d+)\s*=(.*)$/gm)].map((match) => [match[1], clean(match[2])]),
   )
   const career = []
   for (let index = 1; fields[`clubs${index}`]; index++) {
@@ -55,7 +80,11 @@ function parseCareer(wikitext) {
     // "2023–" is still running, "2005" lasted one season
     const to = years.length > 1 ? Number(years[1]) || null : from
     const apps = fields[`caps${index}`]?.match(/\d+/)
-    career.push({ page: link?.[1] ?? label, label, from, to, loan: /→|loan/i.test(value), apps: apps ? Number(apps[0]) : null })
+    const goals = fields[`goals${index}`]?.match(/\d+/)
+    career.push({
+      page: link?.[1] ?? label, label, from, to, loan: /→|loan/i.test(value),
+      apps: apps ? Number(apps[0]) : null, goals: goals ? Number(goals[0]) : null,
+    })
   }
   return career
 }
@@ -78,7 +107,7 @@ async function fetchEspnTeams() {
 
 const slug = (name) => normalize(name).replace(/ /g, '-')
 
-const pages = await fetchInfoboxes(CAREER_PLAYERS.map(([title]) => title))
+const pages = await fetchArticles(CAREER_PLAYERS.map(([title]) => title))
 const espn = await fetchEspnTeams()
 const logos = new Map()
 const unmatched = new Set()
@@ -112,7 +141,7 @@ for (const [title, nationality, position, aliases = []] of CAREER_PLAYERS) {
   for (const { page, label, ...stint } of career) {
     clubs.push({ name: CLUB_NAMES[label] ?? label, ...stint, logo: await logoOf({ page, label }) })
   }
-  players.push({ id: slug(name), name, nationality, position, aliases, clubs })
+  players.push({ id: slug(name), name, nationality, position, aliases, clubs, ...parseHonours(pages.get(title)) })
 }
 
 writeFileSync(

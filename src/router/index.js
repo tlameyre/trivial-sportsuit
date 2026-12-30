@@ -1,15 +1,23 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import CareerGameView from '../views/CareerGameView.vue'
+import CareerSetupView from '../views/CareerSetupView.vue'
 import HomeView from '../views/HomeView.vue'
 import LeagueGameView from '../views/LeagueGameView.vue'
 import SportView from '../views/SportView.vue'
 import SportsView from '../views/SportsView.vue'
 import { LEAGUES } from '../data/leagues.js'
 import { SPORTS } from '../data/sports.js'
+import { isResumable, useGameStore } from '../store/gameStore.js'
 
 const routes = [
   { path: '/', name: 'home', component: HomeView },
-  { path: '/parcours', name: 'career', component: CareerGameView },
+  { path: '/parcours', name: 'career', component: CareerSetupView },
+  {
+    path: '/parcours/partie',
+    name: 'career-game',
+    component: CareerGameView,
+    beforeEnter: () => isResumable(useGameStore().career) || { name: 'career' },
+  },
   { path: '/trouve-les-tous', name: 'sports', component: SportsView },
   {
     path: '/trouve-les-tous/:id',

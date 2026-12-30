@@ -4,12 +4,14 @@ import { LEAGUES } from '../data/leagues.js'
 import { SPORTS } from '../data/sports.js'
 import { getLeagueEntries } from '../utils/leagueEntries.js'
 import { PLAYERS } from '../data/players.js'
+import { DEFAULT_SETTINGS } from '../utils/careerSettings.js'
 import CareerGameView from './CareerGameView.vue'
 import LeagueGameView from './LeagueGameView.vue'
 
 const views = [
   { label: 'Accueil', to: '/' },
-  { label: 'Parcours mystère', to: '/parcours' },
+  { label: 'Parcours mystère · réglages', to: '/parcours' },
+  { label: 'Parcours mystère · partie', to: '/parcours/partie' },
   { label: 'Trouve-les tous', to: '/trouve-les-tous' },
   ...SPORTS.map((sport) => ({ label: sport.name, to: `/trouve-les-tous/${sport.id}` })),
   ...LEAGUES.map((league) => ({ label: `Partie ${league.name}`, to: `/league/${league.id}` })),
@@ -27,7 +29,7 @@ function openCareer(state) {
     outcome: state === 'end' ? (outcomes[position] ?? 'found') : (outcomes.slice(0, 2)[position] ?? null),
   }))
   if (state === 'found' || state === 'passed') rounds[2].outcome = state
-  careerPreview.value = { key: state, mock: { rounds, index: state === 'end' ? 9 : 2, elapsed: 84_000, over: state === 'end' } }
+  careerPreview.value = { key: state, mock: { settings: DEFAULT_SETTINGS, rounds, index: state === 'end' ? 9 : 2, elapsed: 84_000, over: state === 'end' } }
 }
 
 function openEnd(leagueId) {

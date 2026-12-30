@@ -14,6 +14,7 @@ export const PLAYERS = [
         "to": 2001,
         "loan": false,
         "apps": 40,
+        "goals": 16,
         "logo": "/logos/clubs/2720.png"
       },
       {
@@ -22,6 +23,7 @@ export const PLAYERS = [
         "to": 2004,
         "loan": false,
         "apps": 74,
+        "goals": 35,
         "logo": "/logos/clubs/139.png"
       },
       {
@@ -30,6 +32,7 @@ export const PLAYERS = [
         "to": 2006,
         "loan": false,
         "apps": 70,
+        "goals": 23,
         "logo": "/logos/clubs/111.png"
       },
       {
@@ -38,6 +41,7 @@ export const PLAYERS = [
         "to": 2009,
         "loan": false,
         "apps": 88,
+        "goals": 57,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -46,6 +50,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 29,
+        "goals": 16,
         "logo": "/logos/clubs/83.png"
       },
       {
@@ -54,6 +59,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": true,
         "apps": 29,
+        "goals": 14,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -62,6 +68,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 32,
+        "goals": 28,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -70,6 +77,7 @@ export const PLAYERS = [
         "to": 2016,
         "loan": false,
         "apps": 122,
+        "goals": 113,
         "logo": "/logos/clubs/160.png"
       },
       {
@@ -78,6 +86,7 @@ export const PLAYERS = [
         "to": 2018,
         "loan": false,
         "apps": 33,
+        "goals": 17,
         "logo": "/logos/clubs/360.png"
       },
       {
@@ -86,6 +95,7 @@ export const PLAYERS = [
         "to": 2019,
         "loan": false,
         "apps": 56,
+        "goals": 52,
         "logo": "/logos/clubs/187.png"
       },
       {
@@ -94,7 +104,119 @@ export const PLAYERS = [
         "to": 2023,
         "loan": false,
         "apps": 64,
+        "goals": 34,
         "logo": "/logos/clubs/103.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 11
+      },
+      {
+        "name": "Serie A",
+        "count": 5
+      },
+      {
+        "name": "Ligue 1",
+        "count": 4
+      },
+      {
+        "name": "Coupe de la Ligue",
+        "count": 3
+      },
+      {
+        "name": "Eredivisie",
+        "count": 2
+      },
+      {
+        "name": "Coupe de France",
+        "count": 2
+      },
+      {
+        "name": "Coupe des Pays-Bas",
+        "count": 1
+      },
+      {
+        "name": "Liga",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      },
+      {
+        "name": "Coupe de la Ligue anglaise",
+        "count": 1
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Prix Puskás",
+        "years": [
+          2013
+        ]
+      },
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2007,
+          2009,
+          2013,
+          2014
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Serie A",
+        "years": [
+          2008,
+          2009,
+          2011
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Serie A",
+        "years": [
+          2009,
+          2012
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Ligue 1",
+        "years": [
+          2013,
+          2014,
+          2016
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Ligue 1",
+        "years": [
+          2013,
+          2014,
+          2016
+        ]
+      },
+      {
+        "name": "Guldbollen (meilleur Suédois)",
+        "years": [
+          2005,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2020
+        ]
       }
     ]
   },
@@ -111,6 +233,7 @@ export const PLAYERS = [
         "to": 2003,
         "loan": false,
         "apps": 25,
+        "goals": 3,
         "logo": "/logos/clubs/2250.png"
       },
       {
@@ -119,6 +242,7 @@ export const PLAYERS = [
         "to": 2009,
         "loan": false,
         "apps": 196,
+        "goals": 84,
         "logo": "/logos/clubs/360.png"
       },
       {
@@ -127,6 +251,7 @@ export const PLAYERS = [
         "to": 2018,
         "loan": false,
         "apps": 292,
+        "goals": 311,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -135,6 +260,7 @@ export const PLAYERS = [
         "to": 2021,
         "loan": false,
         "apps": 98,
+        "goals": 81,
         "logo": "/logos/clubs/111.png"
       },
       {
@@ -143,6 +269,7 @@ export const PLAYERS = [
         "to": 2022,
         "loan": false,
         "apps": 40,
+        "goals": 19,
         "logo": "/logos/clubs/360.png"
       },
       {
@@ -151,7 +278,165 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 122,
+        "goals": 115,
         "logo": "/logos/clubs/817.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 8
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 5
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 4
+      },
+      {
+        "name": "Premier League",
+        "count": 3
+      },
+      {
+        "name": "Coupe de la Ligue anglaise",
+        "count": 2
+      },
+      {
+        "name": "Liga",
+        "count": 2
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 2
+      },
+      {
+        "name": "Serie A",
+        "count": 2
+      },
+      {
+        "name": "Ligue des nations",
+        "count": 2
+      },
+      {
+        "name": "Supertaça Cândido de Oliveira",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 1
+      },
+      {
+        "name": "Saudi Pro League",
+        "count": 1
+      },
+      {
+        "name": "Arab Club Champions Cup",
+        "count": 1
+      },
+      {
+        "name": "Euro",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Ballon d’Or",
+        "years": [
+          2008,
+          2013,
+          2014,
+          2016,
+          2017
+        ]
+      },
+      {
+        "name": "Meilleur joueur FIFA",
+        "years": [
+          2008,
+          2016,
+          2017
+        ]
+      },
+      {
+        "name": "Meilleur joueur UEFA",
+        "years": [
+          2014,
+          2016,
+          2017
+        ]
+      },
+      {
+        "name": "Soulier d’or européen",
+        "years": [
+          2008,
+          2011,
+          2014,
+          2015
+        ]
+      },
+      {
+        "name": "Prix Puskás",
+        "years": [
+          2009
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Premier League",
+        "years": [
+          2007,
+          2008
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Premier League",
+        "years": [
+          2008
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Liga",
+        "years": [
+          2011,
+          2014,
+          2015
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Liga",
+        "years": [
+          2014
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Serie A",
+        "years": [
+          2019,
+          2020
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Serie A",
+        "years": [
+          2021
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Ligue des champions",
+        "years": [
+          2008,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018
+        ]
       }
     ]
   },
@@ -168,6 +453,7 @@ export const PLAYERS = [
         "to": 2021,
         "loan": false,
         "apps": 520,
+        "goals": 474,
         "logo": "/logos/clubs/83.png"
       },
       {
@@ -176,6 +462,7 @@ export const PLAYERS = [
         "to": 2023,
         "loan": false,
         "apps": 58,
+        "goals": 22,
         "logo": "/logos/clubs/160.png"
       },
       {
@@ -184,7 +471,151 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 84,
+        "goals": 76,
         "logo": "/logos/clubs/20232.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 11
+      },
+      {
+        "name": "Liga",
+        "count": 10
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 7
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 4
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 3
+      },
+      {
+        "name": "Ligue 1",
+        "count": 2
+      },
+      {
+        "name": "Copa América",
+        "count": 2
+      },
+      {
+        "name": "MLS Cup",
+        "count": 1
+      },
+      {
+        "name": "Supporters' Shield",
+        "count": 1
+      },
+      {
+        "name": "Leagues Cup",
+        "count": 1
+      },
+      {
+        "name": "Campeones Cup",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      },
+      {
+        "name": "Finalissima",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Ballon d’Or",
+        "years": [
+          2009,
+          2010,
+          2011,
+          2012,
+          2015,
+          2019,
+          2021,
+          2023
+        ]
+      },
+      {
+        "name": "Meilleur joueur FIFA",
+        "years": [
+          2009,
+          2010,
+          2011,
+          2012,
+          2015,
+          2019,
+          2022,
+          2023
+        ]
+      },
+      {
+        "name": "Meilleur joueur UEFA",
+        "years": [
+          2011,
+          2015
+        ]
+      },
+      {
+        "name": "Soulier d’or européen",
+        "years": [
+          2010,
+          2012,
+          2013,
+          2017,
+          2018,
+          2019
+        ]
+      },
+      {
+        "name": "Meilleur joueur du Mondial",
+        "years": [
+          2014,
+          2022
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Liga",
+        "years": [
+          2009,
+          2012,
+          2017,
+          2019,
+          2020,
+          2021
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Liga",
+        "years": [
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2015,
+          2017,
+          2018,
+          2019
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Ligue des champions",
+        "years": [
+          2009,
+          2010,
+          2011,
+          2012,
+          2015,
+          2019
+        ]
       }
     ]
   },
@@ -201,6 +632,7 @@ export const PLAYERS = [
         "to": 2013,
         "loan": false,
         "apps": 179,
+        "goals": 107,
         "logo": "/logos/clubs/2674.png"
       },
       {
@@ -209,6 +641,7 @@ export const PLAYERS = [
         "to": 2017,
         "loan": false,
         "apps": 123,
+        "goals": 68,
         "logo": "/logos/clubs/83.png"
       },
       {
@@ -217,6 +650,7 @@ export const PLAYERS = [
         "to": 2023,
         "loan": false,
         "apps": 112,
+        "goals": 82,
         "logo": "/logos/clubs/160.png"
       },
       {
@@ -225,6 +659,7 @@ export const PLAYERS = [
         "to": 2025,
         "loan": false,
         "apps": 3,
+        "goals": 0,
         "logo": "/logos/clubs/929.png"
       },
       {
@@ -233,7 +668,96 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 48,
+        "goals": 21,
         "logo": "/logos/clubs/2674.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 5
+      },
+      {
+        "name": "Ligue 1",
+        "count": 5
+      },
+      {
+        "name": "Campeonato Paulista",
+        "count": 4
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 3
+      },
+      {
+        "name": "Coupe de France",
+        "count": 3
+      },
+      {
+        "name": "Liga",
+        "count": 2
+      },
+      {
+        "name": "Coupe de la Ligue",
+        "count": 2
+      },
+      {
+        "name": "Copa do Brasil",
+        "count": 1
+      },
+      {
+        "name": "Copa Libertadores",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      },
+      {
+        "name": "Saudi Pro League",
+        "count": 1
+      },
+      {
+        "name": "FIFA Confederations Cup",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Prix Puskás",
+        "years": [
+          2011
+        ]
+      },
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2015,
+          2020
+        ]
+      },
+      {
+        "name": "Meilleur joueur sud-américain",
+        "years": [
+          2011,
+          2012
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Ligue 1",
+        "years": [
+          2018
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Ligue des champions",
+        "years": [
+          2015
+        ]
       }
     ]
   },
@@ -250,6 +774,7 @@ export const PLAYERS = [
         "to": 2018,
         "loan": false,
         "apps": 41,
+        "goals": 16,
         "logo": "/logos/clubs/174.png"
       },
       {
@@ -258,6 +783,7 @@ export const PLAYERS = [
         "to": 2018,
         "loan": true,
         "apps": 27,
+        "goals": 13,
         "logo": "/logos/clubs/160.png"
       },
       {
@@ -266,6 +792,7 @@ export const PLAYERS = [
         "to": 2024,
         "loan": false,
         "apps": 178,
+        "goals": 162,
         "logo": "/logos/clubs/160.png"
       },
       {
@@ -274,7 +801,95 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 83,
+        "goals": 73,
         "logo": "/logos/clubs/86.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Ligue 1",
+        "count": 7
+      },
+      {
+        "name": "Coupe de France",
+        "count": 4
+      },
+      {
+        "name": "Supercoupes",
+        "count": 4
+      },
+      {
+        "name": "Coupe de la Ligue",
+        "count": 2
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      },
+      {
+        "name": "Ligue des nations",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Soulier d’or européen",
+        "years": [
+          2025
+        ]
+      },
+      {
+        "name": "Meilleur buteur du Mondial",
+        "years": [
+          2022,
+          2026
+        ]
+      },
+      {
+        "name": "Trophée Kopa",
+        "years": [
+          2018
+        ]
+      },
+      {
+        "name": "Golden Boy",
+        "years": [
+          2017
+        ]
+      },
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2018
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Liga",
+        "years": [
+          2025,
+          2026
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Ligue 1",
+        "years": [
+          2019,
+          2021,
+          2022,
+          2023,
+          2024
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Ligue des champions",
+        "years": [
+          2024,
+          2026
+        ]
       }
     ]
   },
@@ -291,6 +906,7 @@ export const PLAYERS = [
         "to": 2017,
         "loan": false,
         "apps": 16,
+        "goals": 0,
         "logo": null
       },
       {
@@ -299,6 +915,7 @@ export const PLAYERS = [
         "to": 2019,
         "loan": false,
         "apps": 39,
+        "goals": 14,
         "logo": "/logos/clubs/2715.png"
       },
       {
@@ -307,6 +924,7 @@ export const PLAYERS = [
         "to": 2020,
         "loan": false,
         "apps": 16,
+        "goals": 17,
         "logo": "/logos/clubs/2790.png"
       },
       {
@@ -315,6 +933,7 @@ export const PLAYERS = [
         "to": 2022,
         "loan": false,
         "apps": 67,
+        "goals": 62,
         "logo": "/logos/clubs/124.png"
       },
       {
@@ -323,7 +942,87 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 149,
+        "goals": 128,
         "logo": "/logos/clubs/382.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 3
+      },
+      {
+        "name": "Austrian Bundesliga",
+        "count": 2
+      },
+      {
+        "name": "Premier League",
+        "count": 2
+      },
+      {
+        "name": "Supercoupes",
+        "count": 2
+      },
+      {
+        "name": "Austrian Cup",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Allemagne",
+        "count": 1
+      },
+      {
+        "name": "Coupe de la Ligue anglaise",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Meilleur joueur UEFA",
+        "years": [
+          2023
+        ]
+      },
+      {
+        "name": "Soulier d’or européen",
+        "years": [
+          2023
+        ]
+      },
+      {
+        "name": "Golden Boy",
+        "years": [
+          2020
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Premier League",
+        "years": [
+          2023
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Premier League",
+        "years": [
+          2023
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Bundesliga",
+        "years": [
+          2021
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Ligue des champions",
+        "years": [
+          2021,
+          2023
+        ]
       }
     ]
   },
@@ -340,6 +1039,7 @@ export const PLAYERS = [
         "to": 2005,
         "loan": false,
         "apps": 17,
+        "goals": 4,
         "logo": null
       },
       {
@@ -348,6 +1048,7 @@ export const PLAYERS = [
         "to": 2008,
         "loan": false,
         "apps": 59,
+        "goals": 36,
         "logo": null
       },
       {
@@ -356,6 +1057,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": false,
         "apps": 58,
+        "goals": 32,
         "logo": "/logos/clubs/2990.png"
       },
       {
@@ -364,6 +1066,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 131,
+        "goals": 74,
         "logo": "/logos/clubs/124.png"
       },
       {
@@ -372,6 +1075,7 @@ export const PLAYERS = [
         "to": 2022,
         "loan": false,
         "apps": 253,
+        "goals": 238,
         "logo": "/logos/clubs/132.png"
       },
       {
@@ -380,6 +1084,7 @@ export const PLAYERS = [
         "to": 2026,
         "loan": false,
         "apps": 134,
+        "goals": 83,
         "logo": "/logos/clubs/83.png"
       },
       {
@@ -388,7 +1093,106 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 19,
+        "goals": 9,
         "logo": "/logos/clubs/182.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 11
+      },
+      {
+        "name": "Bundesliga",
+        "count": 10
+      },
+      {
+        "name": "Coupe d’Allemagne",
+        "count": 4
+      },
+      {
+        "name": "Liga",
+        "count": 3
+      },
+      {
+        "name": "Ekstraklasa",
+        "count": 1
+      },
+      {
+        "name": "Polish Cup",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Meilleur joueur FIFA",
+        "years": [
+          2020,
+          2021
+        ]
+      },
+      {
+        "name": "Meilleur joueur UEFA",
+        "years": [
+          2020
+        ]
+      },
+      {
+        "name": "Soulier d’or européen",
+        "years": [
+          2021,
+          2022
+        ]
+      },
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2019,
+          2020
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Liga",
+        "years": [
+          2023
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Bundesliga",
+        "years": [
+          2017,
+          2020
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Bundesliga",
+        "years": [
+          2014,
+          2016,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Ligue des champions",
+        "years": [
+          2020
+        ]
       }
     ]
   },
@@ -405,6 +1209,7 @@ export const PLAYERS = [
         "to": 2009,
         "loan": false,
         "apps": 112,
+        "goals": 43,
         "logo": "/logos/clubs/167.png"
       },
       {
@@ -413,6 +1218,7 @@ export const PLAYERS = [
         "to": 2023,
         "loan": false,
         "apps": 439,
+        "goals": 238,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -421,6 +1227,7 @@ export const PLAYERS = [
         "to": 2026,
         "loan": false,
         "apps": 64,
+        "goals": 38,
         "logo": "/logos/clubs/2276.png"
       },
       {
@@ -429,7 +1236,96 @@ export const PLAYERS = [
         "to": 2026,
         "loan": false,
         "apps": 12,
+        "goals": 10,
         "logo": "/logos/clubs/929.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 10
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 5
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 5
+      },
+      {
+        "name": "Ligue 1",
+        "count": 4
+      },
+      {
+        "name": "Liga",
+        "count": 4
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 3
+      },
+      {
+        "name": "King's Cup",
+        "count": 2
+      },
+      {
+        "name": "Coupe de France",
+        "count": 1
+      },
+      {
+        "name": "Saudi Pro League",
+        "count": 1
+      },
+      {
+        "name": "Ligue des nations",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Ballon d’Or",
+        "years": [
+          2022
+        ]
+      },
+      {
+        "name": "Meilleur joueur UEFA",
+        "years": [
+          2022
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Liga",
+        "years": [
+          2022
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Liga",
+        "years": [
+          2020,
+          2021,
+          2022
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Ligue 1",
+        "years": [
+          2008
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Ligue 1",
+        "years": [
+          2008
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Ligue des champions",
+        "years": [
+          2022
+        ]
       }
     ]
   },
@@ -446,6 +1342,7 @@ export const PLAYERS = [
         "to": 2006,
         "loan": false,
         "apps": 27,
+        "goals": 10,
         "logo": "/logos/clubs/2684.png"
       },
       {
@@ -454,6 +1351,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": false,
         "apps": 29,
+        "goals": 10,
         "logo": "/logos/clubs/145.png"
       },
       {
@@ -462,6 +1360,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 110,
+        "goals": 81,
         "logo": "/logos/clubs/139.png"
       },
       {
@@ -470,6 +1369,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 110,
+        "goals": 69,
         "logo": "/logos/clubs/364.png"
       },
       {
@@ -478,6 +1378,7 @@ export const PLAYERS = [
         "to": 2020,
         "loan": false,
         "apps": 191,
+        "goals": 147,
         "logo": "/logos/clubs/83.png"
       },
       {
@@ -486,6 +1387,7 @@ export const PLAYERS = [
         "to": 2022,
         "loan": false,
         "apps": 67,
+        "goals": 32,
         "logo": "/logos/clubs/1068.png"
       },
       {
@@ -494,6 +1396,7 @@ export const PLAYERS = [
         "to": 2022,
         "loan": false,
         "apps": 14,
+        "goals": 8,
         "logo": "/logos/clubs/2684.png"
       },
       {
@@ -502,6 +1405,7 @@ export const PLAYERS = [
         "to": 2023,
         "loan": false,
         "apps": 45,
+        "goals": 24,
         "logo": "/logos/clubs/6273.png"
       },
       {
@@ -510,7 +1414,97 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 85,
+        "goals": 47,
         "logo": "/logos/clubs/20232.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Liga",
+        "count": 5
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 4
+      },
+      {
+        "name": "Supercoupes",
+        "count": 3
+      },
+      {
+        "name": "Uruguayan Primera División",
+        "count": 2
+      },
+      {
+        "name": "Eredivisie",
+        "count": 1
+      },
+      {
+        "name": "Coupe des Pays-Bas",
+        "count": 1
+      },
+      {
+        "name": "Coupe de la Ligue anglaise",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      },
+      {
+        "name": "Campeonato Gaúcho",
+        "count": 1
+      },
+      {
+        "name": "Recopa Gaúcha",
+        "count": 1
+      },
+      {
+        "name": "MLS Cup",
+        "count": 1
+      },
+      {
+        "name": "Supporters' Shield",
+        "count": 1
+      },
+      {
+        "name": "Campeones Cup",
+        "count": 1
+      },
+      {
+        "name": "Copa América",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Soulier d’or européen",
+        "years": [
+          2014,
+          2016
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Premier League",
+        "years": [
+          2014
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Premier League",
+        "years": [
+          2014
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Liga",
+        "years": [
+          2016
+        ]
       }
     ]
   },
@@ -530,6 +1524,7 @@ export const PLAYERS = [
         "to": 2006,
         "loan": false,
         "apps": 54,
+        "goals": 23,
         "logo": "/logos/clubs/11.png"
       },
       {
@@ -538,6 +1533,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 175,
+        "goals": 74,
         "logo": "/logos/clubs/1068.png"
       },
       {
@@ -546,6 +1542,7 @@ export const PLAYERS = [
         "to": 2021,
         "loan": false,
         "apps": 275,
+        "goals": 184,
         "logo": "/logos/clubs/382.png"
       },
       {
@@ -554,7 +1551,48 @@ export const PLAYERS = [
         "to": 2021,
         "loan": false,
         "apps": 4,
+        "goals": 1,
         "logo": "/logos/clubs/83.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Football League/EFL Cup",
+        "count": 6
+      },
+      {
+        "name": "Premier League",
+        "count": 5
+      },
+      {
+        "name": "Supercoupes",
+        "count": 4
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 1
+      },
+      {
+        "name": "Copa América",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Golden Boy",
+        "years": [
+          2007
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Premier League",
+        "years": [
+          2015
+        ]
       }
     ]
   },
@@ -571,6 +1609,7 @@ export const PLAYERS = [
         "to": 1999,
         "loan": false,
         "apps": 105,
+        "goals": 20,
         "logo": "/logos/clubs/174.png"
       },
       {
@@ -579,6 +1618,7 @@ export const PLAYERS = [
         "to": 1999,
         "loan": false,
         "apps": 16,
+        "goals": 3,
         "logo": "/logos/clubs/111.png"
       },
       {
@@ -587,6 +1627,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": false,
         "apps": 254,
+        "goals": 174,
         "logo": "/logos/clubs/359.png"
       },
       {
@@ -595,6 +1636,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": false,
         "apps": 80,
+        "goals": 35,
         "logo": "/logos/clubs/83.png"
       },
       {
@@ -603,6 +1645,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 122,
+        "goals": 51,
         "logo": "/logos/clubs/190.png"
       },
       {
@@ -611,7 +1654,98 @@ export const PLAYERS = [
         "to": 2012,
         "loan": true,
         "apps": 4,
+        "goals": 1,
         "logo": "/logos/clubs/359.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 4
+      },
+      {
+        "name": "Premier League",
+        "count": 2
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 2
+      },
+      {
+        "name": "Liga",
+        "count": 2
+      },
+      {
+        "name": "MLS Eastern Conference",
+        "count": 2
+      },
+      {
+        "name": "Ligue 1",
+        "count": 1
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      },
+      {
+        "name": "Supporters' Shield",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      },
+      {
+        "name": "Euro",
+        "count": 1
+      },
+      {
+        "name": "FIFA Confederations Cup",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Soulier d’or européen",
+        "years": [
+          2004,
+          2005
+        ]
+      },
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2006
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Premier League",
+        "years": [
+          2003,
+          2004,
+          2006
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Premier League",
+        "years": [
+          2002,
+          2004,
+          2005,
+          2006
+        ]
       }
     ]
   },
@@ -628,6 +1762,7 @@ export const PLAYERS = [
         "to": 1994,
         "loan": false,
         "apps": 34,
+        "goals": 34,
         "logo": "/logos/clubs/2022.png"
       },
       {
@@ -636,6 +1771,7 @@ export const PLAYERS = [
         "to": 1996,
         "loan": false,
         "apps": 46,
+        "goals": 42,
         "logo": "/logos/clubs/148.png"
       },
       {
@@ -644,6 +1780,7 @@ export const PLAYERS = [
         "to": 1997,
         "loan": false,
         "apps": 37,
+        "goals": 34,
         "logo": "/logos/clubs/83.png"
       },
       {
@@ -652,6 +1789,7 @@ export const PLAYERS = [
         "to": 2002,
         "loan": false,
         "apps": 68,
+        "goals": 49,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -660,6 +1798,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": false,
         "apps": 127,
+        "goals": 83,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -668,6 +1807,7 @@ export const PLAYERS = [
         "to": 2008,
         "loan": false,
         "apps": 20,
+        "goals": 9,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -676,7 +1816,116 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 52,
+        "goals": 29,
         "logo": "/logos/clubs/874.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 2
+      },
+      {
+        "name": "Liga",
+        "count": 2
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 2
+      },
+      {
+        "name": "Copa América",
+        "count": 2
+      },
+      {
+        "name": "Campeonato Mineiro",
+        "count": 1
+      },
+      {
+        "name": "Coupe des Pays-Bas",
+        "count": 1
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 1
+      },
+      {
+        "name": "UEFA Cup Winners' Cup",
+        "count": 1
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      },
+      {
+        "name": "Campeonato Paulista",
+        "count": 1
+      },
+      {
+        "name": "Copa do Brasil",
+        "count": 1
+      },
+      {
+        "name": "FIFA Confederations Cup",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Ballon d’Or",
+        "years": [
+          1997,
+          2002
+        ]
+      },
+      {
+        "name": "Meilleur joueur FIFA",
+        "years": [
+          1996,
+          1997,
+          2002
+        ]
+      },
+      {
+        "name": "Soulier d’or européen",
+        "years": [
+          1997
+        ]
+      },
+      {
+        "name": "Meilleur joueur du Mondial",
+        "years": [
+          1998
+        ]
+      },
+      {
+        "name": "Meilleur buteur du Mondial",
+        "years": [
+          2002
+        ]
+      },
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2002
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Liga",
+        "years": [
+          1997,
+          2004
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Serie A",
+        "years": [
+          1998
+        ]
       }
     ]
   },
@@ -693,6 +1942,7 @@ export const PLAYERS = [
         "to": 2001,
         "loan": false,
         "apps": 89,
+        "goals": 47,
         "logo": "/logos/clubs/6273.png"
       },
       {
@@ -701,6 +1951,7 @@ export const PLAYERS = [
         "to": 2003,
         "loan": false,
         "apps": 55,
+        "goals": 17,
         "logo": "/logos/clubs/160.png"
       },
       {
@@ -709,6 +1960,7 @@ export const PLAYERS = [
         "to": 2008,
         "loan": false,
         "apps": 145,
+        "goals": 70,
         "logo": "/logos/clubs/83.png"
       },
       {
@@ -717,6 +1969,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 76,
+        "goals": 20,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -725,6 +1978,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 56,
+        "goals": 23,
         "logo": "/logos/clubs/819.png"
       },
       {
@@ -733,6 +1987,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 58,
+        "goals": 20,
         "logo": null
       },
       {
@@ -741,6 +1996,7 @@ export const PLAYERS = [
         "to": 2015,
         "loan": false,
         "apps": 25,
+        "goals": 8,
         "logo": "/logos/clubs/222.png"
       },
       {
@@ -749,6 +2005,7 @@ export const PLAYERS = [
         "to": 2015,
         "loan": false,
         "apps": 7,
+        "goals": 0,
         "logo": "/logos/clubs/3445.png"
       },
       {
@@ -757,7 +2014,91 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 1,
+        "goals": 0,
         "logo": null
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 3
+      },
+      {
+        "name": "Liga",
+        "count": 2
+      },
+      {
+        "name": "Copa Sul",
+        "count": 1
+      },
+      {
+        "name": "Campeonato Gaúcho",
+        "count": 1
+      },
+      {
+        "name": "UEFA Intertoto Cup",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Serie A",
+        "count": 1
+      },
+      {
+        "name": "Campeonato Carioca",
+        "count": 1
+      },
+      {
+        "name": "Campeonato Mineiro",
+        "count": 1
+      },
+      {
+        "name": "Copa Libertadores",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      },
+      {
+        "name": "Copa América",
+        "count": 1
+      },
+      {
+        "name": "FIFA Confederations Cup",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Ballon d’Or",
+        "years": [
+          2005
+        ]
+      },
+      {
+        "name": "Meilleur joueur FIFA",
+        "years": [
+          2004,
+          2005
+        ]
+      },
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2004,
+          2005,
+          2006
+        ]
+      },
+      {
+        "name": "Meilleur joueur sud-américain",
+        "years": [
+          2013
+        ]
       }
     ]
   },
@@ -774,6 +2115,7 @@ export const PLAYERS = [
         "to": 2003,
         "loan": false,
         "apps": 59,
+        "goals": 23,
         "logo": "/logos/clubs/2026.png"
       },
       {
@@ -782,6 +2124,7 @@ export const PLAYERS = [
         "to": 2009,
         "loan": false,
         "apps": 193,
+        "goals": 70,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -790,6 +2133,7 @@ export const PLAYERS = [
         "to": 2013,
         "loan": false,
         "apps": 85,
+        "goals": 23,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -798,6 +2142,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 30,
+        "goals": 7,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -806,6 +2151,7 @@ export const PLAYERS = [
         "to": 2017,
         "loan": false,
         "apps": 75,
+        "goals": 24,
         "logo": "/logos/clubs/12011.png"
       },
       {
@@ -814,7 +2160,79 @@ export const PLAYERS = [
         "to": 2014,
         "loan": true,
         "apps": 19,
+        "goals": 2,
         "logo": "/logos/clubs/2026.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 2
+      },
+      {
+        "name": "FIFA Confederations Cup",
+        "count": 2
+      },
+      {
+        "name": "Supercampeonato Paulista",
+        "count": 1
+      },
+      {
+        "name": "Torneio Rio – São Paulo",
+        "count": 1
+      },
+      {
+        "name": "Serie A",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      },
+      {
+        "name": "Liga",
+        "count": 1
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Ballon d’Or",
+        "years": [
+          2007
+        ]
+      },
+      {
+        "name": "Meilleur joueur FIFA",
+        "years": [
+          2007
+        ]
+      },
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2006,
+          2007,
+          2009
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Serie A",
+        "years": [
+          2004,
+          2007
+        ]
       }
     ]
   },
@@ -831,6 +2249,7 @@ export const PLAYERS = [
         "to": 2003,
         "loan": false,
         "apps": 265,
+        "goals": 62,
         "logo": "/logos/clubs/360.png"
       },
       {
@@ -839,6 +2258,7 @@ export const PLAYERS = [
         "to": 1995,
         "loan": true,
         "apps": 5,
+        "goals": 2,
         "logo": "/logos/clubs/394.png"
       },
       {
@@ -847,6 +2267,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": false,
         "apps": 116,
+        "goals": 13,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -855,6 +2276,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 98,
+        "goals": 18,
         "logo": "/logos/clubs/187.png"
       },
       {
@@ -863,6 +2285,7 @@ export const PLAYERS = [
         "to": 2009,
         "loan": true,
         "apps": 18,
+        "goals": 2,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -871,6 +2294,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": true,
         "apps": 11,
+        "goals": 0,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -879,7 +2303,59 @@ export const PLAYERS = [
         "to": 2013,
         "loan": false,
         "apps": 10,
+        "goals": 0,
         "logo": "/logos/clubs/160.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Premier League",
+        "count": 6
+      },
+      {
+        "name": "Supercoupes",
+        "count": 3
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 2
+      },
+      {
+        "name": "MLS Cup",
+        "count": 2
+      },
+      {
+        "name": "Supporters' Shield",
+        "count": 2
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      },
+      {
+        "name": "Liga",
+        "count": 1
+      },
+      {
+        "name": "Ligue 1",
+        "count": 1
+      },
+      {
+        "name": "Tournoi de France",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2001,
+          2003
+        ]
       }
     ]
   },
@@ -896,6 +2372,7 @@ export const PLAYERS = [
         "to": 1992,
         "loan": false,
         "apps": 61,
+        "goals": 6,
         "logo": null
       },
       {
@@ -904,6 +2381,7 @@ export const PLAYERS = [
         "to": 1996,
         "loan": false,
         "apps": 139,
+        "goals": 28,
         "logo": null
       },
       {
@@ -912,6 +2390,7 @@ export const PLAYERS = [
         "to": 2001,
         "loan": false,
         "apps": 151,
+        "goals": 24,
         "logo": "/logos/clubs/111.png"
       },
       {
@@ -920,7 +2399,78 @@ export const PLAYERS = [
         "to": 2006,
         "loan": false,
         "apps": 155,
+        "goals": 37,
         "logo": "/logos/clubs/86.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 5
+      },
+      {
+        "name": "UEFA Intertoto Cup",
+        "count": 2
+      },
+      {
+        "name": "Serie A",
+        "count": 2
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 2
+      },
+      {
+        "name": "Liga",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      },
+      {
+        "name": "Euro",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Ballon d’Or",
+        "years": [
+          1998
+        ]
+      },
+      {
+        "name": "Meilleur joueur FIFA",
+        "years": [
+          1998,
+          2000,
+          2003
+        ]
+      },
+      {
+        "name": "Meilleur joueur du Mondial",
+        "years": [
+          2006
+        ]
+      },
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2001,
+          2002,
+          2003
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Serie A",
+        "years": [
+          2001
+        ]
       }
     ]
   },
@@ -939,6 +2489,7 @@ export const PLAYERS = [
         "to": 2000,
         "loan": false,
         "apps": 3,
+        "goals": 0,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -947,6 +2498,7 @@ export const PLAYERS = [
         "to": 1998,
         "loan": true,
         "apps": 28,
+        "goals": 3,
         "logo": "/logos/clubs/17534.png"
       },
       {
@@ -955,6 +2507,7 @@ export const PLAYERS = [
         "to": 1999,
         "loan": true,
         "apps": 0,
+        "goals": 0,
         "logo": "/logos/clubs/88.png"
       },
       {
@@ -963,6 +2516,7 @@ export const PLAYERS = [
         "to": 2000,
         "loan": true,
         "apps": 13,
+        "goals": 6,
         "logo": "/logos/clubs/84.png"
       },
       {
@@ -971,6 +2525,7 @@ export const PLAYERS = [
         "to": 2004,
         "loan": false,
         "apps": 120,
+        "goals": 48,
         "logo": "/logos/clubs/84.png"
       },
       {
@@ -979,6 +2534,7 @@ export const PLAYERS = [
         "to": 2009,
         "loan": false,
         "apps": 144,
+        "goals": 108,
         "logo": "/logos/clubs/83.png"
       },
       {
@@ -987,6 +2543,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 67,
+        "goals": 33,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -995,6 +2552,7 @@ export const PLAYERS = [
         "to": 2013,
         "loan": false,
         "apps": 53,
+        "goals": 25,
         "logo": null
       },
       {
@@ -1003,6 +2561,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 21,
+        "goals": 9,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -1011,6 +2570,7 @@ export const PLAYERS = [
         "to": 2015,
         "loan": false,
         "apps": 14,
+        "goals": 3,
         "logo": "/logos/clubs/368.png"
       },
       {
@@ -1019,6 +2579,7 @@ export const PLAYERS = [
         "to": 2015,
         "loan": false,
         "apps": 18,
+        "goals": 2,
         "logo": "/logos/clubs/2734.png"
       },
       {
@@ -1027,6 +2588,7 @@ export const PLAYERS = [
         "to": 2018,
         "loan": false,
         "apps": 76,
+        "goals": 44,
         "logo": null
       },
       {
@@ -1035,6 +2597,7 @@ export const PLAYERS = [
         "to": 2018,
         "loan": false,
         "apps": 13,
+        "goals": 6,
         "logo": "/logos/clubs/7648.png"
       },
       {
@@ -1043,7 +2606,57 @@ export const PLAYERS = [
         "to": 2019,
         "loan": false,
         "apps": 17,
+        "goals": 6,
         "logo": null
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Ligue des champions",
+        "count": 4
+      },
+      {
+        "name": "Liga",
+        "count": 3
+      },
+      {
+        "name": "Supercoupes",
+        "count": 3
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 2
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 2
+      },
+      {
+        "name": "African Cup of Nations",
+        "count": 2
+      },
+      {
+        "name": "Serie A",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2005,
+          2006
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Liga",
+        "years": [
+          2006
+        ]
       }
     ]
   },
@@ -1060,6 +2673,7 @@ export const PLAYERS = [
         "to": 2002,
         "loan": false,
         "apps": 64,
+        "goals": 12,
         "logo": "/logos/clubs/2697.png"
       },
       {
@@ -1068,6 +2682,7 @@ export const PLAYERS = [
         "to": 2003,
         "loan": false,
         "apps": 45,
+        "goals": 20,
         "logo": "/logos/clubs/171.png"
       },
       {
@@ -1076,6 +2691,7 @@ export const PLAYERS = [
         "to": 2004,
         "loan": false,
         "apps": 35,
+        "goals": 19,
         "logo": "/logos/clubs/176.png"
       },
       {
@@ -1084,6 +2700,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 226,
+        "goals": 100,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -1092,6 +2709,7 @@ export const PLAYERS = [
         "to": 2013,
         "loan": false,
         "apps": 11,
+        "goals": 8,
         "logo": "/logos/clubs/977.png"
       },
       {
@@ -1100,6 +2718,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 37,
+        "goals": 15,
         "logo": "/logos/clubs/432.png"
       },
       {
@@ -1108,6 +2727,7 @@ export const PLAYERS = [
         "to": 2015,
         "loan": false,
         "apps": 28,
+        "goals": 4,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -1116,6 +2736,7 @@ export const PLAYERS = [
         "to": 2016,
         "loan": false,
         "apps": 33,
+        "goals": 21,
         "logo": "/logos/clubs/9720.png"
       },
       {
@@ -1124,7 +2745,71 @@ export const PLAYERS = [
         "to": 2018,
         "loan": false,
         "apps": 21,
+        "goals": 13,
         "logo": null
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Premier League",
+        "count": 4
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 4
+      },
+      {
+        "name": "Coupe de la Ligue anglaise",
+        "count": 3
+      },
+      {
+        "name": "Supercoupes",
+        "count": 3
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Süper Lig",
+        "count": 1
+      },
+      {
+        "name": "Turkish Cup",
+        "count": 1
+      },
+      {
+        "name": "Western Conference (USL)",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2007
+        ]
+      },
+      {
+        "name": "Meilleur joueur africain",
+        "years": [
+          2006,
+          2009,
+          2010
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Premier League",
+        "years": [
+          2007,
+          2010
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Ligue 1",
+        "years": [
+          2004
+        ]
       }
     ]
   },
@@ -1141,6 +2826,7 @@ export const PLAYERS = [
         "to": 2004,
         "loan": false,
         "apps": 67,
+        "goals": 15,
         "logo": "/logos/clubs/368.png"
       },
       {
@@ -1149,6 +2835,7 @@ export const PLAYERS = [
         "to": 2017,
         "loan": false,
         "apps": 393,
+        "goals": 183,
         "logo": "/logos/clubs/360.png"
       },
       {
@@ -1157,6 +2844,7 @@ export const PLAYERS = [
         "to": 2018,
         "loan": false,
         "apps": 31,
+        "goals": 10,
         "logo": "/logos/clubs/368.png"
       },
       {
@@ -1165,6 +2853,7 @@ export const PLAYERS = [
         "to": 2019,
         "loan": false,
         "apps": 48,
+        "goals": 23,
         "logo": "/logos/clubs/193.png"
       },
       {
@@ -1173,7 +2862,52 @@ export const PLAYERS = [
         "to": 2021,
         "loan": false,
         "apps": 30,
+        "goals": 6,
         "logo": "/logos/clubs/374.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Premier League",
+        "count": 5
+      },
+      {
+        "name": "Supercoupes",
+        "count": 4
+      },
+      {
+        "name": "Football League/EFL Cup",
+        "count": 3
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 2
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 2
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Golden Boy",
+        "years": [
+          2004
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Premier League",
+        "years": [
+          2010
+        ]
       }
     ]
   },
@@ -1190,6 +2924,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": false,
         "apps": 214,
+        "goals": 82,
         "logo": "/logos/clubs/1068.png"
       },
       {
@@ -1198,6 +2933,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 102,
+        "goals": 65,
         "logo": "/logos/clubs/364.png"
       },
       {
@@ -1206,6 +2942,7 @@ export const PLAYERS = [
         "to": 2015,
         "loan": false,
         "apps": 110,
+        "goals": 20,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -1214,6 +2951,7 @@ export const PLAYERS = [
         "to": 2015,
         "loan": true,
         "apps": 10,
+        "goals": 1,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -1222,6 +2960,7 @@ export const PLAYERS = [
         "to": 2016,
         "loan": false,
         "apps": 0,
+        "goals": 0,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -1230,6 +2969,7 @@ export const PLAYERS = [
         "to": 2016,
         "loan": true,
         "apps": 49,
+        "goals": 14,
         "logo": "/logos/clubs/1068.png"
       },
       {
@@ -1238,6 +2978,7 @@ export const PLAYERS = [
         "to": 2018,
         "loan": false,
         "apps": 58,
+        "goals": 13,
         "logo": "/logos/clubs/1068.png"
       },
       {
@@ -1246,7 +2987,42 @@ export const PLAYERS = [
         "to": 2019,
         "loan": false,
         "apps": 35,
+        "goals": 5,
         "logo": null
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Ligue Europa",
+        "count": 2
+      },
+      {
+        "name": "Euro",
+        "count": 2
+      },
+      {
+        "name": "Segunda División",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2008
+        ]
       }
     ]
   },
@@ -1263,6 +3039,7 @@ export const PLAYERS = [
         "to": 2003,
         "loan": false,
         "apps": 80,
+        "goals": 38,
         "logo": "/logos/clubs/3788.png"
       },
       {
@@ -1271,6 +3048,7 @@ export const PLAYERS = [
         "to": 2005,
         "loan": false,
         "apps": 73,
+        "goals": 32,
         "logo": null
       },
       {
@@ -1279,6 +3057,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": false,
         "apps": 166,
+        "goals": 108,
         "logo": "/logos/clubs/94.png"
       },
       {
@@ -1287,6 +3066,7 @@ export const PLAYERS = [
         "to": 2013,
         "loan": false,
         "apps": 77,
+        "goals": 33,
         "logo": "/logos/clubs/83.png"
       },
       {
@@ -1295,6 +3075,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 36,
+        "goals": 13,
         "logo": "/logos/clubs/1068.png"
       },
       {
@@ -1303,6 +3084,7 @@ export const PLAYERS = [
         "to": 2018,
         "loan": false,
         "apps": 117,
+        "goals": 77,
         "logo": "/logos/clubs/17606.png"
       },
       {
@@ -1311,6 +3093,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": true,
         "apps": 4,
+        "goals": 2,
         "logo": null
       },
       {
@@ -1319,7 +3102,50 @@ export const PLAYERS = [
         "to": 2020,
         "loan": false,
         "apps": 28,
+        "goals": 13,
         "logo": "/logos/clubs/7477.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 4
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 3
+      },
+      {
+        "name": "Liga",
+        "count": 3
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      },
+      {
+        "name": "Emperor's Cup",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      },
+      {
+        "name": "Euro",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2010
+        ]
       }
     ]
   },
@@ -1338,6 +3164,7 @@ export const PLAYERS = [
         "to": 1999,
         "loan": false,
         "apps": 117,
+        "goals": 60,
         "logo": null
       },
       {
@@ -1346,6 +3173,7 @@ export const PLAYERS = [
         "to": 2006,
         "loan": false,
         "apps": 208,
+        "goals": 127,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -1354,6 +3182,7 @@ export const PLAYERS = [
         "to": 2009,
         "loan": false,
         "apps": 48,
+        "goals": 9,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -1362,6 +3191,7 @@ export const PLAYERS = [
         "to": 2009,
         "loan": true,
         "apps": 18,
+        "goals": 0,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -1370,7 +3200,75 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 55,
+        "goals": 23,
         "logo": null
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Vyshcha Liha",
+        "count": 5
+      },
+      {
+        "name": "Ukrainian Cup",
+        "count": 3
+      },
+      {
+        "name": "Supercoupes",
+        "count": 3
+      },
+      {
+        "name": "Commonwealth of Independent States Cup",
+        "count": 3
+      },
+      {
+        "name": "Serie A",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 1
+      },
+      {
+        "name": "Coupe de la Ligue anglaise",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Ballon d’Or",
+        "years": [
+          2004
+        ]
+      },
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2004,
+          2005
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Serie A",
+        "years": [
+          2000,
+          2004
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Ligue des champions",
+        "years": [
+          1999,
+          2006
+        ]
       }
     ]
   },
@@ -1387,6 +3285,7 @@ export const PLAYERS = [
         "to": 1997,
         "loan": false,
         "apps": 10,
+        "goals": 1,
         "logo": "/logos/clubs/160.png"
       },
       {
@@ -1395,6 +3294,7 @@ export const PLAYERS = [
         "to": 1999,
         "loan": false,
         "apps": 65,
+        "goals": 23,
         "logo": "/logos/clubs/359.png"
       },
       {
@@ -1403,6 +3303,7 @@ export const PLAYERS = [
         "to": 2000,
         "loan": false,
         "apps": 19,
+        "goals": 2,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -1411,6 +3312,7 @@ export const PLAYERS = [
         "to": 2002,
         "loan": false,
         "apps": 39,
+        "goals": 14,
         "logo": "/logos/clubs/160.png"
       },
       {
@@ -1419,6 +3321,7 @@ export const PLAYERS = [
         "to": 2002,
         "loan": true,
         "apps": 20,
+        "goals": 4,
         "logo": "/logos/clubs/364.png"
       },
       {
@@ -1427,6 +3330,7 @@ export const PLAYERS = [
         "to": 2005,
         "loan": false,
         "apps": 89,
+        "goals": 37,
         "logo": "/logos/clubs/382.png"
       },
       {
@@ -1435,6 +3339,7 @@ export const PLAYERS = [
         "to": 2006,
         "loan": false,
         "apps": 39,
+        "goals": 14,
         "logo": "/logos/clubs/436.png"
       },
       {
@@ -1443,6 +3348,7 @@ export const PLAYERS = [
         "to": 2008,
         "loan": false,
         "apps": 53,
+        "goals": 21,
         "logo": "/logos/clubs/358.png"
       },
       {
@@ -1451,6 +3357,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 125,
+        "goals": 38,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -1459,6 +3366,7 @@ export const PLAYERS = [
         "to": 2013,
         "loan": false,
         "apps": 22,
+        "goals": 3,
         "logo": "/logos/clubs/977.png"
       },
       {
@@ -1467,6 +3375,7 @@ export const PLAYERS = [
         "to": 2013,
         "loan": true,
         "apps": 2,
+        "goals": 0,
         "logo": "/logos/clubs/111.png"
       },
       {
@@ -1475,6 +3384,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 12,
+        "goals": 2,
         "logo": "/logos/clubs/383.png"
       },
       {
@@ -1483,7 +3393,54 @@ export const PLAYERS = [
         "to": 2015,
         "loan": false,
         "apps": 13,
+        "goals": 2,
         "logo": null
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 3
+      },
+      {
+        "name": "Premier League",
+        "count": 2
+      },
+      {
+        "name": "Supercoupes",
+        "count": 2
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 2
+      },
+      {
+        "name": "UEFA Intertoto Cup",
+        "count": 1
+      },
+      {
+        "name": "Süper Lig",
+        "count": 1
+      },
+      {
+        "name": "Serie A",
+        "count": 1
+      },
+      {
+        "name": "Euro",
+        "count": 1
+      },
+      {
+        "name": "FIFA Confederations Cup",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Meilleur buteur de Premier League",
+        "years": [
+          2009
+        ]
       }
     ]
   },
@@ -1500,6 +3457,7 @@ export const PLAYERS = [
         "to": 1995,
         "loan": false,
         "apps": 5,
+        "goals": 0,
         "logo": "/logos/clubs/7764.png"
       },
       {
@@ -1508,6 +3466,7 @@ export const PLAYERS = [
         "to": 2000,
         "loan": false,
         "apps": 93,
+        "goals": 52,
         "logo": "/logos/clubs/174.png"
       },
       {
@@ -1516,6 +3475,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": false,
         "apps": 245,
+        "goals": 138,
         "logo": "/logos/clubs/111.png"
       },
       {
@@ -1524,6 +3484,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 31,
+        "goals": 12,
         "logo": null
       },
       {
@@ -1532,6 +3493,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 3,
+        "goals": 0,
         "logo": null
       },
       {
@@ -1540,6 +3502,7 @@ export const PLAYERS = [
         "to": 2013,
         "loan": false,
         "apps": 35,
+        "goals": 16,
         "logo": "/logos/clubs/16.png"
       },
       {
@@ -1548,6 +3511,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 24,
+        "goals": 7,
         "logo": "/logos/clubs/14.png"
       },
       {
@@ -1556,7 +3520,58 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 9,
+        "goals": 2,
         "logo": null
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Ligue 1",
+        "count": 2
+      },
+      {
+        "name": "Supercoupes",
+        "count": 2
+      },
+      {
+        "name": "Serie A",
+        "count": 2
+      },
+      {
+        "name": "Serie B",
+        "count": 1
+      },
+      {
+        "name": "Primera B Nacional",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      },
+      {
+        "name": "Euro",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2001
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Serie A",
+        "years": [
+          2002
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Serie A",
+        "years": [
+          2002
+        ]
       }
     ]
   },
@@ -1575,6 +3590,7 @@ export const PLAYERS = [
         "to": 1997,
         "loan": false,
         "apps": 69,
+        "goals": 17,
         "logo": null
       },
       {
@@ -1583,6 +3599,7 @@ export const PLAYERS = [
         "to": 1998,
         "loan": false,
         "apps": 31,
+        "goals": 13,
         "logo": "/logos/clubs/146.png"
       },
       {
@@ -1591,6 +3608,7 @@ export const PLAYERS = [
         "to": 2001,
         "loan": false,
         "apps": 67,
+        "goals": 62,
         "logo": "/logos/clubs/148.png"
       },
       {
@@ -1599,6 +3617,7 @@ export const PLAYERS = [
         "to": 2006,
         "loan": false,
         "apps": 150,
+        "goals": 95,
         "logo": "/logos/clubs/360.png"
       },
       {
@@ -1607,6 +3626,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": false,
         "apps": 68,
+        "goals": 46,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -1615,6 +3635,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 36,
+        "goals": 12,
         "logo": "/logos/clubs/127.png"
       },
       {
@@ -1623,7 +3644,69 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 28,
+        "goals": 4,
         "logo": "/logos/clubs/99.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 3
+      },
+      {
+        "name": "Eredivisie",
+        "count": 2
+      },
+      {
+        "name": "Liga",
+        "count": 2
+      },
+      {
+        "name": "Premier League",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 1
+      },
+      {
+        "name": "Coupe de la Ligue anglaise",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2003
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Premier League",
+        "years": [
+          2002,
+          2003
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Premier League",
+        "years": [
+          2003
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Liga",
+        "years": [
+          2007
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Ligue des champions",
+        "years": [
+          2002,
+          2003,
+          2005
+        ]
       }
     ]
   },
@@ -1642,6 +3725,7 @@ export const PLAYERS = [
         "to": 2004,
         "loan": false,
         "apps": 61,
+        "goals": 14,
         "logo": null
       },
       {
@@ -1650,6 +3734,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 194,
+        "goals": 96,
         "logo": "/logos/clubs/359.png"
       },
       {
@@ -1658,6 +3743,7 @@ export const PLAYERS = [
         "to": 2015,
         "loan": false,
         "apps": 86,
+        "goals": 48,
         "logo": "/logos/clubs/360.png"
       },
       {
@@ -1666,6 +3752,7 @@ export const PLAYERS = [
         "to": 2018,
         "loan": false,
         "apps": 57,
+        "goals": 25,
         "logo": "/logos/clubs/436.png"
       },
       {
@@ -1674,7 +3761,45 @@ export const PLAYERS = [
         "to": 2019,
         "loan": false,
         "apps": 37,
+        "goals": 21,
         "logo": null
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 3
+      },
+      {
+        "name": "Coupe des Pays-Bas",
+        "count": 1
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 1
+      },
+      {
+        "name": "Premier League",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Meilleur joueur de Premier League",
+        "years": [
+          2012
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Premier League",
+        "years": [
+          2012,
+          2013
+        ]
       }
     ]
   },
@@ -1691,6 +3816,7 @@ export const PLAYERS = [
         "to": 2002,
         "loan": false,
         "apps": 46,
+        "goals": 8,
         "logo": "/logos/clubs/145.png"
       },
       {
@@ -1699,6 +3825,7 @@ export const PLAYERS = [
         "to": 2004,
         "loan": false,
         "apps": 56,
+        "goals": 17,
         "logo": "/logos/clubs/148.png"
       },
       {
@@ -1707,6 +3834,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": false,
         "apps": 67,
+        "goals": 15,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -1715,6 +3843,7 @@ export const PLAYERS = [
         "to": 2009,
         "loan": false,
         "apps": 50,
+        "goals": 11,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -1723,6 +3852,7 @@ export const PLAYERS = [
         "to": 2019,
         "loan": false,
         "apps": 201,
+        "goals": 99,
         "logo": "/logos/clubs/132.png"
       },
       {
@@ -1731,7 +3861,55 @@ export const PLAYERS = [
         "to": 2021,
         "loan": false,
         "apps": 6,
+        "goals": 0,
         "logo": "/logos/clubs/145.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Bundesliga",
+        "count": 8
+      },
+      {
+        "name": "Supercoupes",
+        "count": 6
+      },
+      {
+        "name": "Coupe d’Allemagne",
+        "count": 5
+      },
+      {
+        "name": "Premier League",
+        "count": 2
+      },
+      {
+        "name": "Coupe de la Ligue anglaise",
+        "count": 2
+      },
+      {
+        "name": "Eredivisie",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 1
+      },
+      {
+        "name": "Liga",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2011,
+          2014
+        ]
       }
     ]
   },
@@ -1748,6 +3926,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": false,
         "apps": 126,
+        "goals": 43,
         "logo": "/logos/clubs/139.png"
       },
       {
@@ -1756,6 +3935,7 @@ export const PLAYERS = [
         "to": 2009,
         "loan": false,
         "apps": 52,
+        "goals": 11,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -1764,6 +3944,7 @@ export const PLAYERS = [
         "to": 2013,
         "loan": false,
         "apps": 76,
+        "goals": 13,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -1772,6 +3953,7 @@ export const PLAYERS = [
         "to": 2017,
         "loan": false,
         "apps": 124,
+        "goals": 35,
         "logo": "/logos/clubs/432.png"
       },
       {
@@ -1780,6 +3962,7 @@ export const PLAYERS = [
         "to": 2018,
         "loan": false,
         "apps": 5,
+        "goals": 0,
         "logo": "/logos/clubs/2502.png"
       },
       {
@@ -1788,7 +3971,62 @@ export const PLAYERS = [
         "to": 2019,
         "loan": false,
         "apps": 22,
+        "goals": 15,
         "logo": null
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 5
+      },
+      {
+        "name": "Turkish Cup",
+        "count": 3
+      },
+      {
+        "name": "Coupe des Pays-Bas",
+        "count": 2
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 2
+      },
+      {
+        "name": "Süper Lig",
+        "count": 2
+      },
+      {
+        "name": "Qatari Stars Cup",
+        "count": 2
+      },
+      {
+        "name": "Eredivisie",
+        "count": 1
+      },
+      {
+        "name": "Liga",
+        "count": 1
+      },
+      {
+        "name": "Serie A",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2010
+        ]
       }
     ]
   },
@@ -1805,6 +4043,7 @@ export const PLAYERS = [
         "to": 1995,
         "loan": false,
         "apps": 65,
+        "goals": 11,
         "logo": "/logos/clubs/139.png"
       },
       {
@@ -1813,6 +4052,7 @@ export const PLAYERS = [
         "to": 1996,
         "loan": false,
         "apps": 32,
+        "goals": 3,
         "logo": "/logos/clubs/2734.png"
       },
       {
@@ -1821,6 +4061,7 @@ export const PLAYERS = [
         "to": 2000,
         "loan": false,
         "apps": 121,
+        "goals": 15,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -1829,6 +4070,7 @@ export const PLAYERS = [
         "to": 2002,
         "loan": false,
         "apps": 64,
+        "goals": 8,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -1837,6 +4079,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 300,
+        "goals": 47,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -1845,7 +4088,55 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 58,
+        "goals": 16,
         "logo": "/logos/clubs/6086.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 5
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 4
+      },
+      {
+        "name": "Eredivisie",
+        "count": 2
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 2
+      },
+      {
+        "name": "Serie A",
+        "count": 2
+      },
+      {
+        "name": "Coupe des Pays-Bas",
+        "count": 1
+      },
+      {
+        "name": "Liga",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 1
+      },
+      {
+        "name": "Campeonato Carioca",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2002,
+          2007
+        ]
       }
     ]
   },
@@ -1862,6 +4153,7 @@ export const PLAYERS = [
         "to": 1996,
         "loan": false,
         "apps": 106,
+        "goals": 20,
         "logo": "/logos/clubs/139.png"
       },
       {
@@ -1870,6 +4162,7 @@ export const PLAYERS = [
         "to": 1997,
         "loan": false,
         "apps": 19,
+        "goals": 1,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -1878,6 +4171,7 @@ export const PLAYERS = [
         "to": 2004,
         "loan": false,
         "apps": 159,
+        "goals": 9,
         "logo": "/logos/clubs/111.png"
       },
       {
@@ -1886,6 +4180,7 @@ export const PLAYERS = [
         "to": 2004,
         "loan": true,
         "apps": 18,
+        "goals": 1,
         "logo": "/logos/clubs/83.png"
       },
       {
@@ -1894,6 +4189,7 @@ export const PLAYERS = [
         "to": 2005,
         "loan": false,
         "apps": 14,
+        "goals": 0,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -1902,6 +4198,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": false,
         "apps": 40,
+        "goals": 1,
         "logo": "/logos/clubs/367.png"
       },
       {
@@ -1910,6 +4207,7 @@ export const PLAYERS = [
         "to": 2009,
         "loan": false,
         "apps": 25,
+        "goals": 1,
         "logo": "/logos/clubs/139.png"
       },
       {
@@ -1918,6 +4216,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": false,
         "apps": 6,
+        "goals": 0,
         "logo": "/logos/clubs/384.png"
       },
       {
@@ -1926,9 +4225,49 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 36,
+        "goals": 1,
         "logo": null
       }
-    ]
+    ],
+    "trophies": [
+      {
+        "name": "Eredivisie",
+        "count": 3
+      },
+      {
+        "name": "Supercoupes",
+        "count": 3
+      },
+      {
+        "name": "Serie A",
+        "count": 3
+      },
+      {
+        "name": "Coupe des Pays-Bas",
+        "count": 2
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      },
+      {
+        "name": "UEFA Intertoto Cup",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 1
+      }
+    ],
+    "awards": []
   },
   {
     "id": "dennis-bergkamp",
@@ -1943,6 +4282,7 @@ export const PLAYERS = [
         "to": 1993,
         "loan": false,
         "apps": 185,
+        "goals": 103,
         "logo": "/logos/clubs/139.png"
       },
       {
@@ -1951,6 +4291,7 @@ export const PLAYERS = [
         "to": 1995,
         "loan": false,
         "apps": 52,
+        "goals": 11,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -1959,7 +4300,46 @@ export const PLAYERS = [
         "to": 2006,
         "loan": false,
         "apps": 315,
+        "goals": 87,
         "logo": "/logos/clubs/359.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 4
+      },
+      {
+        "name": "Premier League",
+        "count": 3
+      },
+      {
+        "name": "Supercoupes",
+        "count": 3
+      },
+      {
+        "name": "Coupe des Pays-Bas",
+        "count": 2
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 2
+      },
+      {
+        "name": "Eredivisie",
+        "count": 1
+      },
+      {
+        "name": "European Cup Winners' Cup",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Meilleur joueur de Premier League",
+        "years": [
+          1998
+        ]
       }
     ]
   },
@@ -1976,6 +4356,7 @@ export const PLAYERS = [
         "to": 1997,
         "loan": false,
         "apps": 70,
+        "goals": 39,
         "logo": "/logos/clubs/139.png"
       },
       {
@@ -1984,6 +4365,7 @@ export const PLAYERS = [
         "to": 1998,
         "loan": false,
         "apps": 27,
+        "goals": 6,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -1992,6 +4374,7 @@ export const PLAYERS = [
         "to": 2004,
         "loan": false,
         "apps": 182,
+        "goals": 90,
         "logo": "/logos/clubs/83.png"
       },
       {
@@ -2000,6 +4383,7 @@ export const PLAYERS = [
         "to": 2005,
         "loan": false,
         "apps": 25,
+        "goals": 6,
         "logo": "/logos/clubs/361.png"
       },
       {
@@ -2008,6 +4392,7 @@ export const PLAYERS = [
         "to": 2006,
         "loan": false,
         "apps": 10,
+        "goals": 1,
         "logo": "/logos/clubs/94.png"
       },
       {
@@ -2016,6 +4401,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": false,
         "apps": 16,
+        "goals": 3,
         "logo": "/logos/clubs/148.png"
       },
       {
@@ -2024,9 +4410,33 @@ export const PLAYERS = [
         "to": 2008,
         "loan": false,
         "apps": 14,
+        "goals": 4,
         "logo": "/logos/clubs/166.png"
       }
-    ]
+    ],
+    "trophies": [
+      {
+        "name": "Eredivisie",
+        "count": 3
+      },
+      {
+        "name": "Supercoupes",
+        "count": 3
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      },
+      {
+        "name": "Liga",
+        "count": 1
+      }
+    ],
+    "awards": []
   },
   {
     "id": "andrea-pirlo",
@@ -2041,6 +4451,7 @@ export const PLAYERS = [
         "to": 1998,
         "loan": false,
         "apps": 47,
+        "goals": 6,
         "logo": null
       },
       {
@@ -2049,6 +4460,7 @@ export const PLAYERS = [
         "to": 2001,
         "loan": false,
         "apps": 22,
+        "goals": 0,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -2057,6 +4469,7 @@ export const PLAYERS = [
         "to": 2000,
         "loan": true,
         "apps": 28,
+        "goals": 6,
         "logo": null
       },
       {
@@ -2065,6 +4478,7 @@ export const PLAYERS = [
         "to": 2001,
         "loan": true,
         "apps": 10,
+        "goals": 0,
         "logo": null
       },
       {
@@ -2073,6 +4487,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 284,
+        "goals": 32,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -2081,6 +4496,7 @@ export const PLAYERS = [
         "to": 2015,
         "loan": false,
         "apps": 119,
+        "goals": 16,
         "logo": "/logos/clubs/111.png"
       },
       {
@@ -2089,7 +4505,54 @@ export const PLAYERS = [
         "to": 2017,
         "loan": false,
         "apps": 60,
+        "goals": 1,
         "logo": "/logos/clubs/17606.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Serie A",
+        "count": 6
+      },
+      {
+        "name": "Supercoupes",
+        "count": 4
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 2
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 2
+      },
+      {
+        "name": "Serie B",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2012
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Serie A",
+        "years": [
+          2012,
+          2013,
+          2014
+        ]
       }
     ]
   },
@@ -2106,6 +4569,7 @@ export const PLAYERS = [
         "to": 2001,
         "loan": false,
         "apps": 168,
+        "goals": 0,
         "logo": "/logos/clubs/115.png"
       },
       {
@@ -2114,6 +4578,7 @@ export const PLAYERS = [
         "to": 2018,
         "loan": false,
         "apps": 509,
+        "goals": 0,
         "logo": "/logos/clubs/111.png"
       },
       {
@@ -2122,6 +4587,7 @@ export const PLAYERS = [
         "to": 2019,
         "loan": false,
         "apps": 17,
+        "goals": 0,
         "logo": "/logos/clubs/160.png"
       },
       {
@@ -2130,6 +4596,7 @@ export const PLAYERS = [
         "to": 2021,
         "loan": false,
         "apps": 17,
+        "goals": 0,
         "logo": "/logos/clubs/111.png"
       },
       {
@@ -2138,7 +4605,56 @@ export const PLAYERS = [
         "to": 2023,
         "loan": false,
         "apps": 43,
+        "goals": 0,
         "logo": "/logos/clubs/115.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Serie A",
+        "count": 10
+      },
+      {
+        "name": "Supercoupes",
+        "count": 8
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 6
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 1
+      },
+      {
+        "name": "Serie B",
+        "count": 1
+      },
+      {
+        "name": "Ligue 1",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2003,
+          2004,
+          2006,
+          2016,
+          2017
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Serie A",
+        "years": [
+          2017
+        ]
       }
     ]
   },
@@ -2155,6 +4671,7 @@ export const PLAYERS = [
         "to": 1995,
         "loan": false,
         "apps": 58,
+        "goals": 1,
         "logo": "/logos/clubs/114.png"
       },
       {
@@ -2163,6 +4680,7 @@ export const PLAYERS = [
         "to": 2002,
         "loan": false,
         "apps": 212,
+        "goals": 5,
         "logo": "/logos/clubs/115.png"
       },
       {
@@ -2171,6 +4689,7 @@ export const PLAYERS = [
         "to": 2004,
         "loan": false,
         "apps": 50,
+        "goals": 2,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -2179,6 +4698,7 @@ export const PLAYERS = [
         "to": 2006,
         "loan": false,
         "apps": 74,
+        "goals": 6,
         "logo": "/logos/clubs/111.png"
       },
       {
@@ -2187,6 +4707,7 @@ export const PLAYERS = [
         "to": 2009,
         "loan": false,
         "apps": 94,
+        "goals": 0,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -2195,6 +4716,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": false,
         "apps": 27,
+        "goals": 0,
         "logo": "/logos/clubs/111.png"
       },
       {
@@ -2203,7 +4725,60 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 16,
+        "goals": 2,
         "logo": null
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Coupe d’Italie",
+        "count": 2
+      },
+      {
+        "name": "Supercoupes",
+        "count": 2
+      },
+      {
+        "name": "Serie A",
+        "count": 2
+      },
+      {
+        "name": "Liga",
+        "count": 2
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Ballon d’Or",
+        "years": [
+          2006
+        ]
+      },
+      {
+        "name": "Meilleur joueur FIFA",
+        "years": [
+          2006
+        ]
+      },
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2006
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Serie A",
+        "years": [
+          2006
+        ]
       }
     ]
   },
@@ -2222,6 +4797,7 @@ export const PLAYERS = [
         "to": 1993,
         "loan": false,
         "apps": 14,
+        "goals": 1,
         "logo": "/logos/clubs/3952.png"
       },
       {
@@ -2230,6 +4806,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 513,
+        "goals": 208,
         "logo": "/logos/clubs/111.png"
       },
       {
@@ -2238,6 +4815,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 48,
+        "goals": 24,
         "logo": null
       },
       {
@@ -2246,7 +4824,50 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 10,
+        "goals": 1,
         "logo": null
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Serie A",
+        "count": 6
+      },
+      {
+        "name": "Supercoupes",
+        "count": 5
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 3
+      },
+      {
+        "name": "Serie B",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 1
+      },
+      {
+        "name": "UEFA Intertoto Cup",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Meilleur buteur de Serie A",
+        "years": [
+          2008
+        ]
       }
     ]
   },
@@ -2263,6 +4884,7 @@ export const PLAYERS = [
         "to": 2006,
         "loan": false,
         "apps": 2,
+        "goals": 0,
         "logo": null
       },
       {
@@ -2271,6 +4893,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": false,
         "apps": 59,
+        "goals": 20,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -2279,6 +4902,7 @@ export const PLAYERS = [
         "to": 2013,
         "loan": false,
         "apps": 54,
+        "goals": 20,
         "logo": "/logos/clubs/382.png"
       },
       {
@@ -2287,6 +4911,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 43,
+        "goals": 26,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -2295,6 +4920,7 @@ export const PLAYERS = [
         "to": 2016,
         "loan": false,
         "apps": 16,
+        "goals": 1,
         "logo": "/logos/clubs/364.png"
       },
       {
@@ -2303,6 +4929,7 @@ export const PLAYERS = [
         "to": 2016,
         "loan": true,
         "apps": 20,
+        "goals": 1,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -2311,6 +4938,7 @@ export const PLAYERS = [
         "to": 2019,
         "loan": false,
         "apps": 61,
+        "goals": 33,
         "logo": "/logos/clubs/2502.png"
       },
       {
@@ -2319,6 +4947,7 @@ export const PLAYERS = [
         "to": 2019,
         "loan": false,
         "apps": 15,
+        "goals": 8,
         "logo": "/logos/clubs/176.png"
       },
       {
@@ -2327,6 +4956,7 @@ export const PLAYERS = [
         "to": 2020,
         "loan": false,
         "apps": 19,
+        "goals": 5,
         "logo": null
       },
       {
@@ -2335,6 +4965,7 @@ export const PLAYERS = [
         "to": 2021,
         "loan": false,
         "apps": 12,
+        "goals": 5,
         "logo": "/logos/clubs/4007.png"
       },
       {
@@ -2343,6 +4974,7 @@ export const PLAYERS = [
         "to": 2022,
         "loan": false,
         "apps": 33,
+        "goals": 18,
         "logo": null
       },
       {
@@ -2351,6 +4983,7 @@ export const PLAYERS = [
         "to": 2023,
         "loan": false,
         "apps": 18,
+        "goals": 6,
         "logo": "/logos/clubs/3076.png"
       },
       {
@@ -2359,6 +4992,7 @@ export const PLAYERS = [
         "to": 2024,
         "loan": false,
         "apps": 16,
+        "goals": 7,
         "logo": null
       },
       {
@@ -2367,6 +5001,7 @@ export const PLAYERS = [
         "to": 2025,
         "loan": false,
         "apps": 6,
+        "goals": 0,
         "logo": "/logos/clubs/3263.png"
       },
       {
@@ -2375,7 +5010,42 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 18,
+        "goals": 6,
         "logo": null
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Serie A",
+        "count": 3
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 1
+      },
+      {
+        "name": "Supercoupes",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Premier League",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Golden Boy",
+        "years": [
+          2010
+        ]
       }
     ]
   },
@@ -2392,6 +5062,7 @@ export const PLAYERS = [
         "to": 1992,
         "loan": false,
         "apps": 7,
+        "goals": 1,
         "logo": "/logos/clubs/239.png"
       },
       {
@@ -2400,6 +5071,7 @@ export const PLAYERS = [
         "to": 1993,
         "loan": false,
         "apps": 18,
+        "goals": 2,
         "logo": "/logos/clubs/3956.png"
       },
       {
@@ -2408,6 +5080,7 @@ export const PLAYERS = [
         "to": 1994,
         "loan": false,
         "apps": 32,
+        "goals": 12,
         "logo": null
       },
       {
@@ -2416,6 +5089,7 @@ export const PLAYERS = [
         "to": 1995,
         "loan": false,
         "apps": 29,
+        "goals": 11,
         "logo": "/logos/clubs/17530.png"
       },
       {
@@ -2424,6 +5098,7 @@ export const PLAYERS = [
         "to": 1996,
         "loan": false,
         "apps": 21,
+        "goals": 9,
         "logo": "/logos/clubs/105.png"
       },
       {
@@ -2432,6 +5107,7 @@ export const PLAYERS = [
         "to": 1997,
         "loan": false,
         "apps": 23,
+        "goals": 8,
         "logo": "/logos/clubs/111.png"
       },
       {
@@ -2440,6 +5116,7 @@ export const PLAYERS = [
         "to": 1998,
         "loan": false,
         "apps": 24,
+        "goals": 24,
         "logo": "/logos/clubs/1068.png"
       },
       {
@@ -2448,6 +5125,7 @@ export const PLAYERS = [
         "to": 1999,
         "loan": false,
         "apps": 22,
+        "goals": 12,
         "logo": "/logos/clubs/112.png"
       },
       {
@@ -2456,6 +5134,7 @@ export const PLAYERS = [
         "to": 2005,
         "loan": false,
         "apps": 143,
+        "goals": 103,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -2464,6 +5143,7 @@ export const PLAYERS = [
         "to": 2006,
         "loan": false,
         "apps": 8,
+        "goals": 1,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -2472,6 +5152,7 @@ export const PLAYERS = [
         "to": 2006,
         "loan": false,
         "apps": 7,
+        "goals": 3,
         "logo": "/logos/clubs/174.png"
       },
       {
@@ -2480,6 +5161,7 @@ export const PLAYERS = [
         "to": 2006,
         "loan": false,
         "apps": 0,
+        "goals": 0,
         "logo": "/logos/clubs/2734.png"
       },
       {
@@ -2488,6 +5170,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": false,
         "apps": 7,
+        "goals": 2,
         "logo": "/logos/clubs/105.png"
       },
       {
@@ -2496,6 +5179,7 @@ export const PLAYERS = [
         "to": 2008,
         "loan": false,
         "apps": 26,
+        "goals": 6,
         "logo": "/logos/clubs/109.png"
       },
       {
@@ -2504,7 +5188,50 @@ export const PLAYERS = [
         "to": 2009,
         "loan": false,
         "apps": 9,
+        "goals": 2,
         "logo": "/logos/clubs/105.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Coupe d’Italie",
+        "count": 2
+      },
+      {
+        "name": "Serie A",
+        "count": 1
+      },
+      {
+        "name": "Supercoupes",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      },
+      {
+        "name": "UEFA Cup Winners' Cup",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Meilleur buteur de Liga",
+        "years": [
+          1998
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Serie A",
+        "years": [
+          1999
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Serie A",
+        "years": [
+          2003
+        ]
       }
     ]
   },
@@ -2521,6 +5248,7 @@ export const PLAYERS = [
         "to": 1995,
         "loan": false,
         "apps": 39,
+        "goals": 15,
         "logo": null
       },
       {
@@ -2529,6 +5257,7 @@ export const PLAYERS = [
         "to": 1993,
         "loan": true,
         "apps": 21,
+        "goals": 14,
         "logo": null
       },
       {
@@ -2537,6 +5266,7 @@ export const PLAYERS = [
         "to": 1994,
         "loan": true,
         "apps": 36,
+        "goals": 14,
         "logo": "/logos/clubs/119.png"
       },
       {
@@ -2545,6 +5275,7 @@ export const PLAYERS = [
         "to": 1996,
         "loan": false,
         "apps": 15,
+        "goals": 2,
         "logo": "/logos/clubs/115.png"
       },
       {
@@ -2553,6 +5284,7 @@ export const PLAYERS = [
         "to": 1997,
         "loan": false,
         "apps": 33,
+        "goals": 24,
         "logo": "/logos/clubs/105.png"
       },
       {
@@ -2561,6 +5293,7 @@ export const PLAYERS = [
         "to": 2001,
         "loan": false,
         "apps": 120,
+        "goals": 57,
         "logo": "/logos/clubs/111.png"
       },
       {
@@ -2569,7 +5302,50 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 202,
+        "goals": 73,
         "logo": "/logos/clubs/103.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Serie A",
+        "count": 3
+      },
+      {
+        "name": "Supercoupes",
+        "count": 3
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 2
+      },
+      {
+        "name": "Serie B",
+        "count": 1
+      },
+      {
+        "name": "UEFA Intertoto Cup",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Meilleur buteur de Serie A",
+        "years": [
+          1997
+        ]
       }
     ]
   },
@@ -2586,6 +5362,7 @@ export const PLAYERS = [
         "to": 1985,
         "loan": false,
         "apps": 36,
+        "goals": 13,
         "logo": "/logos/clubs/120.png"
       },
       {
@@ -2594,6 +5371,7 @@ export const PLAYERS = [
         "to": 1990,
         "loan": false,
         "apps": 94,
+        "goals": 39,
         "logo": "/logos/clubs/109.png"
       },
       {
@@ -2602,6 +5380,7 @@ export const PLAYERS = [
         "to": 1995,
         "loan": false,
         "apps": 141,
+        "goals": 78,
         "logo": "/logos/clubs/111.png"
       },
       {
@@ -2610,6 +5389,7 @@ export const PLAYERS = [
         "to": 1997,
         "loan": false,
         "apps": 51,
+        "goals": 12,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -2618,6 +5398,7 @@ export const PLAYERS = [
         "to": 1998,
         "loan": false,
         "apps": 30,
+        "goals": 22,
         "logo": "/logos/clubs/107.png"
       },
       {
@@ -2626,6 +5407,7 @@ export const PLAYERS = [
         "to": 2000,
         "loan": false,
         "apps": 41,
+        "goals": 9,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -2634,7 +5416,36 @@ export const PLAYERS = [
         "to": 2004,
         "loan": false,
         "apps": 95,
+        "goals": 45,
         "logo": null
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Serie A",
+        "count": 2
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 1
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Ballon d’Or",
+        "years": [
+          1993
+        ]
+      },
+      {
+        "name": "Meilleur joueur FIFA",
+        "years": [
+          1993
+        ]
       }
     ]
   },
@@ -2651,6 +5462,7 @@ export const PLAYERS = [
         "to": 1997,
         "loan": false,
         "apps": 10,
+        "goals": 0,
         "logo": null
       },
       {
@@ -2659,6 +5471,7 @@ export const PLAYERS = [
         "to": 1998,
         "loan": false,
         "apps": 34,
+        "goals": 3,
         "logo": "/logos/clubs/257.png"
       },
       {
@@ -2667,6 +5480,7 @@ export const PLAYERS = [
         "to": 1999,
         "loan": false,
         "apps": 25,
+        "goals": 0,
         "logo": null
       },
       {
@@ -2675,6 +5489,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 335,
+        "goals": 9,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -2683,9 +5498,37 @@ export const PLAYERS = [
         "to": 2013,
         "loan": false,
         "apps": 27,
+        "goals": 1,
         "logo": "/logos/clubs/3076.png"
       }
-    ]
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 4
+      },
+      {
+        "name": "Serie A",
+        "count": 2
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 2
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      }
+    ],
+    "awards": []
   },
   {
     "id": "xabi-alonso",
@@ -2700,6 +5543,7 @@ export const PLAYERS = [
         "to": 2004,
         "loan": false,
         "apps": 114,
+        "goals": 9,
         "logo": "/logos/clubs/89.png"
       },
       {
@@ -2708,6 +5552,7 @@ export const PLAYERS = [
         "to": 2001,
         "loan": true,
         "apps": 14,
+        "goals": 0,
         "logo": "/logos/clubs/3752.png"
       },
       {
@@ -2716,6 +5561,7 @@ export const PLAYERS = [
         "to": 2009,
         "loan": false,
         "apps": 143,
+        "goals": 15,
         "logo": "/logos/clubs/364.png"
       },
       {
@@ -2724,6 +5570,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 158,
+        "goals": 4,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -2732,9 +5579,49 @@ export const PLAYERS = [
         "to": 2017,
         "loan": false,
         "apps": 79,
+        "goals": 5,
         "logo": "/logos/clubs/132.png"
       }
-    ]
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 4
+      },
+      {
+        "name": "Bundesliga",
+        "count": 3
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 2
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 2
+      },
+      {
+        "name": "Euro",
+        "count": 2
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 1
+      },
+      {
+        "name": "Liga",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Allemagne",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      }
+    ],
+    "awards": []
   },
   {
     "id": "cesc-fabregas",
@@ -2749,6 +5636,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 212,
+        "goals": 35,
         "logo": "/logos/clubs/359.png"
       },
       {
@@ -2757,6 +5645,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 96,
+        "goals": 28,
         "logo": "/logos/clubs/83.png"
       },
       {
@@ -2765,6 +5654,7 @@ export const PLAYERS = [
         "to": 2019,
         "loan": false,
         "apps": 138,
+        "goals": 15,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -2773,6 +5663,7 @@ export const PLAYERS = [
         "to": 2022,
         "loan": false,
         "apps": 54,
+        "goals": 3,
         "logo": "/logos/clubs/174.png"
       },
       {
@@ -2781,7 +5672,65 @@ export const PLAYERS = [
         "to": 2023,
         "loan": false,
         "apps": 17,
+        "goals": 0,
         "logo": "/logos/clubs/2572.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 4
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 2
+      },
+      {
+        "name": "Premier League",
+        "count": 2
+      },
+      {
+        "name": "Euro",
+        "count": 2
+      },
+      {
+        "name": "Liga",
+        "count": 1
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      },
+      {
+        "name": "Coupe de la Ligue anglaise",
+        "count": 1
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Golden Boy",
+        "years": [
+          2006
+        ]
+      },
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2006,
+          2008
+        ]
       }
     ]
   },
@@ -2798,6 +5747,7 @@ export const PLAYERS = [
         "to": 2018,
         "loan": false,
         "apps": 442,
+        "goals": 35,
         "logo": "/logos/clubs/83.png"
       },
       {
@@ -2806,6 +5756,7 @@ export const PLAYERS = [
         "to": 2023,
         "loan": false,
         "apps": 114,
+        "goals": 21,
         "logo": "/logos/clubs/7477.png"
       },
       {
@@ -2814,7 +5765,65 @@ export const PLAYERS = [
         "to": 2024,
         "loan": false,
         "apps": 20,
+        "goals": 5,
         "logo": null
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Liga",
+        "count": 9
+      },
+      {
+        "name": "Supercoupes",
+        "count": 9
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 6
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 4
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 3
+      },
+      {
+        "name": "Euro",
+        "count": 2
+      },
+      {
+        "name": "Emperor's Cup",
+        "count": 1
+      },
+      {
+        "name": "J1 League",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Meilleur joueur UEFA",
+        "years": [
+          2012
+        ]
+      },
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2009,
+          2010,
+          2011,
+          2012,
+          2015,
+          2016
+        ]
       }
     ]
   },
@@ -2831,6 +5840,7 @@ export const PLAYERS = [
         "to": 2015,
         "loan": false,
         "apps": 505,
+        "goals": 58,
         "logo": "/logos/clubs/83.png"
       },
       {
@@ -2839,7 +5849,66 @@ export const PLAYERS = [
         "to": 2019,
         "loan": false,
         "apps": 82,
+        "goals": 20,
         "logo": null
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Liga",
+        "count": 8
+      },
+      {
+        "name": "Supercoupes",
+        "count": 8
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 4
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 3
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 2
+      },
+      {
+        "name": "Euro",
+        "count": 2
+      },
+      {
+        "name": "Qatar Stars League",
+        "count": 1
+      },
+      {
+        "name": "Qatar Cup",
+        "count": 1
+      },
+      {
+        "name": "Sheikh Jassim Cup",
+        "count": 1
+      },
+      {
+        "name": "Emir of Qatar Cup",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2008,
+          2009,
+          2010,
+          2011,
+          2012
+        ]
       }
     ]
   },
@@ -2856,6 +5925,7 @@ export const PLAYERS = [
         "to": 2005,
         "loan": false,
         "apps": 39,
+        "goals": 2,
         "logo": "/logos/clubs/243.png"
       },
       {
@@ -2864,6 +5934,7 @@ export const PLAYERS = [
         "to": 2021,
         "loan": false,
         "apps": 469,
+        "goals": 72,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -2872,6 +5943,7 @@ export const PLAYERS = [
         "to": 2023,
         "loan": false,
         "apps": 45,
+        "goals": 4,
         "logo": "/logos/clubs/160.png"
       },
       {
@@ -2880,6 +5952,7 @@ export const PLAYERS = [
         "to": 2024,
         "loan": false,
         "apps": 28,
+        "goals": 3,
         "logo": "/logos/clubs/243.png"
       },
       {
@@ -2888,7 +5961,58 @@ export const PLAYERS = [
         "to": 2025,
         "loan": false,
         "apps": 27,
+        "goals": 6,
         "logo": "/logos/clubs/220.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 8
+      },
+      {
+        "name": "Liga",
+        "count": 5
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 4
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 4
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 2
+      },
+      {
+        "name": "Ligue 1",
+        "count": 2
+      },
+      {
+        "name": "Euro",
+        "count": 2
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2008,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2020
+        ]
       }
     ]
   },
@@ -2905,6 +6029,7 @@ export const PLAYERS = [
         "to": 2008,
         "loan": false,
         "apps": 12,
+        "goals": 0,
         "logo": "/logos/clubs/360.png"
       },
       {
@@ -2913,6 +6038,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": true,
         "apps": 22,
+        "goals": 2,
         "logo": null
       },
       {
@@ -2921,7 +6047,58 @@ export const PLAYERS = [
         "to": 2022,
         "loan": false,
         "apps": 397,
+        "goals": 29,
         "logo": "/logos/clubs/83.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 9
+      },
+      {
+        "name": "Liga",
+        "count": 9
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 7
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 4
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 3
+      },
+      {
+        "name": "Premier League",
+        "count": 1
+      },
+      {
+        "name": "Coupe de la Ligue anglaise",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      },
+      {
+        "name": "Euro",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2015,
+          2016
+        ]
       }
     ]
   },
@@ -2938,6 +6115,7 @@ export const PLAYERS = [
         "to": 2015,
         "loan": false,
         "apps": 510,
+        "goals": 0,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -2946,7 +6124,69 @@ export const PLAYERS = [
         "to": 2020,
         "loan": false,
         "apps": 116,
+        "goals": 0,
         "logo": "/logos/clubs/437.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 6
+      },
+      {
+        "name": "Liga",
+        "count": 5
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 3
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 2
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 2
+      },
+      {
+        "name": "Euro",
+        "count": 2
+      },
+      {
+        "name": "Tercera División",
+        "count": 1
+      },
+      {
+        "name": "Primeira Liga",
+        "count": 1
+      },
+      {
+        "name": "Supertaça Cândido de Oliveira",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Meilleur gardien du Mondial",
+        "years": [
+          2010
+        ]
+      },
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012
+        ]
       }
     ]
   },
@@ -2963,6 +6203,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": false,
         "apps": 119,
+        "goals": 21,
         "logo": "/logos/clubs/94.png"
       },
       {
@@ -2971,6 +6212,7 @@ export const PLAYERS = [
         "to": 2005,
         "loan": true,
         "apps": 35,
+        "goals": 4,
         "logo": "/logos/clubs/3752.png"
       },
       {
@@ -2979,6 +6221,7 @@ export const PLAYERS = [
         "to": 2006,
         "loan": true,
         "apps": 34,
+        "goals": 4,
         "logo": "/logos/clubs/85.png"
       },
       {
@@ -2987,6 +6230,7 @@ export const PLAYERS = [
         "to": 2020,
         "loan": false,
         "apps": 309,
+        "goals": 60,
         "logo": "/logos/clubs/382.png"
       },
       {
@@ -2995,6 +6239,7 @@ export const PLAYERS = [
         "to": 2023,
         "loan": false,
         "apps": 74,
+        "goals": 6,
         "logo": "/logos/clubs/89.png"
       },
       {
@@ -3003,9 +6248,41 @@ export const PLAYERS = [
         "to": 2026,
         "loan": false,
         "apps": 1,
+        "goals": 1,
         "logo": null
       }
-    ]
+    ],
+    "trophies": [
+      {
+        "name": "Football League/EFL Cup",
+        "count": 5
+      },
+      {
+        "name": "Premier League",
+        "count": 4
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 2
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 2
+      },
+      {
+        "name": "Supercoupes",
+        "count": 2
+      },
+      {
+        "name": "Euro",
+        "count": 2
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      }
+    ],
+    "awards": []
   },
   {
     "id": "juan-mata",
@@ -3020,6 +6297,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 129,
+        "goals": 33,
         "logo": "/logos/clubs/94.png"
       },
       {
@@ -3028,6 +6306,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 82,
+        "goals": 18,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -3036,6 +6315,7 @@ export const PLAYERS = [
         "to": 2022,
         "loan": false,
         "apps": 196,
+        "goals": 34,
         "logo": "/logos/clubs/360.png"
       },
       {
@@ -3044,6 +6324,7 @@ export const PLAYERS = [
         "to": 2023,
         "loan": false,
         "apps": 16,
+        "goals": 3,
         "logo": "/logos/clubs/432.png"
       },
       {
@@ -3052,6 +6333,7 @@ export const PLAYERS = [
         "to": 2024,
         "loan": false,
         "apps": 1,
+        "goals": 0,
         "logo": "/logos/clubs/7477.png"
       },
       {
@@ -3060,6 +6342,7 @@ export const PLAYERS = [
         "to": 2025,
         "loan": false,
         "apps": 22,
+        "goals": 1,
         "logo": null
       },
       {
@@ -3068,9 +6351,53 @@ export const PLAYERS = [
         "to": 2026,
         "loan": false,
         "apps": 24,
+        "goals": 5,
         "logo": null
       }
-    ]
+    ],
+    "trophies": [
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 2
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 2
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Coupe de la Ligue anglaise",
+        "count": 1
+      },
+      {
+        "name": "Supercoupes",
+        "count": 1
+      },
+      {
+        "name": "Süper Lig",
+        "count": 1
+      },
+      {
+        "name": "J1 League",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      },
+      {
+        "name": "Euro",
+        "count": 1
+      }
+    ],
+    "awards": []
   },
   {
     "id": "alvaro-morata",
@@ -3085,6 +6412,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 37,
+        "goals": 10,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -3093,6 +6421,7 @@ export const PLAYERS = [
         "to": 2016,
         "loan": false,
         "apps": 64,
+        "goals": 15,
         "logo": "/logos/clubs/111.png"
       },
       {
@@ -3101,6 +6430,7 @@ export const PLAYERS = [
         "to": 2017,
         "loan": false,
         "apps": 26,
+        "goals": 15,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -3109,6 +6439,7 @@ export const PLAYERS = [
         "to": 2020,
         "loan": false,
         "apps": 47,
+        "goals": 16,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -3117,6 +6448,7 @@ export const PLAYERS = [
         "to": 2020,
         "loan": true,
         "apps": 49,
+        "goals": 18,
         "logo": "/logos/clubs/1068.png"
       },
       {
@@ -3125,6 +6457,7 @@ export const PLAYERS = [
         "to": 2024,
         "loan": false,
         "apps": 68,
+        "goals": 28,
         "logo": "/logos/clubs/1068.png"
       },
       {
@@ -3133,6 +6466,7 @@ export const PLAYERS = [
         "to": 2022,
         "loan": true,
         "apps": 67,
+        "goals": 20,
         "logo": "/logos/clubs/111.png"
       },
       {
@@ -3141,6 +6475,7 @@ export const PLAYERS = [
         "to": 2026,
         "loan": false,
         "apps": 16,
+        "goals": 5,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -3149,6 +6484,7 @@ export const PLAYERS = [
         "to": 2025,
         "loan": true,
         "apps": 12,
+        "goals": 6,
         "logo": "/logos/clubs/432.png"
       },
       {
@@ -3157,6 +6493,7 @@ export const PLAYERS = [
         "to": 2026,
         "loan": true,
         "apps": 26,
+        "goals": 0,
         "logo": "/logos/clubs/2572.png"
       },
       {
@@ -3165,6 +6502,7 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 0,
+        "goals": 0,
         "logo": "/logos/clubs/2572.png"
       },
       {
@@ -3173,9 +6511,69 @@ export const PLAYERS = [
         "to": null,
         "loan": true,
         "apps": 14,
+        "goals": 4,
         "logo": "/logos/clubs/17534.png"
       }
-    ]
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 3
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 3
+      },
+      {
+        "name": "Liga",
+        "count": 2
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 2
+      },
+      {
+        "name": "Serie A",
+        "count": 2
+      },
+      {
+        "name": "Segunda División B",
+        "count": 1
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 1
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 1
+      },
+      {
+        "name": "Süper Lig",
+        "count": 1
+      },
+      {
+        "name": "Turkish Cup",
+        "count": 1
+      },
+      {
+        "name": "Euro",
+        "count": 1
+      },
+      {
+        "name": "Ligue des nations",
+        "count": 1
+      }
+    ],
+    "awards": []
   },
   {
     "id": "angel-di-maria",
@@ -3192,6 +6590,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": false,
         "apps": 35,
+        "goals": 6,
         "logo": "/logos/clubs/17.png"
       },
       {
@@ -3200,6 +6599,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": false,
         "apps": 76,
+        "goals": 7,
         "logo": "/logos/clubs/1929.png"
       },
       {
@@ -3208,6 +6608,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 124,
+        "goals": 22,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -3216,6 +6617,7 @@ export const PLAYERS = [
         "to": 2015,
         "loan": false,
         "apps": 27,
+        "goals": 3,
         "logo": "/logos/clubs/360.png"
       },
       {
@@ -3224,6 +6626,7 @@ export const PLAYERS = [
         "to": 2022,
         "loan": false,
         "apps": 197,
+        "goals": 56,
         "logo": "/logos/clubs/160.png"
       },
       {
@@ -3232,6 +6635,7 @@ export const PLAYERS = [
         "to": 2023,
         "loan": false,
         "apps": 26,
+        "goals": 4,
         "logo": "/logos/clubs/111.png"
       },
       {
@@ -3240,6 +6644,7 @@ export const PLAYERS = [
         "to": 2025,
         "loan": false,
         "apps": 53,
+        "goals": 17,
         "logo": "/logos/clubs/1929.png"
       },
       {
@@ -3248,7 +6653,78 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 48,
+        "goals": 19,
         "logo": "/logos/clubs/17.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 8
+      },
+      {
+        "name": "Ligue 1",
+        "count": 5
+      },
+      {
+        "name": "Coupe de France",
+        "count": 5
+      },
+      {
+        "name": "Coupe de la Ligue",
+        "count": 4
+      },
+      {
+        "name": "Taça da Liga",
+        "count": 3
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 2
+      },
+      {
+        "name": "Copa América",
+        "count": 2
+      },
+      {
+        "name": "Primeira Liga",
+        "count": 1
+      },
+      {
+        "name": "Supertaça Cândido de Oliveira",
+        "count": 1
+      },
+      {
+        "name": "Liga",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Primera División",
+        "count": 1
+      },
+      {
+        "name": "Jeux olympiques",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      },
+      {
+        "name": "CONMEBOL–UEFA Cup of Champions",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2014
+        ]
       }
     ]
   },
@@ -3265,6 +6741,7 @@ export const PLAYERS = [
         "to": 2004,
         "loan": false,
         "apps": 75,
+        "goals": 26,
         "logo": "/logos/clubs/5.png"
       },
       {
@@ -3273,6 +6750,7 @@ export const PLAYERS = [
         "to": 2006,
         "loan": false,
         "apps": 58,
+        "goals": 38,
         "logo": "/logos/clubs/874.png"
       },
       {
@@ -3281,6 +6759,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": false,
         "apps": 26,
+        "goals": 7,
         "logo": "/logos/clubs/371.png"
       },
       {
@@ -3289,6 +6768,7 @@ export const PLAYERS = [
         "to": 2009,
         "loan": false,
         "apps": 63,
+        "goals": 19,
         "logo": "/logos/clubs/360.png"
       },
       {
@@ -3297,6 +6777,7 @@ export const PLAYERS = [
         "to": 2013,
         "loan": false,
         "apps": 113,
+        "goals": 58,
         "logo": "/logos/clubs/382.png"
       },
       {
@@ -3305,6 +6786,7 @@ export const PLAYERS = [
         "to": 2015,
         "loan": false,
         "apps": 66,
+        "goals": 39,
         "logo": "/logos/clubs/111.png"
       },
       {
@@ -3313,6 +6795,7 @@ export const PLAYERS = [
         "to": 2016,
         "loan": false,
         "apps": 34,
+        "goals": 14,
         "logo": "/logos/clubs/5.png"
       },
       {
@@ -3321,6 +6804,7 @@ export const PLAYERS = [
         "to": 2018,
         "loan": false,
         "apps": 16,
+        "goals": 4,
         "logo": "/logos/clubs/977.png"
       },
       {
@@ -3329,7 +6813,76 @@ export const PLAYERS = [
         "to": 2021,
         "loan": false,
         "apps": 66,
+        "goals": 22,
         "logo": "/logos/clubs/5.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Premier League",
+        "count": 3
+      },
+      {
+        "name": "Supercoupes",
+        "count": 3
+      },
+      {
+        "name": "Serie A",
+        "count": 2
+      },
+      {
+        "name": "Jeux olympiques",
+        "count": 2
+      },
+      {
+        "name": "Campeonato Brasileiro Série A",
+        "count": 1
+      },
+      {
+        "name": "Coupe de la Ligue anglaise",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 1
+      },
+      {
+        "name": "Chinese FA Cup",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Meilleur joueur sud-américain",
+        "years": [
+          2003,
+          2004,
+          2005
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Premier League",
+        "years": [
+          2011
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Serie A",
+        "years": [
+          2015
+        ]
       }
     ]
   },
@@ -3346,6 +6899,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": false,
         "apps": 35,
+        "goals": 13,
         "logo": "/logos/clubs/16.png"
       },
       {
@@ -3354,6 +6908,7 @@ export const PLAYERS = [
         "to": 2013,
         "loan": false,
         "apps": 190,
+        "goals": 107,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -3362,6 +6917,7 @@ export const PLAYERS = [
         "to": 2016,
         "loan": false,
         "apps": 104,
+        "goals": 71,
         "logo": "/logos/clubs/114.png"
       },
       {
@@ -3370,6 +6926,7 @@ export const PLAYERS = [
         "to": 2020,
         "loan": false,
         "apps": 105,
+        "goals": 48,
         "logo": "/logos/clubs/111.png"
       },
       {
@@ -3378,6 +6935,7 @@ export const PLAYERS = [
         "to": 2019,
         "loan": true,
         "apps": 15,
+        "goals": 6,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -3386,6 +6944,7 @@ export const PLAYERS = [
         "to": 2019,
         "loan": true,
         "apps": 14,
+        "goals": 5,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -3394,7 +6953,42 @@ export const PLAYERS = [
         "to": 2022,
         "loan": false,
         "apps": 67,
+        "goals": 29,
         "logo": "/logos/clubs/20232.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Liga",
+        "count": 3
+      },
+      {
+        "name": "Supercoupes",
+        "count": 3
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 3
+      },
+      {
+        "name": "Serie A",
+        "count": 3
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 1
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Meilleur buteur de Serie A",
+        "years": [
+          2016
+        ]
       }
     ]
   },
@@ -3411,6 +7005,7 @@ export const PLAYERS = [
         "to": 1996,
         "loan": false,
         "apps": 64,
+        "goals": 24,
         "logo": "/logos/clubs/16.png"
       },
       {
@@ -3419,6 +7014,7 @@ export const PLAYERS = [
         "to": 2000,
         "loan": false,
         "apps": 116,
+        "goals": 62,
         "logo": "/logos/clubs/115.png"
       },
       {
@@ -3427,6 +7023,7 @@ export const PLAYERS = [
         "to": 2002,
         "loan": false,
         "apps": 54,
+        "goals": 39,
         "logo": "/logos/clubs/112.png"
       },
       {
@@ -3435,6 +7032,7 @@ export const PLAYERS = [
         "to": 2003,
         "loan": false,
         "apps": 18,
+        "goals": 7,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -3443,6 +7041,7 @@ export const PLAYERS = [
         "to": 2008,
         "loan": false,
         "apps": 49,
+        "goals": 20,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -3451,6 +7050,7 @@ export const PLAYERS = [
         "to": 2005,
         "loan": true,
         "apps": 28,
+        "goals": 10,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -3459,6 +7059,7 @@ export const PLAYERS = [
         "to": 2008,
         "loan": true,
         "apps": 49,
+        "goals": 18,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -3467,6 +7068,7 @@ export const PLAYERS = [
         "to": 2009,
         "loan": false,
         "apps": 14,
+        "goals": 2,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -3475,6 +7077,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": false,
         "apps": 16,
+        "goals": 5,
         "logo": "/logos/clubs/3263.png"
       },
       {
@@ -3483,7 +7086,50 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 46,
+        "goals": 10,
         "logo": "/logos/clubs/115.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 6
+      },
+      {
+        "name": "Serie A",
+        "count": 3
+      },
+      {
+        "name": "Argentine Primera División",
+        "count": 2
+      },
+      {
+        "name": "Copa Libertadores",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 1
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 1
+      },
+      {
+        "name": "Premier League",
+        "count": 1
+      },
+      {
+        "name": "Pan American Games Gold Medal",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Meilleur buteur de Serie A",
+        "years": [
+          2001
+        ]
       }
     ]
   },
@@ -3500,6 +7146,7 @@ export const PLAYERS = [
         "to": 1996,
         "loan": false,
         "apps": 60,
+        "goals": 7,
         "logo": "/logos/clubs/8.png"
       },
       {
@@ -3508,6 +7155,7 @@ export const PLAYERS = [
         "to": 1996,
         "loan": false,
         "apps": 17,
+        "goals": 4,
         "logo": "/logos/clubs/5.png"
       },
       {
@@ -3516,6 +7164,7 @@ export const PLAYERS = [
         "to": 1998,
         "loan": false,
         "apps": 61,
+        "goals": 7,
         "logo": "/logos/clubs/2734.png"
       },
       {
@@ -3524,6 +7173,7 @@ export const PLAYERS = [
         "to": 1999,
         "loan": false,
         "apps": 26,
+        "goals": 1,
         "logo": "/logos/clubs/115.png"
       },
       {
@@ -3532,6 +7182,7 @@ export const PLAYERS = [
         "to": 2001,
         "loan": false,
         "apps": 53,
+        "goals": 11,
         "logo": "/logos/clubs/112.png"
       },
       {
@@ -3540,6 +7191,7 @@ export const PLAYERS = [
         "to": 2003,
         "loan": false,
         "apps": 51,
+        "goals": 7,
         "logo": "/logos/clubs/360.png"
       },
       {
@@ -3548,6 +7200,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": false,
         "apps": 7,
+        "goals": 1,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -3556,6 +7209,7 @@ export const PLAYERS = [
         "to": 2006,
         "loan": true,
         "apps": 49,
+        "goals": 3,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -3564,6 +7218,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": true,
         "apps": 30,
+        "goals": 2,
         "logo": "/logos/clubs/8.png"
       },
       {
@@ -3572,6 +7227,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 107,
+        "goals": 18,
         "logo": "/logos/clubs/8.png"
       },
       {
@@ -3580,6 +7236,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 28,
+        "goals": 7,
         "logo": null
       },
       {
@@ -3588,6 +7245,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 21,
+        "goals": 0,
         "logo": "/logos/clubs/8.png"
       },
       {
@@ -3596,6 +7254,7 @@ export const PLAYERS = [
         "to": 2016,
         "loan": false,
         "apps": 1,
+        "goals": 1,
         "logo": null
       },
       {
@@ -3604,7 +7263,55 @@ export const PLAYERS = [
         "to": 2017,
         "loan": false,
         "apps": 0,
+        "goals": 0,
         "logo": "/logos/clubs/8.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Coupe d’Italie",
+        "count": 4
+      },
+      {
+        "name": "Supercoupes",
+        "count": 3
+      },
+      {
+        "name": "Primera División",
+        "count": 2
+      },
+      {
+        "name": "Serie A",
+        "count": 2
+      },
+      {
+        "name": "Copa Libertadores",
+        "count": 1
+      },
+      {
+        "name": "Primera B Nacional",
+        "count": 1
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 1
+      },
+      {
+        "name": "Premier League",
+        "count": 1
+      },
+      {
+        "name": "Liga Amateur Platense de Fútbol – Torneo Clausura",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Meilleur joueur sud-américain",
+        "years": [
+          2008,
+          2009
+        ]
       }
     ]
   },
@@ -3621,6 +7328,7 @@ export const PLAYERS = [
         "to": 2005,
         "loan": false,
         "apps": 46,
+        "goals": 0,
         "logo": "/logos/clubs/16.png"
       },
       {
@@ -3629,6 +7337,7 @@ export const PLAYERS = [
         "to": 2006,
         "loan": false,
         "apps": 25,
+        "goals": 0,
         "logo": "/logos/clubs/874.png"
       },
       {
@@ -3637,6 +7346,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": false,
         "apps": 5,
+        "goals": 0,
         "logo": "/logos/clubs/371.png"
       },
       {
@@ -3645,6 +7355,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": false,
         "apps": 94,
+        "goals": 1,
         "logo": "/logos/clubs/364.png"
       },
       {
@@ -3653,6 +7364,7 @@ export const PLAYERS = [
         "to": 2018,
         "loan": false,
         "apps": 203,
+        "goals": 1,
         "logo": "/logos/clubs/83.png"
       },
       {
@@ -3661,6 +7373,7 @@ export const PLAYERS = [
         "to": 2019,
         "loan": false,
         "apps": 53,
+        "goals": 1,
         "logo": null
       },
       {
@@ -3669,9 +7382,41 @@ export const PLAYERS = [
         "to": 2020,
         "loan": false,
         "apps": 10,
+        "goals": 0,
         "logo": "/logos/clubs/8.png"
       }
-    ]
+    ],
+    "trophies": [
+      {
+        "name": "Coupe du Roi",
+        "count": 6
+      },
+      {
+        "name": "Liga",
+        "count": 5
+      },
+      {
+        "name": "Supercoupes",
+        "count": 5
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 2
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 2
+      },
+      {
+        "name": "Argentine Primera División",
+        "count": 1
+      },
+      {
+        "name": "Campeonato Brasileiro Série A",
+        "count": 1
+      }
+    ],
+    "awards": []
   },
   {
     "id": "paulo-dybala",
@@ -3686,6 +7431,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 38,
+        "goals": 17,
         "logo": null
       },
       {
@@ -3694,6 +7440,7 @@ export const PLAYERS = [
         "to": 2015,
         "loan": false,
         "apps": 89,
+        "goals": 21,
         "logo": "/logos/clubs/2923.png"
       },
       {
@@ -3702,6 +7449,7 @@ export const PLAYERS = [
         "to": 2022,
         "loan": false,
         "apps": 210,
+        "goals": 82,
         "logo": "/logos/clubs/111.png"
       },
       {
@@ -3710,7 +7458,42 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 110,
+        "goals": 33,
         "logo": "/logos/clubs/104.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Serie A",
+        "count": 5
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 4
+      },
+      {
+        "name": "Supercoupes",
+        "count": 2
+      },
+      {
+        "name": "Serie B",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      },
+      {
+        "name": "Finalissima",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Meilleur joueur de Serie A",
+        "years": [
+          2020
+        ]
       }
     ]
   },
@@ -3729,6 +7512,7 @@ export const PLAYERS = [
         "to": 1993,
         "loan": false,
         "apps": 21,
+        "goals": 3,
         "logo": null
       },
       {
@@ -3737,6 +7521,7 @@ export const PLAYERS = [
         "to": 1993,
         "loan": true,
         "apps": 3,
+        "goals": 0,
         "logo": null
       },
       {
@@ -3745,6 +7530,7 @@ export const PLAYERS = [
         "to": 1995,
         "loan": false,
         "apps": 44,
+        "goals": 3,
         "logo": "/logos/clubs/2029.png"
       },
       {
@@ -3753,6 +7539,7 @@ export const PLAYERS = [
         "to": 1996,
         "loan": false,
         "apps": 30,
+        "goals": 5,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -3761,6 +7548,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": false,
         "apps": 370,
+        "goals": 47,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -3769,6 +7557,7 @@ export const PLAYERS = [
         "to": 2009,
         "loan": false,
         "apps": 65,
+        "goals": 6,
         "logo": "/logos/clubs/436.png"
       },
       {
@@ -3777,6 +7566,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 35,
+        "goals": 1,
         "logo": "/logos/clubs/874.png"
       },
       {
@@ -3785,6 +7575,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 25,
+        "goals": 4,
         "logo": null
       },
       {
@@ -3793,7 +7584,67 @@ export const PLAYERS = [
         "to": 2016,
         "loan": false,
         "apps": 3,
+        "goals": 0,
         "logo": null
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 5
+      },
+      {
+        "name": "Liga",
+        "count": 4
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 3
+      },
+      {
+        "name": "Campeonato Brasileiro Série A",
+        "count": 2
+      },
+      {
+        "name": "Campeonato Paulista",
+        "count": 2
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 2
+      },
+      {
+        "name": "Copa América",
+        "count": 2
+      },
+      {
+        "name": "Torneio Rio–São Paulo",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      },
+      {
+        "name": "FIFA Confederations Cup",
+        "count": 1
+      },
+      {
+        "name": "Umbro Cup",
+        "count": 1
+      },
+      {
+        "name": "Lunar New Year Cup",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2002,
+          2003
+        ]
       }
     ]
   },
@@ -3810,6 +7661,7 @@ export const PLAYERS = [
         "to": 1994,
         "loan": false,
         "apps": 216,
+        "goals": 33,
         "logo": "/logos/clubs/2026.png"
       },
       {
@@ -3818,6 +7670,7 @@ export const PLAYERS = [
         "to": 1995,
         "loan": false,
         "apps": 16,
+        "goals": 0,
         "logo": null
       },
       {
@@ -3826,6 +7679,7 @@ export const PLAYERS = [
         "to": 1995,
         "loan": false,
         "apps": 2,
+        "goals": 0,
         "logo": null
       },
       {
@@ -3834,6 +7688,7 @@ export const PLAYERS = [
         "to": 1997,
         "loan": false,
         "apps": 41,
+        "goals": 2,
         "logo": "/logos/clubs/2029.png"
       },
       {
@@ -3842,6 +7697,7 @@ export const PLAYERS = [
         "to": 2003,
         "loan": false,
         "apps": 163,
+        "goals": 5,
         "logo": "/logos/clubs/104.png"
       },
       {
@@ -3850,7 +7706,69 @@ export const PLAYERS = [
         "to": 2008,
         "loan": false,
         "apps": 119,
+        "goals": 4,
         "logo": "/logos/clubs/103.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 6
+      },
+      {
+        "name": "Campeonato Paulista",
+        "count": 3
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 3
+      },
+      {
+        "name": "Copa Libertadores",
+        "count": 2
+      },
+      {
+        "name": "Serie A",
+        "count": 2
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 2
+      },
+      {
+        "name": "Copa América",
+        "count": 2
+      },
+      {
+        "name": "Campeonato Brasileiro Série A",
+        "count": 1
+      },
+      {
+        "name": "UEFA Cup Winners' Cup",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "FIFA Confederations Cup",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2004,
+          2005
+        ]
+      },
+      {
+        "name": "Meilleur joueur sud-américain",
+        "years": [
+          1994
+        ]
       }
     ]
   },
@@ -3867,6 +7785,7 @@ export const PLAYERS = [
         "to": 1990,
         "loan": false,
         "apps": 48,
+        "goals": 7,
         "logo": null
       },
       {
@@ -3875,6 +7794,7 @@ export const PLAYERS = [
         "to": 1992,
         "loan": false,
         "apps": 27,
+        "goals": 9,
         "logo": null
       },
       {
@@ -3883,6 +7803,7 @@ export const PLAYERS = [
         "to": 1994,
         "loan": false,
         "apps": 27,
+        "goals": 9,
         "logo": null
       },
       {
@@ -3891,6 +7812,7 @@ export const PLAYERS = [
         "to": 1994,
         "loan": true,
         "apps": 22,
+        "goals": 11,
         "logo": "/logos/clubs/874.png"
       },
       {
@@ -3899,6 +7821,7 @@ export const PLAYERS = [
         "to": 1996,
         "loan": false,
         "apps": 112,
+        "goals": 67,
         "logo": "/logos/clubs/2029.png"
       },
       {
@@ -3907,6 +7830,7 @@ export const PLAYERS = [
         "to": 1997,
         "loan": false,
         "apps": 41,
+        "goals": 21,
         "logo": null
       },
       {
@@ -3915,6 +7839,7 @@ export const PLAYERS = [
         "to": 2002,
         "loan": false,
         "apps": 157,
+        "goals": 86,
         "logo": "/logos/clubs/83.png"
       },
       {
@@ -3923,6 +7848,7 @@ export const PLAYERS = [
         "to": 2003,
         "loan": false,
         "apps": 22,
+        "goals": 5,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -3931,6 +7857,7 @@ export const PLAYERS = [
         "to": 2004,
         "loan": false,
         "apps": 7,
+        "goals": 2,
         "logo": "/logos/clubs/2022.png"
       },
       {
@@ -3939,6 +7866,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": false,
         "apps": 70,
+        "goals": 36,
         "logo": "/logos/clubs/435.png"
       },
       {
@@ -3947,6 +7875,7 @@ export const PLAYERS = [
         "to": 2008,
         "loan": false,
         "apps": 35,
+        "goals": 12,
         "logo": "/logos/clubs/887.png"
       },
       {
@@ -3955,6 +7884,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 53,
+        "goals": 33,
         "logo": null
       },
       {
@@ -3963,6 +7893,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": true,
         "apps": 39,
+        "goals": 6,
         "logo": "/logos/clubs/2026.png"
       },
       {
@@ -3971,6 +7902,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 21,
+        "goals": 11,
         "logo": null
       },
       {
@@ -3979,6 +7911,7 @@ export const PLAYERS = [
         "to": 2013,
         "loan": false,
         "apps": 17,
+        "goals": 2,
         "logo": null
       },
       {
@@ -3987,7 +7920,94 @@ export const PLAYERS = [
         "to": 2015,
         "loan": false,
         "apps": 12,
+        "goals": 1,
         "logo": null
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Alpha Ethniki/Super League Greece",
+        "count": 3
+      },
+      {
+        "name": "Uzbek League",
+        "count": 3
+      },
+      {
+        "name": "Liga",
+        "count": 2
+      },
+      {
+        "name": "Supercoupes",
+        "count": 2
+      },
+      {
+        "name": "Greek Cup",
+        "count": 2
+      },
+      {
+        "name": "Uzbekistan Cup",
+        "count": 2
+      },
+      {
+        "name": "Campeonato Pernambucano",
+        "count": 1
+      },
+      {
+        "name": "Brazilian Série A",
+        "count": 1
+      },
+      {
+        "name": "Campeonato Paulista",
+        "count": 1
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Campeonato Mineiro",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      },
+      {
+        "name": "Copa América",
+        "count": 1
+      },
+      {
+        "name": "FIFA Confederations Cup",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Ballon d’Or",
+        "years": [
+          1999
+        ]
+      },
+      {
+        "name": "Meilleur joueur FIFA",
+        "years": [
+          1999
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Ligue des champions",
+        "years": [
+          2000
+        ]
       }
     ]
   },
@@ -4004,6 +8024,7 @@ export const PLAYERS = [
         "to": 2001,
         "loan": false,
         "apps": 45,
+        "goals": 14,
         "logo": "/logos/clubs/819.png"
       },
       {
@@ -4012,6 +8033,7 @@ export const PLAYERS = [
         "to": 2002,
         "loan": false,
         "apps": 8,
+        "goals": 1,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -4020,6 +8042,7 @@ export const PLAYERS = [
         "to": 2002,
         "loan": true,
         "apps": 15,
+        "goals": 6,
         "logo": "/logos/clubs/109.png"
       },
       {
@@ -4028,6 +8051,7 @@ export const PLAYERS = [
         "to": 2004,
         "loan": false,
         "apps": 37,
+        "goals": 23,
         "logo": "/logos/clubs/115.png"
       },
       {
@@ -4036,6 +8060,7 @@ export const PLAYERS = [
         "to": 2009,
         "loan": false,
         "apps": 115,
+        "goals": 47,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -4044,6 +8069,7 @@ export const PLAYERS = [
         "to": 2008,
         "loan": true,
         "apps": 19,
+        "goals": 11,
         "logo": "/logos/clubs/2026.png"
       },
       {
@@ -4052,6 +8078,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": false,
         "apps": 32,
+        "goals": 19,
         "logo": "/logos/clubs/819.png"
       },
       {
@@ -4060,6 +8087,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 5,
+        "goals": 0,
         "logo": "/logos/clubs/104.png"
       },
       {
@@ -4068,6 +8096,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 7,
+        "goals": 2,
         "logo": "/logos/clubs/874.png"
       },
       {
@@ -4076,6 +8105,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 0,
+        "goals": 0,
         "logo": "/logos/clubs/819.png"
       },
       {
@@ -4084,6 +8114,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 1,
+        "goals": 0,
         "logo": null
       },
       {
@@ -4092,9 +8123,41 @@ export const PLAYERS = [
         "to": 2016,
         "loan": false,
         "apps": 0,
+        "goals": 0,
         "logo": null
       }
-    ]
+    ],
+    "trophies": [
+      {
+        "name": "Serie A",
+        "count": 3
+      },
+      {
+        "name": "Supercoupes",
+        "count": 3
+      },
+      {
+        "name": "Série A",
+        "count": 2
+      },
+      {
+        "name": "Campeonato Carioca",
+        "count": 2
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 2
+      },
+      {
+        "name": "Copa América",
+        "count": 1
+      },
+      {
+        "name": "FIFA Confederations Cup",
+        "count": 1
+      }
+    ],
+    "awards": []
   },
   {
     "id": "robinho",
@@ -4109,6 +8172,7 @@ export const PLAYERS = [
         "to": 2005,
         "loan": false,
         "apps": 108,
+        "goals": 47,
         "logo": "/logos/clubs/2674.png"
       },
       {
@@ -4117,6 +8181,7 @@ export const PLAYERS = [
         "to": 2008,
         "loan": false,
         "apps": 101,
+        "goals": 25,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -4125,6 +8190,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": false,
         "apps": 41,
+        "goals": 14,
         "logo": "/logos/clubs/382.png"
       },
       {
@@ -4133,6 +8199,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": true,
         "apps": 14,
+        "goals": 5,
         "logo": "/logos/clubs/2674.png"
       },
       {
@@ -4141,6 +8208,7 @@ export const PLAYERS = [
         "to": 2015,
         "loan": false,
         "apps": 108,
+        "goals": 25,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -4149,6 +8217,7 @@ export const PLAYERS = [
         "to": 2015,
         "loan": true,
         "apps": 33,
+        "goals": 11,
         "logo": "/logos/clubs/2674.png"
       },
       {
@@ -4157,6 +8226,7 @@ export const PLAYERS = [
         "to": 2016,
         "loan": false,
         "apps": 10,
+        "goals": 3,
         "logo": null
       },
       {
@@ -4165,6 +8235,7 @@ export const PLAYERS = [
         "to": 2017,
         "loan": false,
         "apps": 80,
+        "goals": 31,
         "logo": null
       },
       {
@@ -4173,6 +8244,7 @@ export const PLAYERS = [
         "to": 2019,
         "loan": false,
         "apps": 30,
+        "goals": 12,
         "logo": null
       },
       {
@@ -4181,6 +8253,7 @@ export const PLAYERS = [
         "to": 2020,
         "loan": false,
         "apps": 32,
+        "goals": 4,
         "logo": "/logos/clubs/7914.png"
       },
       {
@@ -4189,9 +8262,57 @@ export const PLAYERS = [
         "to": 2020,
         "loan": false,
         "apps": 0,
+        "goals": 0,
         "logo": "/logos/clubs/2674.png"
       }
-    ]
+    ],
+    "trophies": [
+      {
+        "name": "Campeonato Brasileiro Série A",
+        "count": 2
+      },
+      {
+        "name": "Campeonato Paulista",
+        "count": 2
+      },
+      {
+        "name": "Liga",
+        "count": 2
+      },
+      {
+        "name": "Supercoupes",
+        "count": 2
+      },
+      {
+        "name": "FIFA Confederations Cup",
+        "count": 2
+      },
+      {
+        "name": "Copa do Brasil",
+        "count": 1
+      },
+      {
+        "name": "Serie A",
+        "count": 1
+      },
+      {
+        "name": "Chinese Super League",
+        "count": 1
+      },
+      {
+        "name": "Campeonato Mineiro",
+        "count": 1
+      },
+      {
+        "name": "Süper Lig",
+        "count": 1
+      },
+      {
+        "name": "Copa América",
+        "count": 1
+      }
+    ],
+    "awards": []
   },
   {
     "id": "dani-alves",
@@ -4208,6 +8329,7 @@ export const PLAYERS = [
         "to": 2003,
         "loan": false,
         "apps": 25,
+        "goals": 2,
         "logo": "/logos/clubs/9967.png"
       },
       {
@@ -4216,6 +8338,7 @@ export const PLAYERS = [
         "to": 2008,
         "loan": false,
         "apps": 175,
+        "goals": 11,
         "logo": "/logos/clubs/243.png"
       },
       {
@@ -4224,6 +8347,7 @@ export const PLAYERS = [
         "to": 2016,
         "loan": false,
         "apps": 247,
+        "goals": 14,
         "logo": "/logos/clubs/83.png"
       },
       {
@@ -4232,6 +8356,7 @@ export const PLAYERS = [
         "to": 2017,
         "loan": false,
         "apps": 19,
+        "goals": 2,
         "logo": "/logos/clubs/111.png"
       },
       {
@@ -4240,6 +8365,7 @@ export const PLAYERS = [
         "to": 2019,
         "loan": false,
         "apps": 48,
+        "goals": 2,
         "logo": "/logos/clubs/160.png"
       },
       {
@@ -4248,6 +8374,7 @@ export const PLAYERS = [
         "to": 2021,
         "loan": false,
         "apps": 76,
+        "goals": 8,
         "logo": "/logos/clubs/2026.png"
       },
       {
@@ -4256,6 +8383,7 @@ export const PLAYERS = [
         "to": 2022,
         "loan": false,
         "apps": 14,
+        "goals": 1,
         "logo": "/logos/clubs/83.png"
       },
       {
@@ -4264,7 +8392,86 @@ export const PLAYERS = [
         "to": 2023,
         "loan": false,
         "apps": 13,
+        "goals": 0,
         "logo": "/logos/clubs/233.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 10
+      },
+      {
+        "name": "Liga",
+        "count": 6
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 5
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 3
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 3
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 2
+      },
+      {
+        "name": "Ligue 1",
+        "count": 2
+      },
+      {
+        "name": "Copa América",
+        "count": 2
+      },
+      {
+        "name": "FIFA Confederations Cup",
+        "count": 2
+      },
+      {
+        "name": "Copa do Nordeste",
+        "count": 1
+      },
+      {
+        "name": "Serie A",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 1
+      },
+      {
+        "name": "Coupe de France",
+        "count": 1
+      },
+      {
+        "name": "Coupe de la Ligue",
+        "count": 1
+      },
+      {
+        "name": "Campeonato Paulista",
+        "count": 1
+      },
+      {
+        "name": "Jeux olympiques",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2007,
+          2009,
+          2011,
+          2015,
+          2017
+        ]
       }
     ]
   },
@@ -4281,6 +8488,7 @@ export const PLAYERS = [
         "to": 2003,
         "loan": false,
         "apps": 25,
+        "goals": 2,
         "logo": null
       },
       {
@@ -4289,6 +8497,7 @@ export const PLAYERS = [
         "to": 2004,
         "loan": false,
         "apps": 35,
+        "goals": 3,
         "logo": null
       },
       {
@@ -4297,6 +8506,7 @@ export const PLAYERS = [
         "to": 2006,
         "loan": false,
         "apps": 0,
+        "goals": 0,
         "logo": null
       },
       {
@@ -4305,6 +8515,7 @@ export const PLAYERS = [
         "to": 2008,
         "loan": false,
         "apps": 108,
+        "goals": 9,
         "logo": "/logos/clubs/3445.png"
       },
       {
@@ -4313,6 +8524,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 93,
+        "goals": 5,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -4321,6 +8533,7 @@ export const PLAYERS = [
         "to": 2020,
         "loan": false,
         "apps": 204,
+        "goals": 9,
         "logo": "/logos/clubs/160.png"
       },
       {
@@ -4329,6 +8542,7 @@ export const PLAYERS = [
         "to": 2024,
         "loan": false,
         "apps": 113,
+        "goals": 8,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -4337,6 +8551,7 @@ export const PLAYERS = [
         "to": 2025,
         "loan": false,
         "apps": 47,
+        "goals": 3,
         "logo": "/logos/clubs/3445.png"
       },
       {
@@ -4345,6 +8560,7 @@ export const PLAYERS = [
         "to": 2026,
         "loan": false,
         "apps": 8,
+        "goals": 0,
         "logo": "/logos/clubs/437.png"
       },
       {
@@ -4353,7 +8569,64 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 10,
+        "goals": 0,
         "logo": "/logos/clubs/3445.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 7
+      },
+      {
+        "name": "Ligue 1",
+        "count": 7
+      },
+      {
+        "name": "Coupe de la Ligue",
+        "count": 6
+      },
+      {
+        "name": "Coupe de France",
+        "count": 5
+      },
+      {
+        "name": "Copa do Brasil",
+        "count": 1
+      },
+      {
+        "name": "Serie A",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      },
+      {
+        "name": "Primeira Liga",
+        "count": 1
+      },
+      {
+        "name": "Copa América",
+        "count": 1
+      },
+      {
+        "name": "FIFA Confederations Cup",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2011,
+          2012,
+          2013
+        ]
       }
     ]
   },
@@ -4372,6 +8645,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": false,
         "apps": 52,
+        "goals": 2,
         "logo": "/logos/clubs/3457.png"
       },
       {
@@ -4380,6 +8654,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 82,
+        "goals": 4,
         "logo": "/logos/clubs/1929.png"
       },
       {
@@ -4388,6 +8663,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 81,
+        "goals": 6,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -4396,6 +8672,7 @@ export const PLAYERS = [
         "to": 2016,
         "loan": false,
         "apps": 56,
+        "goals": 3,
         "logo": "/logos/clubs/160.png"
       },
       {
@@ -4404,6 +8681,7 @@ export const PLAYERS = [
         "to": 2019,
         "loan": false,
         "apps": 79,
+        "goals": 5,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -4412,6 +8690,7 @@ export const PLAYERS = [
         "to": 2021,
         "loan": false,
         "apps": 53,
+        "goals": 3,
         "logo": "/logos/clubs/359.png"
       },
       {
@@ -4420,6 +8699,7 @@ export const PLAYERS = [
         "to": 2024,
         "loan": false,
         "apps": 86,
+        "goals": 4,
         "logo": "/logos/clubs/819.png"
       },
       {
@@ -4428,6 +8708,7 @@ export const PLAYERS = [
         "to": 2025,
         "loan": false,
         "apps": 8,
+        "goals": 0,
         "logo": null
       },
       {
@@ -4436,9 +8717,73 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 31,
+        "goals": 4,
         "logo": null
       }
-    ]
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 4
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 3
+      },
+      {
+        "name": "Taça da Liga",
+        "count": 2
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 2
+      },
+      {
+        "name": "Ligue 1",
+        "count": 2
+      },
+      {
+        "name": "Coupe de France",
+        "count": 2
+      },
+      {
+        "name": "Coupe de la Ligue",
+        "count": 2
+      },
+      {
+        "name": "Copa do Brasil",
+        "count": 2
+      },
+      {
+        "name": "Primeira Liga",
+        "count": 1
+      },
+      {
+        "name": "Premier League",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Copa Libertadores",
+        "count": 1
+      },
+      {
+        "name": "Campeonato Carioca",
+        "count": 1
+      },
+      {
+        "name": "Cypriot Cup",
+        "count": 1
+      },
+      {
+        "name": "FIFA Confederations Cup",
+        "count": 1
+      }
+    ],
+    "awards": []
   },
   {
     "id": "philippe-coutinho",
@@ -4453,6 +8798,7 @@ export const PLAYERS = [
         "to": 2013,
         "loan": false,
         "apps": 28,
+        "goals": 3,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -4461,6 +8807,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": true,
         "apps": 36,
+        "goals": 4,
         "logo": "/logos/clubs/3454.png"
       },
       {
@@ -4469,6 +8816,7 @@ export const PLAYERS = [
         "to": 2013,
         "loan": true,
         "apps": 16,
+        "goals": 5,
         "logo": "/logos/clubs/88.png"
       },
       {
@@ -4477,6 +8825,7 @@ export const PLAYERS = [
         "to": 2018,
         "loan": false,
         "apps": 152,
+        "goals": 41,
         "logo": "/logos/clubs/364.png"
       },
       {
@@ -4485,6 +8834,7 @@ export const PLAYERS = [
         "to": 2022,
         "loan": false,
         "apps": 76,
+        "goals": 17,
         "logo": "/logos/clubs/83.png"
       },
       {
@@ -4493,6 +8843,7 @@ export const PLAYERS = [
         "to": 2020,
         "loan": true,
         "apps": 23,
+        "goals": 8,
         "logo": "/logos/clubs/132.png"
       },
       {
@@ -4501,6 +8852,7 @@ export const PLAYERS = [
         "to": 2022,
         "loan": true,
         "apps": 19,
+        "goals": 5,
         "logo": "/logos/clubs/362.png"
       },
       {
@@ -4509,6 +8861,7 @@ export const PLAYERS = [
         "to": 2025,
         "loan": false,
         "apps": 22,
+        "goals": 1,
         "logo": "/logos/clubs/362.png"
       },
       {
@@ -4517,6 +8870,7 @@ export const PLAYERS = [
         "to": 2024,
         "loan": true,
         "apps": 16,
+        "goals": 3,
         "logo": null
       },
       {
@@ -4525,6 +8879,7 @@ export const PLAYERS = [
         "to": 2025,
         "loan": true,
         "apps": 31,
+        "goals": 5,
         "logo": "/logos/clubs/3454.png"
       },
       {
@@ -4533,6 +8888,7 @@ export const PLAYERS = [
         "to": 2026,
         "loan": false,
         "apps": 29,
+        "goals": 7,
         "logo": "/logos/clubs/3454.png"
       },
       {
@@ -4541,9 +8897,45 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 11,
+        "goals": 2,
         "logo": "/logos/clubs/2674.png"
       }
-    ]
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 2
+      },
+      {
+        "name": "Liga",
+        "count": 2
+      },
+      {
+        "name": "Campeonato Brasileiro Série B",
+        "count": 1
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 1
+      },
+      {
+        "name": "Bundesliga",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Allemagne",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Copa América",
+        "count": 1
+      }
+    ],
+    "awards": []
   },
   {
     "id": "luka-modric",
@@ -4558,6 +8950,7 @@ export const PLAYERS = [
         "to": 2008,
         "loan": false,
         "apps": 94,
+        "goals": 26,
         "logo": "/logos/clubs/597.png"
       },
       {
@@ -4566,6 +8959,7 @@ export const PLAYERS = [
         "to": 2004,
         "loan": true,
         "apps": 25,
+        "goals": 8,
         "logo": null
       },
       {
@@ -4574,6 +8968,7 @@ export const PLAYERS = [
         "to": 2005,
         "loan": true,
         "apps": 18,
+        "goals": 4,
         "logo": null
       },
       {
@@ -4582,6 +8977,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 127,
+        "goals": 13,
         "logo": "/logos/clubs/367.png"
       },
       {
@@ -4590,6 +8986,7 @@ export const PLAYERS = [
         "to": 2025,
         "loan": false,
         "apps": 394,
+        "goals": 30,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -4598,7 +8995,72 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 49,
+        "goals": 2,
         "logo": "/logos/clubs/103.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 11
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 6
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 6
+      },
+      {
+        "name": "Liga",
+        "count": 4
+      },
+      {
+        "name": "Prva HNL",
+        "count": 3
+      },
+      {
+        "name": "Croatian Cup",
+        "count": 2
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 2
+      }
+    ],
+    "awards": [
+      {
+        "name": "Ballon d’Or",
+        "years": [
+          2018
+        ]
+      },
+      {
+        "name": "Meilleur joueur FIFA",
+        "years": [
+          2018
+        ]
+      },
+      {
+        "name": "Meilleur joueur UEFA",
+        "years": [
+          2018
+        ]
+      },
+      {
+        "name": "Meilleur joueur du Mondial",
+        "years": [
+          2018
+        ]
+      },
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2016,
+          2017,
+          2018
+        ]
       }
     ]
   },
@@ -4615,6 +9077,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 130,
+        "goals": 13,
         "logo": "/logos/clubs/132.png"
       },
       {
@@ -4623,6 +9086,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": true,
         "apps": 43,
+        "goals": 10,
         "logo": "/logos/clubs/131.png"
       },
       {
@@ -4631,7 +9095,52 @@ export const PLAYERS = [
         "to": 2024,
         "loan": false,
         "apps": 306,
+        "goals": 22,
         "logo": "/logos/clubs/86.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 9
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 6
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 6
+      },
+      {
+        "name": "Liga",
+        "count": 4
+      },
+      {
+        "name": "Bundesliga",
+        "count": 3
+      },
+      {
+        "name": "Coupe d’Allemagne",
+        "count": 3
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2014,
+          2016,
+          2017
+        ]
       }
     ]
   },
@@ -4648,6 +9157,7 @@ export const PLAYERS = [
         "to": 1997,
         "loan": false,
         "apps": 49,
+        "goals": 10,
         "logo": null
       },
       {
@@ -4656,6 +9166,7 @@ export const PLAYERS = [
         "to": 1999,
         "loan": false,
         "apps": 46,
+        "goals": 4,
         "logo": null
       },
       {
@@ -4664,6 +9175,7 @@ export const PLAYERS = [
         "to": 2002,
         "loan": false,
         "apps": 79,
+        "goals": 27,
         "logo": "/logos/clubs/131.png"
       },
       {
@@ -4672,6 +9184,7 @@ export const PLAYERS = [
         "to": 2006,
         "loan": false,
         "apps": 107,
+        "goals": 44,
         "logo": "/logos/clubs/132.png"
       },
       {
@@ -4680,6 +9193,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": false,
         "apps": 105,
+        "goals": 17,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -4688,7 +9202,46 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 35,
+        "goals": 2,
         "logo": "/logos/clubs/131.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Bundesliga",
+        "count": 4
+      },
+      {
+        "name": "Coupe d’Allemagne",
+        "count": 3
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 2
+      },
+      {
+        "name": "DFB-Ligapokal",
+        "count": 1
+      },
+      {
+        "name": "Premier League",
+        "count": 1
+      },
+      {
+        "name": "Coupe de la Ligue anglaise",
+        "count": 1
+      },
+      {
+        "name": "Supercoupes",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2002
+        ]
       }
     ]
   },
@@ -4707,6 +9260,7 @@ export const PLAYERS = [
         "to": 2008,
         "loan": false,
         "apps": 30,
+        "goals": 0,
         "logo": "/logos/clubs/133.png"
       },
       {
@@ -4715,6 +9269,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": false,
         "apps": 71,
+        "goals": 13,
         "logo": "/logos/clubs/137.png"
       },
       {
@@ -4723,6 +9278,7 @@ export const PLAYERS = [
         "to": 2013,
         "loan": false,
         "apps": 105,
+        "goals": 19,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -4731,6 +9287,7 @@ export const PLAYERS = [
         "to": 2021,
         "loan": false,
         "apps": 184,
+        "goals": 33,
         "logo": "/logos/clubs/359.png"
       },
       {
@@ -4739,6 +9296,7 @@ export const PLAYERS = [
         "to": 2022,
         "loan": false,
         "apps": 32,
+        "goals": 8,
         "logo": "/logos/clubs/436.png"
       },
       {
@@ -4747,7 +9305,43 @@ export const PLAYERS = [
         "to": 2023,
         "loan": false,
         "apps": 4,
+        "goals": 0,
         "logo": "/logos/clubs/7914.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 3
+      },
+      {
+        "name": "Supercoupes",
+        "count": 2
+      },
+      {
+        "name": "Coupe d’Allemagne",
+        "count": 1
+      },
+      {
+        "name": "Liga",
+        "count": 1
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2012,
+          2013
+        ]
       }
     ]
   },
@@ -4764,6 +9358,7 @@ export const PLAYERS = [
         "to": 1999,
         "loan": false,
         "apps": 18,
+        "goals": 1,
         "logo": null
       },
       {
@@ -4772,6 +9367,7 @@ export const PLAYERS = [
         "to": 2004,
         "loan": false,
         "apps": 120,
+        "goals": 44,
         "logo": null
       },
       {
@@ -4780,6 +9376,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": false,
         "apps": 89,
+        "goals": 53,
         "logo": "/logos/clubs/137.png"
       },
       {
@@ -4788,6 +9385,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 98,
+        "goals": 24,
         "logo": "/logos/clubs/132.png"
       },
       {
@@ -4796,7 +9394,48 @@ export const PLAYERS = [
         "to": 2016,
         "loan": false,
         "apps": 139,
+        "goals": 54,
         "logo": "/logos/clubs/112.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "DFL-Ligapokal",
+        "count": 2
+      },
+      {
+        "name": "Bundesliga",
+        "count": 2
+      },
+      {
+        "name": "Coupe d’Allemagne",
+        "count": 2
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 2
+      },
+      {
+        "name": "Supercoupes",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Meilleur buteur du Mondial",
+        "years": [
+          2006
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Bundesliga",
+        "years": [
+          2006
+        ]
       }
     ]
   },
@@ -4813,6 +9452,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 156,
+        "goals": 0,
         "logo": "/logos/clubs/133.png"
       },
       {
@@ -4821,7 +9461,55 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 394,
+        "goals": 0,
         "logo": "/logos/clubs/132.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Bundesliga",
+        "count": 13
+      },
+      {
+        "name": "Supercoupes",
+        "count": 10
+      },
+      {
+        "name": "Coupe d’Allemagne",
+        "count": 7
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 2
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 2
+      },
+      {
+        "name": "DFL-Ligapokal",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Meilleur gardien du Mondial",
+        "years": [
+          2014
+        ]
+      },
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2013,
+          2014,
+          2015,
+          2020
+        ]
       }
     ]
   },
@@ -4838,6 +9526,7 @@ export const PLAYERS = [
         "to": 2001,
         "loan": false,
         "apps": 27,
+        "goals": 0,
         "logo": null
       },
       {
@@ -4846,6 +9535,7 @@ export const PLAYERS = [
         "to": 2002,
         "loan": false,
         "apps": 27,
+        "goals": 0,
         "logo": "/logos/clubs/433.png"
       },
       {
@@ -4854,6 +9544,7 @@ export const PLAYERS = [
         "to": 2004,
         "loan": false,
         "apps": 70,
+        "goals": 0,
         "logo": "/logos/clubs/169.png"
       },
       {
@@ -4862,6 +9553,7 @@ export const PLAYERS = [
         "to": 2015,
         "loan": false,
         "apps": 333,
+        "goals": 0,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -4870,7 +9562,42 @@ export const PLAYERS = [
         "to": 2019,
         "loan": false,
         "apps": 110,
+        "goals": 0,
         "logo": "/logos/clubs/359.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 5
+      },
+      {
+        "name": "Premier League",
+        "count": 4
+      },
+      {
+        "name": "Supercoupes",
+        "count": 4
+      },
+      {
+        "name": "Coupe de la Ligue anglaise",
+        "count": 3
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2005
+        ]
       }
     ]
   },
@@ -4887,6 +9614,7 @@ export const PLAYERS = [
         "to": 1992,
         "loan": false,
         "apps": 0,
+        "goals": 0,
         "logo": "/logos/clubs/11706.png"
       },
       {
@@ -4895,6 +9623,7 @@ export const PLAYERS = [
         "to": 1992,
         "loan": true,
         "apps": 19,
+        "goals": 3,
         "logo": null
       },
       {
@@ -4903,6 +9632,7 @@ export const PLAYERS = [
         "to": 1996,
         "loan": false,
         "apps": 97,
+        "goals": 23,
         "logo": "/logos/clubs/433.png"
       },
       {
@@ -4911,6 +9641,7 @@ export const PLAYERS = [
         "to": 1996,
         "loan": false,
         "apps": 0,
+        "goals": 0,
         "logo": null
       },
       {
@@ -4919,6 +9650,7 @@ export const PLAYERS = [
         "to": 2001,
         "loan": false,
         "apps": 138,
+        "goals": 33,
         "logo": "/logos/clubs/112.png"
       },
       {
@@ -4927,7 +9659,64 @@ export const PLAYERS = [
         "to": 2009,
         "loan": false,
         "apps": 247,
+        "goals": 51,
         "logo": "/logos/clubs/111.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 5
+      },
+      {
+        "name": "Serie A",
+        "count": 3
+      },
+      {
+        "name": "Czech Republic Football League",
+        "count": 2
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 2
+      },
+      {
+        "name": "Czechoslovak First League",
+        "count": 1
+      },
+      {
+        "name": "Czech Cup",
+        "count": 1
+      },
+      {
+        "name": "UEFA Cup Winners' Cup",
+        "count": 1
+      },
+      {
+        "name": "Serie B",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Ballon d’Or",
+        "years": [
+          2003
+        ]
+      },
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2003,
+          2004,
+          2005
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Serie A",
+        "years": [
+          2003
+        ]
       }
     ]
   },
@@ -4944,6 +9733,7 @@ export const PLAYERS = [
         "to": 2001,
         "loan": false,
         "apps": 148,
+        "goals": 24,
         "logo": "/logos/clubs/371.png"
       },
       {
@@ -4952,6 +9742,7 @@ export const PLAYERS = [
         "to": 1996,
         "loan": true,
         "apps": 9,
+        "goals": 1,
         "logo": "/logos/clubs/318.png"
       },
       {
@@ -4960,6 +9751,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 429,
+        "goals": 147,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -4968,6 +9760,7 @@ export const PLAYERS = [
         "to": 2015,
         "loan": false,
         "apps": 32,
+        "goals": 6,
         "logo": "/logos/clubs/382.png"
       },
       {
@@ -4976,7 +9769,46 @@ export const PLAYERS = [
         "to": 2016,
         "loan": false,
         "apps": 29,
+        "goals": 15,
         "logo": "/logos/clubs/17606.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 4
+      },
+      {
+        "name": "Premier League",
+        "count": 3
+      },
+      {
+        "name": "Coupe de la Ligue anglaise",
+        "count": 2
+      },
+      {
+        "name": "Supercoupes",
+        "count": 2
+      },
+      {
+        "name": "UEFA Intertoto Cup",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Meilleur joueur de Premier League",
+        "years": [
+          2005
+        ]
       }
     ]
   },
@@ -4993,6 +9825,7 @@ export const PLAYERS = [
         "to": 2015,
         "loan": false,
         "apps": 504,
+        "goals": 120,
         "logo": "/logos/clubs/364.png"
       },
       {
@@ -5001,7 +9834,46 @@ export const PLAYERS = [
         "to": 2016,
         "loan": false,
         "apps": 34,
+        "goals": 5,
         "logo": "/logos/clubs/187.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Coupe de la Ligue anglaise",
+        "count": 3
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 2
+      },
+      {
+        "name": "Supercoupes",
+        "count": 2
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2005,
+          2006,
+          2007
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Premier League",
+        "years": [
+          2006
+        ]
       }
     ]
   },
@@ -5018,6 +9890,7 @@ export const PLAYERS = [
         "to": 2004,
         "loan": false,
         "apps": 216,
+        "goals": 118,
         "logo": "/logos/clubs/364.png"
       },
       {
@@ -5026,6 +9899,7 @@ export const PLAYERS = [
         "to": 2005,
         "loan": false,
         "apps": 36,
+        "goals": 13,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -5034,6 +9908,7 @@ export const PLAYERS = [
         "to": 2009,
         "loan": false,
         "apps": 71,
+        "goals": 26,
         "logo": "/logos/clubs/361.png"
       },
       {
@@ -5042,6 +9917,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 31,
+        "goals": 5,
         "logo": "/logos/clubs/360.png"
       },
       {
@@ -5050,7 +9926,55 @@ export const PLAYERS = [
         "to": 2013,
         "loan": false,
         "apps": 8,
+        "goals": 1,
         "logo": "/logos/clubs/336.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Coupe de la Ligue anglaise",
+        "count": 3
+      },
+      {
+        "name": "Supercoupes",
+        "count": 3
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 1
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 1
+      },
+      {
+        "name": "UEFA Intertoto Cup",
+        "count": 1
+      },
+      {
+        "name": "Premier League",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Ballon d’Or",
+        "years": [
+          2001
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Premier League",
+        "years": [
+          1998
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Premier League",
+        "years": [
+          1998,
+          1999
+        ]
       }
     ]
   },
@@ -5067,6 +9991,7 @@ export const PLAYERS = [
         "to": 2006,
         "loan": false,
         "apps": 156,
+        "goals": 8,
         "logo": "/logos/clubs/359.png"
       },
       {
@@ -5075,6 +10000,7 @@ export const PLAYERS = [
         "to": 2000,
         "loan": true,
         "apps": 14,
+        "goals": 1,
         "logo": "/logos/clubs/384.png"
       },
       {
@@ -5083,6 +10009,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 229,
+        "goals": 7,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -5091,6 +10018,7 @@ export const PLAYERS = [
         "to": 2016,
         "loan": false,
         "apps": 11,
+        "goals": 0,
         "logo": "/logos/clubs/104.png"
       },
       {
@@ -5099,6 +10027,7 @@ export const PLAYERS = [
         "to": 2018,
         "loan": false,
         "apps": 89,
+        "goals": 3,
         "logo": "/logos/clubs/187.png"
       },
       {
@@ -5107,7 +10036,43 @@ export const PLAYERS = [
         "to": 2019,
         "loan": false,
         "apps": 9,
+        "goals": 0,
         "logo": "/logos/clubs/374.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 7
+      },
+      {
+        "name": "Premier League",
+        "count": 3
+      },
+      {
+        "name": "Supercoupes",
+        "count": 3
+      },
+      {
+        "name": "Coupe de la Ligue anglaise",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2004,
+          2010
+        ]
       }
     ]
   },
@@ -5124,6 +10089,7 @@ export const PLAYERS = [
         "to": 2023,
         "loan": false,
         "apps": 317,
+        "goals": 213,
         "logo": "/logos/clubs/367.png"
       },
       {
@@ -5132,6 +10098,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": true,
         "apps": 18,
+        "goals": 5,
         "logo": null
       },
       {
@@ -5140,6 +10107,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": true,
         "apps": 22,
+        "goals": 7,
         "logo": "/logos/clubs/391.png"
       },
       {
@@ -5148,6 +10116,7 @@ export const PLAYERS = [
         "to": 2013,
         "loan": true,
         "apps": 3,
+        "goals": 0,
         "logo": "/logos/clubs/381.png"
       },
       {
@@ -5156,6 +10125,7 @@ export const PLAYERS = [
         "to": 2013,
         "loan": true,
         "apps": 13,
+        "goals": 2,
         "logo": null
       },
       {
@@ -5164,7 +10134,71 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 104,
+        "goals": 102,
         "logo": "/logos/clubs/132.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Bundesliga",
+        "count": 2
+      },
+      {
+        "name": "Supercoupes",
+        "count": 2
+      },
+      {
+        "name": "Coupe d’Allemagne",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Ballon d’Or",
+        "years": [
+          2026
+        ]
+      },
+      {
+        "name": "Soulier d’or européen",
+        "years": [
+          2024,
+          2026
+        ]
+      },
+      {
+        "name": "Meilleur buteur du Mondial",
+        "years": [
+          2018
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Premier League",
+        "years": [
+          2016,
+          2017,
+          2021
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Bundesliga",
+        "years": [
+          2025
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Bundesliga",
+        "years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Ligue des champions",
+        "years": [
+          2024
+        ]
       }
     ]
   },
@@ -5181,6 +10215,7 @@ export const PLAYERS = [
         "to": 2020,
         "loan": false,
         "apps": 41,
+        "goals": 4,
         "logo": "/logos/clubs/392.png"
       },
       {
@@ -5189,6 +10224,7 @@ export const PLAYERS = [
         "to": 2023,
         "loan": false,
         "apps": 92,
+        "goals": 12,
         "logo": "/logos/clubs/124.png"
       },
       {
@@ -5197,7 +10233,56 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 104,
+        "goals": 40,
         "logo": "/logos/clubs/86.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 2
+      },
+      {
+        "name": "Coupe d’Allemagne",
+        "count": 1
+      },
+      {
+        "name": "Liga",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Trophée Kopa",
+        "years": [
+          2023
+        ]
+      },
+      {
+        "name": "Golden Boy",
+        "years": [
+          2023
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Liga",
+        "years": [
+          2024
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Bundesliga",
+        "years": [
+          2023
+        ]
       }
     ]
   },
@@ -5214,6 +10299,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": false,
         "apps": 40,
+        "goals": 5,
         "logo": "/logos/clubs/376.png"
       },
       {
@@ -5222,6 +10308,7 @@ export const PLAYERS = [
         "to": 2013,
         "loan": false,
         "apps": 146,
+        "goals": 42,
         "logo": "/logos/clubs/367.png"
       },
       {
@@ -5230,6 +10317,7 @@ export const PLAYERS = [
         "to": 2022,
         "loan": false,
         "apps": 176,
+        "goals": 81,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -5238,6 +10326,7 @@ export const PLAYERS = [
         "to": 2021,
         "loan": true,
         "apps": 20,
+        "goals": 11,
         "logo": "/logos/clubs/367.png"
       },
       {
@@ -5246,7 +10335,58 @@ export const PLAYERS = [
         "to": 2023,
         "loan": false,
         "apps": 12,
+        "goals": 2,
         "logo": null
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Ligue des champions",
+        "count": 5
+      },
+      {
+        "name": "Supercoupes",
+        "count": 4
+      },
+      {
+        "name": "Liga",
+        "count": 3
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 3
+      },
+      {
+        "name": "Coupe de la Ligue anglaise",
+        "count": 2
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 1
+      },
+      {
+        "name": "MLS Cup",
+        "count": 1
+      },
+      {
+        "name": "Supporters' Shield",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2011,
+          2013
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Premier League",
+        "years": [
+          2011,
+          2013
+        ]
       }
     ]
   },
@@ -5263,6 +10403,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 147,
+        "goals": 36,
         "logo": "/logos/clubs/166.png"
       },
       {
@@ -5271,6 +10412,7 @@ export const PLAYERS = [
         "to": 2019,
         "loan": false,
         "apps": 245,
+        "goals": 85,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -5279,7 +10421,72 @@ export const PLAYERS = [
         "to": 2023,
         "loan": false,
         "apps": 54,
+        "goals": 4,
         "logo": "/logos/clubs/86.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Premier League",
+        "count": 2
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 2
+      },
+      {
+        "name": "Liga",
+        "count": 2
+      },
+      {
+        "name": "Supercoupes",
+        "count": 2
+      },
+      {
+        "name": "Ligue 1",
+        "count": 1
+      },
+      {
+        "name": "Coupe de France",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 1
+      },
+      {
+        "name": "Football League Cup/EFL Cup",
+        "count": 1
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2017,
+          2018
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Premier League",
+        "years": [
+          2015
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Ligue 1",
+        "years": [
+          2011,
+          2012
+        ]
       }
     ]
   },
@@ -5298,6 +10505,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 97,
+        "goals": 16,
         "logo": "/logos/clubs/938.png"
       },
       {
@@ -5306,6 +10514,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 3,
+        "goals": 0,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -5314,6 +10523,7 @@ export const PLAYERS = [
         "to": 2013,
         "loan": true,
         "apps": 33,
+        "goals": 10,
         "logo": "/logos/clubs/137.png"
       },
       {
@@ -5322,6 +10532,7 @@ export const PLAYERS = [
         "to": 2015,
         "loan": false,
         "apps": 52,
+        "goals": 13,
         "logo": "/logos/clubs/138.png"
       },
       {
@@ -5330,6 +10541,7 @@ export const PLAYERS = [
         "to": 2025,
         "loan": false,
         "apps": 285,
+        "goals": 72,
         "logo": "/logos/clubs/382.png"
       },
       {
@@ -5338,7 +10550,64 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 31,
+        "goals": 9,
         "logo": "/logos/clubs/114.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 7
+      },
+      {
+        "name": "Premier League",
+        "count": 6
+      },
+      {
+        "name": "Football League/EFL Cup",
+        "count": 5
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 3
+      },
+      {
+        "name": "Belgian Pro League",
+        "count": 1
+      },
+      {
+        "name": "Belgian Cup",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Allemagne",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2017,
+          2019,
+          2020
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Premier League",
+        "years": [
+          2020,
+          2021,
+          2022
+        ]
       }
     ]
   },
@@ -5355,6 +10624,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 73,
+        "goals": 33,
         "logo": "/logos/clubs/441.png"
       },
       {
@@ -5363,6 +10633,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 10,
+        "goals": 0,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -5371,6 +10642,7 @@ export const PLAYERS = [
         "to": 2013,
         "loan": true,
         "apps": 35,
+        "goals": 17,
         "logo": "/logos/clubs/383.png"
       },
       {
@@ -5379,6 +10651,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": true,
         "apps": 31,
+        "goals": 15,
         "logo": "/logos/clubs/368.png"
       },
       {
@@ -5387,6 +10660,7 @@ export const PLAYERS = [
         "to": 2017,
         "loan": false,
         "apps": 110,
+        "goals": 53,
         "logo": "/logos/clubs/368.png"
       },
       {
@@ -5395,6 +10669,7 @@ export const PLAYERS = [
         "to": 2019,
         "loan": false,
         "apps": 66,
+        "goals": 28,
         "logo": "/logos/clubs/360.png"
       },
       {
@@ -5403,6 +10678,7 @@ export const PLAYERS = [
         "to": 2021,
         "loan": false,
         "apps": 72,
+        "goals": 47,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -5411,6 +10687,7 @@ export const PLAYERS = [
         "to": 2024,
         "loan": false,
         "apps": 26,
+        "goals": 8,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -5419,6 +10696,7 @@ export const PLAYERS = [
         "to": 2023,
         "loan": true,
         "apps": 25,
+        "goals": 10,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -5427,6 +10705,7 @@ export const PLAYERS = [
         "to": 2024,
         "loan": true,
         "apps": 32,
+        "goals": 13,
         "logo": "/logos/clubs/104.png"
       },
       {
@@ -5435,6 +10714,7 @@ export const PLAYERS = [
         "to": 2026,
         "loan": false,
         "apps": 41,
+        "goals": 15,
         "logo": "/logos/clubs/114.png"
       },
       {
@@ -5443,7 +10723,38 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 14,
+        "goals": 1,
         "logo": "/logos/clubs/436.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Serie A",
+        "count": 2
+      },
+      {
+        "name": "Supercoupes",
+        "count": 2
+      },
+      {
+        "name": "Belgian Pro League",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Meilleur joueur de Serie A",
+        "years": [
+          2021
+        ]
       }
     ]
   },
@@ -5460,6 +10771,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 41,
+        "goals": 0,
         "logo": "/logos/clubs/938.png"
       },
       {
@@ -5468,6 +10780,7 @@ export const PLAYERS = [
         "to": 2018,
         "loan": false,
         "apps": 126,
+        "goals": 0,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -5476,6 +10789,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": true,
         "apps": 111,
+        "goals": 0,
         "logo": "/logos/clubs/1068.png"
       },
       {
@@ -5484,7 +10798,64 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 249,
+        "goals": 0,
         "logo": "/logos/clubs/86.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 5
+      },
+      {
+        "name": "Liga",
+        "count": 4
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 2
+      },
+      {
+        "name": "Premier League",
+        "count": 2
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 2
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 2
+      },
+      {
+        "name": "Belgian Pro League",
+        "count": 1
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 1
+      },
+      {
+        "name": "Coupe de la Ligue anglaise",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Meilleur gardien du Mondial",
+        "years": [
+          2018
+        ]
+      },
+      {
+        "name": "Trophée Yachine",
+        "years": [
+          2022
+        ]
       }
     ]
   },
@@ -5501,6 +10872,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 180,
+        "goals": 46,
         "logo": "/logos/clubs/89.png"
       },
       {
@@ -5509,6 +10881,7 @@ export const PLAYERS = [
         "to": 2019,
         "loan": false,
         "apps": 180,
+        "goals": 94,
         "logo": "/logos/clubs/1068.png"
       },
       {
@@ -5517,6 +10890,7 @@ export const PLAYERS = [
         "to": 2022,
         "loan": false,
         "apps": 74,
+        "goals": 22,
         "logo": "/logos/clubs/83.png"
       },
       {
@@ -5525,6 +10899,7 @@ export const PLAYERS = [
         "to": 2022,
         "loan": true,
         "apps": 34,
+        "goals": 5,
         "logo": "/logos/clubs/1068.png"
       },
       {
@@ -5533,6 +10908,7 @@ export const PLAYERS = [
         "to": 2026,
         "loan": false,
         "apps": 135,
+        "goals": 44,
         "logo": "/logos/clubs/1068.png"
       },
       {
@@ -5541,7 +10917,48 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 18,
+        "goals": 14,
         "logo": "/logos/clubs/12011.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 2
+      },
+      {
+        "name": "Segunda División",
+        "count": 1
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 1
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      },
+      {
+        "name": "Ligue des nations",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2016
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Liga",
+        "years": [
+          2016
+        ]
       }
     ]
   },
@@ -5558,6 +10975,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 3,
+        "goals": 0,
         "logo": "/logos/clubs/360.png"
       },
       {
@@ -5566,6 +10984,7 @@ export const PLAYERS = [
         "to": 2016,
         "loan": false,
         "apps": 124,
+        "goals": 28,
         "logo": "/logos/clubs/111.png"
       },
       {
@@ -5574,6 +10993,7 @@ export const PLAYERS = [
         "to": 2022,
         "loan": false,
         "apps": 154,
+        "goals": 29,
         "logo": "/logos/clubs/360.png"
       },
       {
@@ -5582,6 +11002,7 @@ export const PLAYERS = [
         "to": 2024,
         "loan": false,
         "apps": 8,
+        "goals": 0,
         "logo": "/logos/clubs/111.png"
       },
       {
@@ -5590,7 +11011,52 @@ export const PLAYERS = [
         "to": 2026,
         "loan": false,
         "apps": 6,
+        "goals": 0,
         "logo": "/logos/clubs/174.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Serie A",
+        "count": 4
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 2
+      },
+      {
+        "name": "Supercoupes",
+        "count": 2
+      },
+      {
+        "name": "Coupe de la Ligue anglaise",
+        "count": 1
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      },
+      {
+        "name": "Ligue des nations",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Golden Boy",
+        "years": [
+          2013
+        ]
+      },
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2015
+        ]
       }
     ]
   },
@@ -5607,6 +11073,7 @@ export const PLAYERS = [
         "to": 2008,
         "loan": false,
         "apps": 23,
+        "goals": 2,
         "logo": "/logos/clubs/6994.png"
       },
       {
@@ -5615,6 +11082,7 @@ export const PLAYERS = [
         "to": 2008,
         "loan": true,
         "apps": 33,
+        "goals": 14,
         "logo": null
       },
       {
@@ -5623,6 +11091,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": false,
         "apps": 44,
+        "goals": 24,
         "logo": null
       },
       {
@@ -5631,6 +11100,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 73,
+        "goals": 33,
         "logo": "/logos/clubs/274.png"
       },
       {
@@ -5639,6 +11109,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": true,
         "apps": 17,
+        "goals": 6,
         "logo": null
       },
       {
@@ -5647,6 +11118,7 @@ export const PLAYERS = [
         "to": 2018,
         "loan": false,
         "apps": 180,
+        "goals": 73,
         "logo": "/logos/clubs/359.png"
       },
       {
@@ -5655,6 +11127,7 @@ export const PLAYERS = [
         "to": 2021,
         "loan": false,
         "apps": 75,
+        "goals": 17,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -5663,6 +11136,7 @@ export const PLAYERS = [
         "to": 2024,
         "loan": false,
         "apps": 97,
+        "goals": 39,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -5671,6 +11145,7 @@ export const PLAYERS = [
         "to": 2025,
         "loan": false,
         "apps": 21,
+        "goals": 3,
         "logo": null
       },
       {
@@ -5679,7 +11154,50 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 43,
+        "goals": 10,
         "logo": "/logos/clubs/166.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 5
+      },
+      {
+        "name": "Supercoupes",
+        "count": 3
+      },
+      {
+        "name": "Ligue 1",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 1
+      },
+      {
+        "name": "Serie A",
+        "count": 1
+      },
+      {
+        "name": "U.S. Open Cup",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Prix Puskás",
+        "years": [
+          2017
+        ]
       }
     ]
   },
@@ -5696,6 +11214,7 @@ export const PLAYERS = [
         "to": 2002,
         "loan": false,
         "apps": 28,
+        "goals": 6,
         "logo": "/logos/clubs/7869.png"
       },
       {
@@ -5704,6 +11223,7 @@ export const PLAYERS = [
         "to": 2003,
         "loan": false,
         "apps": 19,
+        "goals": 1,
         "logo": null
       },
       {
@@ -5712,6 +11232,7 @@ export const PLAYERS = [
         "to": 2004,
         "loan": false,
         "apps": 35,
+        "goals": 3,
         "logo": "/logos/clubs/6997.png"
       },
       {
@@ -5720,6 +11241,7 @@ export const PLAYERS = [
         "to": 2005,
         "loan": false,
         "apps": 20,
+        "goals": 2,
         "logo": "/logos/clubs/177.png"
       },
       {
@@ -5728,6 +11250,7 @@ export const PLAYERS = [
         "to": 2005,
         "loan": false,
         "apps": 14,
+        "goals": 0,
         "logo": "/logos/clubs/432.png"
       },
       {
@@ -5736,6 +11259,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": false,
         "apps": 60,
+        "goals": 11,
         "logo": "/logos/clubs/176.png"
       },
       {
@@ -5744,6 +11268,7 @@ export const PLAYERS = [
         "to": 2019,
         "loan": false,
         "apps": 273,
+        "goals": 86,
         "logo": "/logos/clubs/132.png"
       },
       {
@@ -5752,6 +11277,7 @@ export const PLAYERS = [
         "to": 2021,
         "loan": false,
         "apps": 50,
+        "goals": 5,
         "logo": "/logos/clubs/109.png"
       },
       {
@@ -5760,7 +11286,57 @@ export const PLAYERS = [
         "to": 2022,
         "loan": false,
         "apps": 24,
+        "goals": 0,
         "logo": null
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Bundesliga",
+        "count": 9
+      },
+      {
+        "name": "Coupe d’Allemagne",
+        "count": 6
+      },
+      {
+        "name": "Supercoupes",
+        "count": 5
+      },
+      {
+        "name": "Turkish Cup",
+        "count": 1
+      },
+      {
+        "name": "UEFA Intertoto Cup",
+        "count": 1
+      },
+      {
+        "name": "DFB-Ligapokal",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Meilleur joueur UEFA",
+        "years": [
+          2013
+        ]
+      },
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2008,
+          2013
+        ]
       }
     ]
   },
@@ -5777,6 +11353,7 @@ export const PLAYERS = [
         "to": 1995,
         "loan": false,
         "apps": 49,
+        "goals": 2,
         "logo": null
       },
       {
@@ -5785,6 +11362,7 @@ export const PLAYERS = [
         "to": 1996,
         "loan": false,
         "apps": 2,
+        "goals": 0,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -5793,6 +11371,7 @@ export const PLAYERS = [
         "to": 2005,
         "loan": false,
         "apps": 279,
+        "goals": 29,
         "logo": "/logos/clubs/359.png"
       },
       {
@@ -5801,6 +11380,7 @@ export const PLAYERS = [
         "to": 2006,
         "loan": false,
         "apps": 31,
+        "goals": 5,
         "logo": "/logos/clubs/111.png"
       },
       {
@@ -5809,6 +11389,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": false,
         "apps": 67,
+        "goals": 6,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -5817,7 +11398,60 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 28,
+        "goals": 3,
         "logo": "/logos/clubs/382.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Serie A",
+        "count": 6
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 5
+      },
+      {
+        "name": "Supercoupes",
+        "count": 4
+      },
+      {
+        "name": "Premier League",
+        "count": 3
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 2
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      },
+      {
+        "name": "Euro",
+        "count": 1
+      },
+      {
+        "name": "FIFA Confederations Cup",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2001
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Premier League",
+        "years": [
+          2001
+        ]
       }
     ]
   },
@@ -5834,6 +11468,7 @@ export const PLAYERS = [
         "to": 1997,
         "loan": false,
         "apps": 169,
+        "goals": 9,
         "logo": "/logos/clubs/165.png"
       },
       {
@@ -5842,6 +11477,7 @@ export const PLAYERS = [
         "to": 1998,
         "loan": false,
         "apps": 32,
+        "goals": 2,
         "logo": "/logos/clubs/176.png"
       },
       {
@@ -5850,6 +11486,7 @@ export const PLAYERS = [
         "to": 2000,
         "loan": false,
         "apps": 70,
+        "goals": 3,
         "logo": "/logos/clubs/85.png"
       },
       {
@@ -5858,6 +11495,7 @@ export const PLAYERS = [
         "to": 2003,
         "loan": false,
         "apps": 94,
+        "goals": 1,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -5866,6 +11504,7 @@ export const PLAYERS = [
         "to": 2008,
         "loan": false,
         "apps": 144,
+        "goals": 2,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -5874,9 +11513,49 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 98,
+        "goals": 1,
         "logo": "/logos/clubs/160.png"
       }
-    ]
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 4
+      },
+      {
+        "name": "Liga",
+        "count": 2
+      },
+      {
+        "name": "Premier League",
+        "count": 2
+      },
+      {
+        "name": "Coupe de la Ligue anglaise",
+        "count": 2
+      },
+      {
+        "name": "Ligue 1",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 1
+      },
+      {
+        "name": "Coupe de France",
+        "count": 1
+      }
+    ],
+    "awards": []
   },
   {
     "id": "william-gallas",
@@ -5891,6 +11570,7 @@ export const PLAYERS = [
         "to": 1997,
         "loan": false,
         "apps": 34,
+        "goals": 0,
         "logo": null
       },
       {
@@ -5899,6 +11579,7 @@ export const PLAYERS = [
         "to": 2001,
         "loan": false,
         "apps": 85,
+        "goals": 2,
         "logo": "/logos/clubs/176.png"
       },
       {
@@ -5907,6 +11588,7 @@ export const PLAYERS = [
         "to": 2006,
         "loan": false,
         "apps": 159,
+        "goals": 12,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -5915,6 +11597,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": false,
         "apps": 101,
+        "goals": 12,
         "logo": "/logos/clubs/359.png"
       },
       {
@@ -5923,6 +11606,7 @@ export const PLAYERS = [
         "to": 2013,
         "loan": false,
         "apps": 61,
+        "goals": 1,
         "logo": "/logos/clubs/367.png"
       },
       {
@@ -5931,9 +11615,33 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 15,
+        "goals": 1,
         "logo": null
       }
-    ]
+    ],
+    "trophies": [
+      {
+        "name": "Premier League",
+        "count": 2
+      },
+      {
+        "name": "Division 2",
+        "count": 1
+      },
+      {
+        "name": "Coupe de la Ligue anglaise",
+        "count": 1
+      },
+      {
+        "name": "Supercoupes",
+        "count": 1
+      },
+      {
+        "name": "FIFA Confederations Cup",
+        "count": 1
+      }
+    ],
+    "awards": []
   },
   {
     "id": "ousmane-dembele",
@@ -5948,6 +11656,7 @@ export const PLAYERS = [
         "to": 2016,
         "loan": false,
         "apps": 26,
+        "goals": 12,
         "logo": "/logos/clubs/169.png"
       },
       {
@@ -5956,6 +11665,7 @@ export const PLAYERS = [
         "to": 2017,
         "loan": false,
         "apps": 32,
+        "goals": 6,
         "logo": "/logos/clubs/124.png"
       },
       {
@@ -5964,6 +11674,7 @@ export const PLAYERS = [
         "to": 2023,
         "loan": false,
         "apps": 127,
+        "goals": 24,
         "logo": "/logos/clubs/83.png"
       },
       {
@@ -5972,7 +11683,67 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 86,
+        "goals": 36,
         "logo": "/logos/clubs/160.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 7
+      },
+      {
+        "name": "Liga",
+        "count": 3
+      },
+      {
+        "name": "Ligue 1",
+        "count": 3
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 2
+      },
+      {
+        "name": "Coupe de France",
+        "count": 2
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 2
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 2
+      },
+      {
+        "name": "Coupe d’Allemagne",
+        "count": 1
+      },
+      {
+        "name": "Coupe du monde",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Ballon d’Or",
+        "years": [
+          2025
+        ]
+      },
+      {
+        "name": "Meilleur joueur FIFA",
+        "years": [
+          2025
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Ligue 1",
+        "years": [
+          2025,
+          2026
+        ]
       }
     ]
   },
@@ -5991,6 +11762,7 @@ export const PLAYERS = [
         "to": 2008,
         "loan": false,
         "apps": 64,
+        "goals": 7,
         "logo": "/logos/clubs/167.png"
       },
       {
@@ -5999,6 +11771,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 63,
+        "goals": 9,
         "logo": "/logos/clubs/176.png"
       },
       {
@@ -6007,6 +11780,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": true,
         "apps": 4,
+        "goals": 1,
         "logo": "/logos/clubs/361.png"
       },
       {
@@ -6015,6 +11789,7 @@ export const PLAYERS = [
         "to": 2015,
         "loan": false,
         "apps": 72,
+        "goals": 12,
         "logo": "/logos/clubs/361.png"
       },
       {
@@ -6023,6 +11798,7 @@ export const PLAYERS = [
         "to": 2015,
         "loan": true,
         "apps": 8,
+        "goals": 0,
         "logo": "/logos/clubs/306.png"
       },
       {
@@ -6031,6 +11807,7 @@ export const PLAYERS = [
         "to": 2016,
         "loan": false,
         "apps": 34,
+        "goals": 17,
         "logo": "/logos/clubs/2502.png"
       },
       {
@@ -6039,6 +11816,7 @@ export const PLAYERS = [
         "to": 2018,
         "loan": false,
         "apps": 23,
+        "goals": 0,
         "logo": "/logos/clubs/160.png"
       },
       {
@@ -6047,6 +11825,7 @@ export const PLAYERS = [
         "to": 2019,
         "loan": false,
         "apps": 26,
+        "goals": 7,
         "logo": "/logos/clubs/169.png"
       },
       {
@@ -6055,6 +11834,7 @@ export const PLAYERS = [
         "to": 2020,
         "loan": false,
         "apps": 5,
+        "goals": 0,
         "logo": "/logos/clubs/95.png"
       },
       {
@@ -6063,6 +11843,7 @@ export const PLAYERS = [
         "to": 2021,
         "loan": false,
         "apps": 24,
+        "goals": 2,
         "logo": null
       },
       {
@@ -6071,9 +11852,29 @@ export const PLAYERS = [
         "to": 2022,
         "loan": false,
         "apps": 7,
+        "goals": 0,
         "logo": "/logos/clubs/166.png"
       }
-    ]
+    ],
+    "trophies": [
+      {
+        "name": "Ligue 1",
+        "count": 5
+      },
+      {
+        "name": "Supercoupes",
+        "count": 5
+      },
+      {
+        "name": "Coupe de France",
+        "count": 3
+      },
+      {
+        "name": "Coupe de la Ligue",
+        "count": 2
+      }
+    ],
+    "awards": []
   },
   {
     "id": "mohamed-salah",
@@ -6088,6 +11889,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 40,
+        "goals": 11,
         "logo": null
       },
       {
@@ -6096,6 +11898,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 47,
+        "goals": 9,
         "logo": "/logos/clubs/989.png"
       },
       {
@@ -6104,6 +11907,7 @@ export const PLAYERS = [
         "to": 2016,
         "loan": false,
         "apps": 13,
+        "goals": 2,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -6112,6 +11916,7 @@ export const PLAYERS = [
         "to": 2015,
         "loan": true,
         "apps": 16,
+        "goals": 6,
         "logo": "/logos/clubs/109.png"
       },
       {
@@ -6120,6 +11925,7 @@ export const PLAYERS = [
         "to": 2016,
         "loan": true,
         "apps": 34,
+        "goals": 14,
         "logo": "/logos/clubs/104.png"
       },
       {
@@ -6128,6 +11934,7 @@ export const PLAYERS = [
         "to": 2017,
         "loan": false,
         "apps": 31,
+        "goals": 15,
         "logo": "/logos/clubs/104.png"
       },
       {
@@ -6136,6 +11943,7 @@ export const PLAYERS = [
         "to": 2026,
         "loan": false,
         "apps": 315,
+        "goals": 191,
         "logo": "/logos/clubs/364.png"
       },
       {
@@ -6144,7 +11952,76 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 16,
+        "goals": 11,
         "logo": "/logos/clubs/997.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 3
+      },
+      {
+        "name": "Swiss Super League",
+        "count": 2
+      },
+      {
+        "name": "Premier League",
+        "count": 2
+      },
+      {
+        "name": "Coupe de la Ligue anglaise",
+        "count": 2
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 2
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Golden Boy",
+        "years": [
+          2012
+        ]
+      },
+      {
+        "name": "Prix Puskás",
+        "years": [
+          2018
+        ]
+      },
+      {
+        "name": "Meilleur joueur africain",
+        "years": [
+          2017,
+          2018
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Premier League",
+        "years": [
+          2018,
+          2022,
+          2025
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Premier League",
+        "years": [
+          2018,
+          2019,
+          2022,
+          2025
+        ]
       }
     ]
   },
@@ -6161,6 +12038,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 22,
+        "goals": 2,
         "logo": "/logos/clubs/177.png"
       },
       {
@@ -6169,6 +12047,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 63,
+        "goals": 31,
         "logo": "/logos/clubs/2790.png"
       },
       {
@@ -6177,6 +12056,7 @@ export const PLAYERS = [
         "to": 2016,
         "loan": false,
         "apps": 67,
+        "goals": 21,
         "logo": "/logos/clubs/376.png"
       },
       {
@@ -6185,6 +12065,7 @@ export const PLAYERS = [
         "to": 2022,
         "loan": false,
         "apps": 196,
+        "goals": 90,
         "logo": "/logos/clubs/364.png"
       },
       {
@@ -6193,6 +12074,7 @@ export const PLAYERS = [
         "to": 2023,
         "loan": false,
         "apps": 25,
+        "goals": 7,
         "logo": "/logos/clubs/132.png"
       },
       {
@@ -6201,7 +12083,79 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 104,
+        "goals": 40,
         "logo": "/logos/clubs/817.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 3
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 2
+      },
+      {
+        "name": "Coupe d’Afrique des nations",
+        "count": 2
+      },
+      {
+        "name": "Austrian Bundesliga",
+        "count": 1
+      },
+      {
+        "name": "Austrian Cup",
+        "count": 1
+      },
+      {
+        "name": "Premier League",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 1
+      },
+      {
+        "name": "Coupe de la Ligue anglaise",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      },
+      {
+        "name": "Bundesliga",
+        "count": 1
+      },
+      {
+        "name": "Saudi Pro League",
+        "count": 1
+      },
+      {
+        "name": "Arab Club Champions Cup",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2019
+        ]
+      },
+      {
+        "name": "Meilleur joueur africain",
+        "years": [
+          2019,
+          2022
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Premier League",
+        "years": [
+          2019
+        ]
       }
     ]
   },
@@ -6218,6 +12172,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": false,
         "apps": 27,
+        "goals": 1,
         "logo": null
       },
       {
@@ -6226,6 +12181,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 60,
+        "goals": 6,
         "logo": "/logos/clubs/3236.png"
       },
       {
@@ -6234,6 +12190,7 @@ export const PLAYERS = [
         "to": 2018,
         "loan": false,
         "apps": 158,
+        "goals": 42,
         "logo": null
       },
       {
@@ -6242,6 +12199,7 @@ export const PLAYERS = [
         "to": 2023,
         "loan": false,
         "apps": 145,
+        "goals": 43,
         "logo": "/logos/clubs/382.png"
       },
       {
@@ -6250,6 +12208,7 @@ export const PLAYERS = [
         "to": 2026,
         "loan": false,
         "apps": 90,
+        "goals": 23,
         "logo": "/logos/clubs/8346.png"
       },
       {
@@ -6258,7 +12217,56 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 7,
+        "goals": 6,
         "logo": null
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Premier League",
+        "count": 5
+      },
+      {
+        "name": "Coupe de la Ligue anglaise",
+        "count": 3
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 3
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 2
+      },
+      {
+        "name": "Supercoupes",
+        "count": 2
+      },
+      {
+        "name": "Football League Championship",
+        "count": 1
+      },
+      {
+        "name": "Qatar-UAE Challenge Shield",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Afrique des nations",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Meilleur joueur africain",
+        "years": [
+          2016
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Premier League",
+        "years": [
+          2016
+        ]
       }
     ]
   },
@@ -6275,6 +12283,7 @@ export const PLAYERS = [
         "to": 2003,
         "loan": false,
         "apps": 70,
+        "goals": 3,
         "logo": null
       },
       {
@@ -6283,6 +12292,7 @@ export const PLAYERS = [
         "to": 2005,
         "loan": false,
         "apps": 33,
+        "goals": 3,
         "logo": null
       },
       {
@@ -6291,6 +12301,7 @@ export const PLAYERS = [
         "to": 2006,
         "loan": false,
         "apps": 20,
+        "goals": 3,
         "logo": "/logos/clubs/435.png"
       },
       {
@@ -6299,6 +12310,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": false,
         "apps": 27,
+        "goals": 5,
         "logo": "/logos/clubs/174.png"
       },
       {
@@ -6307,6 +12319,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": false,
         "apps": 74,
+        "goals": 4,
         "logo": "/logos/clubs/83.png"
       },
       {
@@ -6315,6 +12328,7 @@ export const PLAYERS = [
         "to": 2018,
         "loan": false,
         "apps": 230,
+        "goals": 62,
         "logo": "/logos/clubs/382.png"
       },
       {
@@ -6323,6 +12337,7 @@ export const PLAYERS = [
         "to": 2018,
         "loan": false,
         "apps": 2,
+        "goals": 0,
         "logo": "/logos/clubs/435.png"
       },
       {
@@ -6331,7 +12346,70 @@ export const PLAYERS = [
         "to": 2019,
         "loan": false,
         "apps": 14,
+        "goals": 2,
         "logo": null
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 3
+      },
+      {
+        "name": "Premier League",
+        "count": 3
+      },
+      {
+        "name": "Liga",
+        "count": 2
+      },
+      {
+        "name": "Coupe de la Ligue anglaise",
+        "count": 2
+      },
+      {
+        "name": "Coupe d’Afrique des nations",
+        "count": 2
+      },
+      {
+        "name": "Alpha Ethniki",
+        "count": 1
+      },
+      {
+        "name": "Greek Football Cup",
+        "count": 1
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 1
+      },
+      {
+        "name": "China League One",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Meilleur joueur africain",
+        "years": [
+          2011,
+          2012,
+          2013,
+          2014,
+          2015
+        ]
       }
     ]
   },
@@ -6348,6 +12426,7 @@ export const PLAYERS = [
         "to": 1984,
         "loan": false,
         "apps": null,
+        "goals": 34,
         "logo": null
       },
       {
@@ -6356,6 +12435,7 @@ export const PLAYERS = [
         "to": 1985,
         "loan": false,
         "apps": 2,
+        "goals": 1,
         "logo": null
       },
       {
@@ -6364,6 +12444,7 @@ export const PLAYERS = [
         "to": 1986,
         "loan": false,
         "apps": 10,
+        "goals": 7,
         "logo": null
       },
       {
@@ -6372,6 +12453,7 @@ export const PLAYERS = [
         "to": 1987,
         "loan": false,
         "apps": 23,
+        "goals": 24,
         "logo": null
       },
       {
@@ -6380,6 +12462,7 @@ export const PLAYERS = [
         "to": 1987,
         "loan": false,
         "apps": 2,
+        "goals": 1,
         "logo": null
       },
       {
@@ -6388,6 +12471,7 @@ export const PLAYERS = [
         "to": 1988,
         "loan": false,
         "apps": 18,
+        "goals": 14,
         "logo": null
       },
       {
@@ -6396,6 +12480,7 @@ export const PLAYERS = [
         "to": 1992,
         "loan": false,
         "apps": 103,
+        "goals": 47,
         "logo": "/logos/clubs/174.png"
       },
       {
@@ -6404,6 +12489,7 @@ export const PLAYERS = [
         "to": 1995,
         "loan": false,
         "apps": 96,
+        "goals": 32,
         "logo": "/logos/clubs/160.png"
       },
       {
@@ -6412,6 +12498,7 @@ export const PLAYERS = [
         "to": 2000,
         "loan": false,
         "apps": 114,
+        "goals": 46,
         "logo": "/logos/clubs/103.png"
       },
       {
@@ -6420,6 +12507,7 @@ export const PLAYERS = [
         "to": 2000,
         "loan": true,
         "apps": 11,
+        "goals": 3,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -6428,6 +12516,7 @@ export const PLAYERS = [
         "to": 2000,
         "loan": false,
         "apps": 7,
+        "goals": 1,
         "logo": "/logos/clubs/382.png"
       },
       {
@@ -6436,6 +12525,7 @@ export const PLAYERS = [
         "to": 2001,
         "loan": false,
         "apps": 19,
+        "goals": 5,
         "logo": "/logos/clubs/176.png"
       },
       {
@@ -6444,9 +12534,12 @@ export const PLAYERS = [
         "to": 2003,
         "loan": false,
         "apps": 39,
+        "goals": 30,
         "logo": null
       }
-    ]
+    ],
+    "trophies": [],
+    "awards": []
   },
   {
     "id": "radamel-falcao",
@@ -6461,6 +12554,7 @@ export const PLAYERS = [
         "to": 2001,
         "loan": false,
         "apps": 11,
+        "goals": 2,
         "logo": null
       },
       {
@@ -6469,6 +12563,7 @@ export const PLAYERS = [
         "to": 2009,
         "loan": false,
         "apps": 90,
+        "goals": 34,
         "logo": "/logos/clubs/16.png"
       },
       {
@@ -6477,6 +12572,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 51,
+        "goals": 41,
         "logo": "/logos/clubs/437.png"
       },
       {
@@ -6485,6 +12581,7 @@ export const PLAYERS = [
         "to": 2013,
         "loan": false,
         "apps": 68,
+        "goals": 52,
         "logo": "/logos/clubs/1068.png"
       },
       {
@@ -6493,6 +12590,7 @@ export const PLAYERS = [
         "to": 2019,
         "loan": false,
         "apps": 108,
+        "goals": 65,
         "logo": "/logos/clubs/174.png"
       },
       {
@@ -6501,6 +12599,7 @@ export const PLAYERS = [
         "to": 2015,
         "loan": true,
         "apps": 26,
+        "goals": 4,
         "logo": "/logos/clubs/360.png"
       },
       {
@@ -6509,6 +12608,7 @@ export const PLAYERS = [
         "to": 2016,
         "loan": true,
         "apps": 10,
+        "goals": 1,
         "logo": "/logos/clubs/363.png"
       },
       {
@@ -6517,6 +12617,7 @@ export const PLAYERS = [
         "to": 2021,
         "loan": false,
         "apps": 34,
+        "goals": 19,
         "logo": "/logos/clubs/432.png"
       },
       {
@@ -6525,6 +12626,7 @@ export const PLAYERS = [
         "to": 2024,
         "loan": false,
         "apps": 71,
+        "goals": 9,
         "logo": "/logos/clubs/101.png"
       },
       {
@@ -6533,9 +12635,45 @@ export const PLAYERS = [
         "to": 2026,
         "loan": false,
         "apps": 35,
+        "goals": 12,
         "logo": "/logos/clubs/5484.png"
       }
-    ]
+    ],
+    "trophies": [
+      {
+        "name": "Supertaça Cândido de Oliveira",
+        "count": 3
+      },
+      {
+        "name": "Taça de Portugal",
+        "count": 2
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 2
+      },
+      {
+        "name": "Argentine Primera División",
+        "count": 1
+      },
+      {
+        "name": "Primeira Liga",
+        "count": 1
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 1
+      },
+      {
+        "name": "Supercoupes",
+        "count": 1
+      },
+      {
+        "name": "Ligue 1",
+        "count": 1
+      }
+    ],
+    "awards": []
   },
   {
     "id": "james-rodriguez",
@@ -6552,6 +12690,7 @@ export const PLAYERS = [
         "to": 2008,
         "loan": false,
         "apps": 30,
+        "goals": 9,
         "logo": null
       },
       {
@@ -6560,6 +12699,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": false,
         "apps": 42,
+        "goals": 5,
         "logo": "/logos/clubs/235.png"
       },
       {
@@ -6568,6 +12708,7 @@ export const PLAYERS = [
         "to": 2013,
         "loan": false,
         "apps": 63,
+        "goals": 25,
         "logo": "/logos/clubs/437.png"
       },
       {
@@ -6576,6 +12717,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 34,
+        "goals": 9,
         "logo": "/logos/clubs/174.png"
       },
       {
@@ -6584,6 +12726,7 @@ export const PLAYERS = [
         "to": 2020,
         "loan": false,
         "apps": 85,
+        "goals": 29,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -6592,6 +12735,7 @@ export const PLAYERS = [
         "to": 2019,
         "loan": true,
         "apps": 43,
+        "goals": 14,
         "logo": "/logos/clubs/132.png"
       },
       {
@@ -6600,6 +12744,7 @@ export const PLAYERS = [
         "to": 2021,
         "loan": false,
         "apps": 23,
+        "goals": 6,
         "logo": "/logos/clubs/368.png"
       },
       {
@@ -6608,6 +12753,7 @@ export const PLAYERS = [
         "to": 2022,
         "loan": false,
         "apps": 13,
+        "goals": 4,
         "logo": null
       },
       {
@@ -6616,6 +12762,7 @@ export const PLAYERS = [
         "to": 2023,
         "loan": false,
         "apps": 20,
+        "goals": 5,
         "logo": "/logos/clubs/435.png"
       },
       {
@@ -6624,6 +12771,7 @@ export const PLAYERS = [
         "to": 2024,
         "loan": false,
         "apps": 18,
+        "goals": 2,
         "logo": "/logos/clubs/2026.png"
       },
       {
@@ -6632,6 +12780,7 @@ export const PLAYERS = [
         "to": 2025,
         "loan": false,
         "apps": 6,
+        "goals": 0,
         "logo": "/logos/clubs/101.png"
       },
       {
@@ -6640,6 +12789,7 @@ export const PLAYERS = [
         "to": 2025,
         "loan": false,
         "apps": 31,
+        "goals": 5,
         "logo": "/logos/clubs/228.png"
       },
       {
@@ -6648,6 +12798,7 @@ export const PLAYERS = [
         "to": 2026,
         "loan": false,
         "apps": 6,
+        "goals": 0,
         "logo": "/logos/clubs/17362.png"
       },
       {
@@ -6656,7 +12807,82 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 16,
+        "goals": 1,
         "logo": "/logos/clubs/5264.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Primeira Liga",
+        "count": 3
+      },
+      {
+        "name": "Supercoupes",
+        "count": 3
+      },
+      {
+        "name": "Liga",
+        "count": 2
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 2
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 2
+      },
+      {
+        "name": "Bundesliga",
+        "count": 2
+      },
+      {
+        "name": "Categoría Primera B",
+        "count": 1
+      },
+      {
+        "name": "Argentine Primera División",
+        "count": 1
+      },
+      {
+        "name": "Taça de Portugal",
+        "count": 1
+      },
+      {
+        "name": "Supertaça Cândido de Oliveira",
+        "count": 1
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Allemagne",
+        "count": 1
+      },
+      {
+        "name": "Copa do Brasil",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Meilleur buteur du Mondial",
+        "years": [
+          2014
+        ]
+      },
+      {
+        "name": "Prix Puskás",
+        "years": [
+          2014
+        ]
+      },
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2015
+        ]
       }
     ]
   },
@@ -6673,6 +12899,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": false,
         "apps": 15,
+        "goals": 5,
         "logo": "/logos/clubs/4817.png"
       },
       {
@@ -6681,6 +12908,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": false,
         "apps": 109,
+        "goals": 34,
         "logo": "/logos/clubs/2923.png"
       },
       {
@@ -6689,6 +12917,7 @@ export const PLAYERS = [
         "to": 2013,
         "loan": false,
         "apps": 104,
+        "goals": 78,
         "logo": "/logos/clubs/114.png"
       },
       {
@@ -6697,6 +12926,7 @@ export const PLAYERS = [
         "to": 2020,
         "loan": false,
         "apps": 200,
+        "goals": 138,
         "logo": "/logos/clubs/160.png"
       },
       {
@@ -6705,6 +12935,7 @@ export const PLAYERS = [
         "to": 2022,
         "loan": false,
         "apps": 41,
+        "goals": 12,
         "logo": "/logos/clubs/360.png"
       },
       {
@@ -6713,6 +12944,7 @@ export const PLAYERS = [
         "to": 2023,
         "loan": false,
         "apps": 25,
+        "goals": 5,
         "logo": "/logos/clubs/94.png"
       },
       {
@@ -6721,7 +12953,52 @@ export const PLAYERS = [
         "to": 2026,
         "loan": false,
         "apps": 60,
+        "goals": 16,
         "logo": "/logos/clubs/5.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Ligue 1",
+        "count": 6
+      },
+      {
+        "name": "Coupe de la Ligue",
+        "count": 6
+      },
+      {
+        "name": "Coupe de France",
+        "count": 5
+      },
+      {
+        "name": "Supercoupes",
+        "count": 4
+      },
+      {
+        "name": "Primera División",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 1
+      },
+      {
+        "name": "Copa América",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Meilleur buteur de Serie A",
+        "years": [
+          2013
+        ]
+      },
+      {
+        "name": "Meilleur joueur de Ligue 1",
+        "years": [
+          2017
+        ]
       }
     ]
   },
@@ -6738,6 +13015,7 @@ export const PLAYERS = [
         "to": 2002,
         "loan": false,
         "apps": 80,
+        "goals": 37,
         "logo": "/logos/clubs/11.png"
       },
       {
@@ -6746,6 +13024,7 @@ export const PLAYERS = [
         "to": 2004,
         "loan": false,
         "apps": 63,
+        "goals": 10,
         "logo": "/logos/clubs/360.png"
       },
       {
@@ -6754,6 +13033,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": false,
         "apps": 106,
+        "goals": 54,
         "logo": "/logos/clubs/102.png"
       },
       {
@@ -6762,6 +13042,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 134,
+        "goals": 74,
         "logo": "/logos/clubs/1068.png"
       },
       {
@@ -6770,6 +13051,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 18,
+        "goals": 2,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -6778,6 +13060,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 34,
+        "goals": 10,
         "logo": "/logos/clubs/1936.png"
       },
       {
@@ -6786,6 +13069,7 @@ export const PLAYERS = [
         "to": 2015,
         "loan": false,
         "apps": 42,
+        "goals": 17,
         "logo": "/logos/clubs/7109.png"
       },
       {
@@ -6794,6 +13078,7 @@ export const PLAYERS = [
         "to": 2016,
         "loan": false,
         "apps": 30,
+        "goals": 8,
         "logo": "/logos/clubs/2683.png"
       },
       {
@@ -6802,6 +13087,7 @@ export const PLAYERS = [
         "to": 2016,
         "loan": false,
         "apps": 11,
+        "goals": 5,
         "logo": null
       },
       {
@@ -6810,7 +13096,72 @@ export const PLAYERS = [
         "to": 2018,
         "loan": false,
         "apps": 7,
+        "goals": 5,
         "logo": null
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 2
+      },
+      {
+        "name": "Premier League",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 1
+      },
+      {
+        "name": "UEFA Intertoto Cup",
+        "count": 1
+      },
+      {
+        "name": "Ligue Europa",
+        "count": 1
+      },
+      {
+        "name": "Campeonato Gaúcho",
+        "count": 1
+      },
+      {
+        "name": "Primera División",
+        "count": 1
+      },
+      {
+        "name": "Hong Kong Premier League",
+        "count": 1
+      },
+      {
+        "name": "Hong Kong FA Cup",
+        "count": 1
+      },
+      {
+        "name": "Copa América",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Soulier d’or européen",
+        "years": [
+          2005,
+          2009
+        ]
+      },
+      {
+        "name": "Meilleur joueur du Mondial",
+        "years": [
+          2010
+        ]
+      },
+      {
+        "name": "Meilleur buteur de Liga",
+        "years": [
+          2005,
+          2009
+        ]
       }
     ]
   },
@@ -6827,6 +13178,7 @@ export const PLAYERS = [
         "to": 2006,
         "loan": false,
         "apps": 47,
+        "goals": 12,
         "logo": null
       },
       {
@@ -6835,6 +13187,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 95,
+        "goals": 20,
         "logo": "/logos/clubs/118.png"
       },
       {
@@ -6843,6 +13196,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": true,
         "apps": 32,
+        "goals": 5,
         "logo": "/logos/clubs/2688.png"
       },
       {
@@ -6851,6 +13205,7 @@ export const PLAYERS = [
         "to": 2008,
         "loan": true,
         "apps": 23,
+        "goals": 4,
         "logo": "/logos/clubs/16.png"
       },
       {
@@ -6859,6 +13214,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 88,
+        "goals": 39,
         "logo": "/logos/clubs/83.png"
       },
       {
@@ -6867,6 +13223,7 @@ export const PLAYERS = [
         "to": 2018,
         "loan": false,
         "apps": 122,
+        "goals": 60,
         "logo": "/logos/clubs/359.png"
       },
       {
@@ -6875,6 +13232,7 @@ export const PLAYERS = [
         "to": 2020,
         "loan": false,
         "apps": 32,
+        "goals": 3,
         "logo": "/logos/clubs/360.png"
       },
       {
@@ -6883,6 +13241,7 @@ export const PLAYERS = [
         "to": 2020,
         "loan": true,
         "apps": 22,
+        "goals": 4,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -6891,6 +13250,7 @@ export const PLAYERS = [
         "to": 2022,
         "loan": false,
         "apps": 57,
+        "goals": 12,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -6899,6 +13259,7 @@ export const PLAYERS = [
         "to": 2023,
         "loan": false,
         "apps": 35,
+        "goals": 14,
         "logo": "/logos/clubs/176.png"
       },
       {
@@ -6907,6 +13268,7 @@ export const PLAYERS = [
         "to": 2024,
         "loan": false,
         "apps": 23,
+        "goals": 2,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -6915,6 +13277,7 @@ export const PLAYERS = [
         "to": 2025,
         "loan": false,
         "apps": 13,
+        "goals": 0,
         "logo": "/logos/clubs/118.png"
       },
       {
@@ -6923,6 +13286,7 @@ export const PLAYERS = [
         "to": 2026,
         "loan": false,
         "apps": 28,
+        "goals": 4,
         "logo": "/logos/clubs/243.png"
       },
       {
@@ -6931,9 +13295,53 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 15,
+        "goals": 0,
         "logo": "/logos/clubs/9720.png"
       }
-    ]
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 6
+      },
+      {
+        "name": "Primera División de Chile",
+        "count": 2
+      },
+      {
+        "name": "Coupe d’Angleterre",
+        "count": 2
+      },
+      {
+        "name": "Serie A",
+        "count": 2
+      },
+      {
+        "name": "Copa América",
+        "count": 2
+      },
+      {
+        "name": "Argentine Primera División",
+        "count": 1
+      },
+      {
+        "name": "Liga",
+        "count": 1
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 1
+      }
+    ],
+    "awards": []
   },
   {
     "id": "arturo-vidal",
@@ -6948,6 +13356,7 @@ export const PLAYERS = [
         "to": 2007,
         "loan": false,
         "apps": 36,
+        "goals": 2,
         "logo": "/logos/clubs/2688.png"
       },
       {
@@ -6956,6 +13365,7 @@ export const PLAYERS = [
         "to": 2011,
         "loan": false,
         "apps": 117,
+        "goals": 15,
         "logo": "/logos/clubs/131.png"
       },
       {
@@ -6964,6 +13374,7 @@ export const PLAYERS = [
         "to": 2015,
         "loan": false,
         "apps": 124,
+        "goals": 35,
         "logo": "/logos/clubs/111.png"
       },
       {
@@ -6972,6 +13383,7 @@ export const PLAYERS = [
         "to": 2018,
         "loan": false,
         "apps": 79,
+        "goals": 14,
         "logo": "/logos/clubs/132.png"
       },
       {
@@ -6980,6 +13392,7 @@ export const PLAYERS = [
         "to": 2020,
         "loan": false,
         "apps": 66,
+        "goals": 11,
         "logo": "/logos/clubs/83.png"
       },
       {
@@ -6988,6 +13401,7 @@ export const PLAYERS = [
         "to": 2022,
         "loan": false,
         "apps": 51,
+        "goals": 2,
         "logo": "/logos/clubs/110.png"
       },
       {
@@ -6996,6 +13410,7 @@ export const PLAYERS = [
         "to": 2023,
         "loan": false,
         "apps": 28,
+        "goals": 2,
         "logo": "/logos/clubs/819.png"
       },
       {
@@ -7004,6 +13419,7 @@ export const PLAYERS = [
         "to": 2024,
         "loan": false,
         "apps": 7,
+        "goals": 0,
         "logo": null
       },
       {
@@ -7012,9 +13428,53 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 64,
+        "goals": 10,
         "logo": "/logos/clubs/2688.png"
       }
-    ]
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 7
+      },
+      {
+        "name": "Primera División de Chile",
+        "count": 5
+      },
+      {
+        "name": "Serie A",
+        "count": 5
+      },
+      {
+        "name": "Bundesliga",
+        "count": 3
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 2
+      },
+      {
+        "name": "Copa América",
+        "count": 2
+      },
+      {
+        "name": "Coupe d’Allemagne",
+        "count": 1
+      },
+      {
+        "name": "Liga",
+        "count": 1
+      },
+      {
+        "name": "Copa do Brasil",
+        "count": 1
+      },
+      {
+        "name": "Copa Libertadores",
+        "count": 1
+      }
+    ],
+    "awards": []
   },
   {
     "id": "luis-figo",
@@ -7029,6 +13489,7 @@ export const PLAYERS = [
         "to": 1995,
         "loan": false,
         "apps": 129,
+        "goals": 16,
         "logo": "/logos/clubs/2250.png"
       },
       {
@@ -7037,6 +13498,7 @@ export const PLAYERS = [
         "to": 2000,
         "loan": false,
         "apps": 172,
+        "goals": 30,
         "logo": "/logos/clubs/83.png"
       },
       {
@@ -7045,6 +13507,7 @@ export const PLAYERS = [
         "to": 2005,
         "loan": false,
         "apps": 164,
+        "goals": 38,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -7053,7 +13516,66 @@ export const PLAYERS = [
         "to": 2009,
         "loan": false,
         "apps": 105,
+        "goals": 9,
         "logo": "/logos/clubs/110.png"
+      }
+    ],
+    "trophies": [
+      {
+        "name": "Supercoupes",
+        "count": 7
+      },
+      {
+        "name": "Liga",
+        "count": 4
+      },
+      {
+        "name": "Serie A",
+        "count": 4
+      },
+      {
+        "name": "Coupe du Roi",
+        "count": 2
+      },
+      {
+        "name": "Taça de Portugal",
+        "count": 1
+      },
+      {
+        "name": "UEFA Cup Winners' Cup",
+        "count": 1
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 1
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 1
+      },
+      {
+        "name": "Coupe d’Italie",
+        "count": 1
+      }
+    ],
+    "awards": [
+      {
+        "name": "Ballon d’Or",
+        "years": [
+          2000
+        ]
+      },
+      {
+        "name": "Meilleur joueur FIFA",
+        "years": [
+          2001
+        ]
+      },
+      {
+        "name": "Équipe type de l’UEFA",
+        "years": [
+          2003
+        ]
       }
     ]
   },
@@ -7070,6 +13592,7 @@ export const PLAYERS = [
         "to": 2010,
         "loan": false,
         "apps": 73,
+        "goals": 0,
         "logo": null
       },
       {
@@ -7078,6 +13601,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": false,
         "apps": 36,
+        "goals": 0,
         "logo": "/logos/clubs/2737.png"
       },
       {
@@ -7086,6 +13610,7 @@ export const PLAYERS = [
         "to": 2012,
         "loan": true,
         "apps": 1,
+        "goals": 0,
         "logo": "/logos/clubs/1538.png"
       },
       {
@@ -7094,6 +13619,7 @@ export const PLAYERS = [
         "to": 2014,
         "loan": false,
         "apps": 46,
+        "goals": 0,
         "logo": "/logos/clubs/1538.png"
       },
       {
@@ -7102,6 +13628,7 @@ export const PLAYERS = [
         "to": 2019,
         "loan": false,
         "apps": 104,
+        "goals": 0,
         "logo": "/logos/clubs/86.png"
       },
       {
@@ -7110,6 +13637,7 @@ export const PLAYERS = [
         "to": 2024,
         "loan": false,
         "apps": 75,
+        "goals": 0,
         "logo": "/logos/clubs/160.png"
       },
       {
@@ -7118,6 +13646,7 @@ export const PLAYERS = [
         "to": 2023,
         "loan": true,
         "apps": 17,
+        "goals": 0,
         "logo": "/logos/clubs/393.png"
       },
       {
@@ -7126,6 +13655,7 @@ export const PLAYERS = [
         "to": 2025,
         "loan": false,
         "apps": 14,
+        "goals": 0,
         "logo": "/logos/clubs/14.png"
       },
       {
@@ -7134,8 +13664,48 @@ export const PLAYERS = [
         "to": null,
         "loan": false,
         "apps": 55,
+        "goals": 0,
         "logo": "/logos/clubs/233.png"
       }
-    ]
+    ],
+    "trophies": [
+      {
+        "name": "Primera Division de Costa Rica",
+        "count": 6
+      },
+      {
+        "name": "Supercoupes",
+        "count": 6
+      },
+      {
+        "name": "Mondial des clubs",
+        "count": 4
+      },
+      {
+        "name": "Ligue des champions",
+        "count": 3
+      },
+      {
+        "name": "Ligue 1",
+        "count": 3
+      },
+      {
+        "name": "Coupe de France",
+        "count": 3
+      },
+      {
+        "name": "CONCACAF Champions Cup",
+        "count": 1
+      },
+      {
+        "name": "Liga",
+        "count": 1
+      },
+      {
+        "name": "Coupe de la Ligue",
+        "count": 1
+      }
+    ],
+    "awards": []
   }
 ]

@@ -2,6 +2,7 @@ import { computed, onMounted, onUnmounted } from 'vue'
 import { useGameStore } from '../store/gameStore.js'
 import { PLAYERS } from '../data/players.js'
 import { playerAliases } from '../utils/careerPlayer.js'
+import { DEFAULT_SETTINGS, hintQuota } from '../utils/careerSettings.js'
 import { matchEntries, matchTypos } from '../utils/matchEntry.js'
 
 const TICK_MS = 250
@@ -11,11 +12,12 @@ const findPlayer = (id) => PLAYERS.find((player) => player.id === id)
 export function useCareerGame(mock) {
   const store = useGameStore()
 
-  // A stored series may name a player that is no longer in the data
-  if (!mock && !store.career?.rounds.every((round) => findPlayer(round.id))) store.startCareer()
   const game = computed(() => mock ?? store.career)
   const round = computed(() => game.value.rounds[game.value.index])
   const player = computed(() => findPlayer(round.value.id))
+  // Series stored before the settings existed were played with the default ones
+  const settings = computed(() => game.value.settings ?? DEFAULT_SETTINGS)
+  const quota = computed(() => hintQuota(settings.value))
   const results = computed(() => game.value.rounds.map((item) => ({ ...item, player: findPlayer(item.id) })))
 
   // Returns true when the text names the player, so the input can be cleared.
@@ -28,7 +30,7 @@ export function useCareerGame(mock) {
   }
 
   function reveal(hint) {
-    if (!round.value.hints.includes(hint)) round.value.hints.push(hint)
+    if (round.value.hints.length < quota.value && !round.value.hints.includes(hint)) round.value.hints.push(hint)
   }
 
   function pass() {
@@ -59,5 +61,7 @@ export function useCareerGame(mock) {
   })
   onUnmounted(() => clearInterval(timer))
 
-  return { game, round, player, results, submit, reveal, pass, next, abandon, restart: store.startCareer }
+  const restart = () => store.startCareer(settings.value)
+
+  return { game, round, player, quota, results, submit, reveal, pass, next, abandon, restart }
 }

@@ -1,4 +1,5 @@
 <script setup>
+import { PLAYERS } from '../data/players.js'
 import { SPORTS } from '../data/sports.js'
 import AppIcon from '../components/AppIcon.vue'
 import CardBadge from '../components/CardBadge.vue'
@@ -17,7 +18,7 @@ import NavPage from '../components/NavPage.vue'
       </NavCard>
     </li>
     <li>
-      <NavCard class="home__mode card--career" :to="{ name: 'career' }" title="Parcours mystère" :pills="['10 joueurs']">
+      <NavCard class="home__mode card--career" :to="{ name: 'career' }" title="Parcours mystère" :pills="[`${PLAYERS.length} joueurs`]">
         <template #badge>
           <CardBadge class="home__badge">?</CardBadge>
         </template>

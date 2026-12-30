@@ -11,3 +11,12 @@ export const initials = (name) =>
     .split(' ')
     .map((word) => `${word[0].toUpperCase()}.`)
     .join(' ')
+
+const sum = (items, key) => items.reduce((total, item) => total + (item[key] ?? 0), 0)
+
+// Games and goals are league ones, as in the Wikipedia infoboxes
+export const careerTotals = ({ clubs, trophies }) => ({
+  apps: sum(clubs, 'apps'),
+  goals: sum(clubs, 'goals'),
+  trophies: sum(trophies, 'count'),
+})

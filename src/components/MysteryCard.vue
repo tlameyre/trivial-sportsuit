@@ -6,6 +6,8 @@ const props = defineProps({
   player: { type: Object, required: true },
   // Keys of the hints already shown
   hints: { type: Array, required: true },
+  // How many hints may be shown for this player
+  quota: { type: Number, required: true },
 })
 
 defineEmits(['reveal'])
@@ -26,9 +28,17 @@ const fields = [
           <dt class="mystery-card__label">{{ field.label }}</dt>
           <dd>
             <span v-if="hints.includes(field.key)" class="mystery-card__value">{{ field.value() }}</span>
-            <button v-else type="button" class="mystery-card__show" :aria-label="`Voir : ${field.label}`" @click="$emit('reveal', field.key)">
+            <button
+              v-else-if="quota"
+              type="button"
+              class="mystery-card__show"
+              :aria-label="`Voir : ${field.label}`"
+              :disabled="hints.length >= quota"
+              @click="$emit('reveal', field.key)"
+            >
               Voir
             </button>
+            <span v-else class="mystery-card__value">—</span>
           </dd>
         </div>
       </dl>
@@ -93,6 +103,11 @@ const fields = [
     background: rgba($white, 0.18);
     color: $white;
     @include text($text-xs, 700);
+
+    &:disabled {
+      opacity: 0.4;
+      cursor: default;
+    }
   }
 }
 </style>

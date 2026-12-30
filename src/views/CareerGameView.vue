@@ -10,6 +10,7 @@ import GuessInput from '../components/GuessInput.vue'
 import HeroCard from '../components/HeroCard.vue'
 import MysteryCard from '../components/MysteryCard.vue'
 import NotchDivider from '../components/NotchDivider.vue'
+import PlayerProfile from '../components/PlayerProfile.vue'
 import PlayerReveal from '../components/PlayerReveal.vue'
 import RoundButton from '../components/RoundButton.vue'
 import ScoreBoard from '../components/ScoreBoard.vue'
@@ -19,13 +20,20 @@ const props = defineProps({
 })
 
 const router = useRouter()
-const { game, round, player, results, submit, reveal, pass, next, abandon, restart } = useCareerGame(props.mock)
+const { game, round, player, quota, results, submit, reveal, pass, next, abandon, restart } = useCareerGame(props.mock)
 
 const foundCount = computed(() => results.value.filter((result) => result.outcome === 'found').length)
 const hintCount = computed(() => results.value.reduce((total, result) => total + result.hints.length, 0))
 const isLast = computed(() => game.value.index === game.value.rounds.length - 1)
 
 const goHome = () => router.push({ name: 'home' })
+const goSettings = () => router.push({ name: 'career' })
+
+function replay() {
+  restart()
+  // A /dev preview shows its mock, so the new series is played on the real page
+  if (props.mock) router.push({ name: 'career-game' })
+}
 </script>
 
 <template>
@@ -43,9 +51,10 @@ const goHome = () => router.push({ name: 'home' })
           <ScoreBoard noun="joueur" :found="foundCount" :total="results.length" :elapsed="game.elapsed" />
           <p class="career-game__hint-count">{{ hintCount }} indice{{ hintCount > 1 ? 's' : '' }} utilisé{{ hintCount > 1 ? 's' : '' }}</p>
           <div class="career-game__actions">
-            <button type="button" class="career-game__primary" @click="restart">Rejouer</button>
+            <button type="button" class="career-game__primary" @click="replay">Rejouer</button>
             <RoundButton icon="home" label="Accueil" @click="goHome" />
           </div>
+          <button type="button" class="career-game__secondary" @click="goSettings">Changer les réglages</button>
         </HeroCard>
 
         <template v-else>
@@ -55,7 +64,7 @@ const goHome = () => router.push({ name: 'home' })
             <button type="button" class="career-game__primary" @click="next">{{ isLast ? 'Voir le résultat' : 'Joueur suivant' }}</button>
           </template>
           <template v-else>
-            <MysteryCard :player="player" :hints="round.hints" @reveal="reveal" />
+            <MysteryCard :player="player" :hints="round.hints" :quota="quota" @reveal="reveal" />
             <GuessInput :key="game.index" :submit="submit" noun="joueur" />
             <button type="button" class="career-game__pass" @click="pass">
               Passer ce joueur
@@ -69,9 +78,15 @@ const goHome = () => router.push({ name: 'home' })
     <NotchDivider class="career-game__notch" />
     <!-- Keyed so that each player's career starts scrolled to the top -->
     <section :key="game.over ? 'result' : game.index" class="career-game__sheet">
-      <h2 class="career-game__heading">{{ game.over ? `Les ${results.length} joueurs` : 'Son parcours' }}</h2>
-      <CareerResult v-if="game.over" :results="results" />
-      <CareerTimeline v-else :clubs="player.clubs" />
+      <template v-if="game.over">
+        <h2 class="career-game__heading">Les {{ results.length }} joueurs</h2>
+        <CareerResult :results="results" />
+      </template>
+      <PlayerProfile v-else-if="round.outcome" :player="player" />
+      <template v-else>
+        <h2 class="career-game__heading">Son parcours</h2>
+        <CareerTimeline :clubs="player.clubs" />
+      </template>
     </section>
   </main>
 </template>
@@ -140,8 +155,9 @@ const goHome = () => router.push({ name: 'home' })
     @include title($title-sm);
   }
 
-  &__pass {
-    height: 48px;
+  &__pass,
+  &__secondary {
+    min-height: 48px;
     display: flex;
     align-items: center;
     justify-content: center;

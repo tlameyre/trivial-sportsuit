@@ -1,7 +1,9 @@
 <script setup>
 defineProps({
-  // Stints in the order played: { name, from, to, loan, apps, logo }
+  // Stints in the order played: { name, from, to, loan, apps, goals, logo }
+  // Goals are shown once the player is revealed
   clubs: { type: Array, required: true },
+  withGoals: { type: Boolean, default: false },
 })
 
 const years = ({ from, to }) => (from === to ? `${from}` : `${from} – ${to ?? 'auj.'}`)
@@ -20,9 +22,13 @@ const short = (name) => name.replace(/[^\p{L}]/gu, '').slice(0, 3).toUpperCase()
         <span class="career-timeline__years">{{ years(club) }}</span>
       </span>
       <span v-if="club.loan" class="career-timeline__loan">Prêt</span>
-      <span v-if="club.apps !== null" class="career-timeline__apps">
+      <span v-if="club.apps !== null" class="career-timeline__stat">
         <span class="career-timeline__count">{{ club.apps }}</span>
         <span class="career-timeline__unit">match{{ club.apps > 1 ? 's' : '' }}</span>
+      </span>
+      <span v-if="withGoals && club.goals !== null" class="career-timeline__stat">
+        <span class="career-timeline__count">{{ club.goals }}</span>
+        <span class="career-timeline__unit">but{{ club.goals > 1 ? 's' : '' }}</span>
       </span>
     </li>
   </ol>
@@ -104,7 +110,7 @@ const short = (name) => name.replace(/[^\p{L}]/gu, '').slice(0, 3).toUpperCase()
     @include text($text-xxs, 700);
   }
 
-  &__apps {
+  &__stat {
     min-width: 44px;
     display: flex;
     flex-direction: column;
